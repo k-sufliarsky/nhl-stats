@@ -2678,3 +2678,15 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020427,3,REG,10:45,EDM,Connor McDavid,"Evan Bouchard, Mattias Ekholm",EV,1-2 (EDM-SEA),https://nhl.com/video/edm-sea-mcdavid-scores-goal-against-joey-daccord-6409000898112
 2026020427,3,REG,19:50,EDM,Evan Bouchard,Leon Draisaitl,PP,2-2 (EDM-SEA),https://nhl.com/video/edm-sea-bouchard-scores-goal-against-joey-daccord-6409001006112
 2026020427,4,OT,00:20,EDM,Leon Draisaitl,"Evan Bouchard, Connor McDavid",EV,3-2 (EDM-SEA),
+2026020428,1,REG,04:02,CHI,Teuvo Teravainen,Anton Frondell,EV,0-1 (MIN-CHI),https://nhl.com/video/min-chi-teravainen-scores-goal-against-filip-gustavsson-6409016822112
+2026020428,1,REG,10:13,CHI,Teuvo Teravainen,"Sam Rinzel, Frank Nazar",PP,0-2 (MIN-CHI),https://nhl.com/video/min-chi-teravainen-scores-ppg-against-filip-gustavsson-6409015051112
+2026020428,1,REG,16:33,MIN,Michael McCarron,Blake Coleman,EV,1-2 (MIN-CHI),https://nhl.com/video/min-chi-mccarron-scores-goal-against-spencer-knight-6409017143112
+2026020428,2,REG,13:07,MIN,Jonas Brodin,"Ryan Hartman, Maxim Shabanov",EV,2-2 (MIN-CHI),https://nhl.com/video/min-chi-brodin-scores-goal-against-spencer-knight-6409017364112
+2026020428,3,REG,16:23,CHI,Wyatt Kaiser,"Teuvo Teravainen, Andrew Mangiapane",EV,2-3 (MIN-CHI),https://nhl.com/video/min-chi-kaiser-scores-goal-against-filip-gustavsson-6409018386112
+2026020429,1,REG,02:47,BOS,Pavel Zacha,"Morgan Geekie, Mason Lohrei",PP,0-1 (VAN-BOS),https://nhl.com/video/van-bos-zacha-scores-ppg-against-leevi-merilainen-6409018681112
+2026020429,1,REG,08:10,BOS,JJ Peterka,"Pavel Zacha, Nikita Zadorov",EV,0-2 (VAN-BOS),https://nhl.com/video/van-bos-peterka-scores-goal-against-leevi-merilainen-6409020151112
+2026020429,2,REG,05:15,VAN,Zeev Buium,"Luke Schenn, Marco Rossi",EV,1-2 (VAN-BOS),https://nhl.com/video/van-bos-buium-scores-goal-against-michael-dipietro-6409020881112
+2026020429,2,REG,06:12,VAN,Marco Rossi,"Brock Boeser, Zeev Buium",EV,2-2 (VAN-BOS),https://nhl.com/video/van-bos-rossi-scores-goal-against-michael-dipietro-6409020884112
+2026020429,3,REG,10:03,BOS,James Hagens,Tanner Jeannot,EV,2-3 (VAN-BOS),https://nhl.com/video/van-bos-hagens-scores-goal-against-leevi-merilainen-6409022402112
+2026020429,3,REG,17:41,VAN,Liam Ohgren,"Jake DeBrusk, Filip Hronek",PP,3-3 (VAN-BOS),https://nhl.com/video/van-bos-ohgren-scores-ppg-against-michael-dipietro-6409022714112
+2026020429,4,OT,02:47,BOS,Morgan Geekie,"JJ Peterka, Charlie McAvoy",PP,3-4 (VAN-BOS),
