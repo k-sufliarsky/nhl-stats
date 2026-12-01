@@ -63,7 +63,7 @@
     const head = document.querySelector('.app-head'), strip = document.getElementById('teams');
     const setVars = () => {
       document.documentElement.style.setProperty('--head-h', (head ? head.offsetHeight : 58) + 'px');
-      document.documentElement.style.setProperty('--scope-h', (strip ? strip.offsetHeight : 0) + 'px');
+      document.documentElement.style.setProperty('--scope-h', (strip && getComputedStyle(strip).position === 'sticky' ? strip.offsetHeight : 0) + 'px');
     };
     new ResizeObserver(setVars).observe(document.body);
     if (strip) new ResizeObserver(setVars).observe(strip);
@@ -404,7 +404,7 @@
     if (cur) sel.value = cur.id;
     sel.onchange = () => {
       state.game = sel.value;
-      dash.draw('gameLinks'); dash.draw('gameSkaters'); dash.draw('gameGoalies'); dash.draw('gameLines');
+      dash.draw('gameLinks'); dash.draw('gameFlow'); dash.draw('gameSkaters'); dash.draw('gameGoalies'); dash.draw('gameLines');
     };
   });
 
@@ -526,7 +526,7 @@
     markPlayerRows();
     syncPlayerPanel();
     dash.draw('playerStats'); dash.draw('playerName');
-    ['playerGrid', 'playerText', 'playerChart', 'hotRows'].forEach((n) => dash.draw(n));
+    ['playerGrid', 'playerText', 'playerChart', 'playerShots', 'hotRows'].forEach((n) => dash.draw(n));
     if (before != null && anchor.isConnected) {
       const shift = anchor.getBoundingClientRect().top - before;
       if (Math.abs(shift) > 1) window.scrollBy(0, shift);
@@ -1562,6 +1562,403 @@
       td.appendChild(b); tr.appendChild(td);
       tb.appendChild(tr);
     }
+  });
+
+  // ---------------------------------------------------------------- shots, momentum and win chance
+  // data/shots/<TEAM>.json (game_flow.py): every game of the team with both teams' shots, the power-play and
+  // empty-net stretches, and the home team's win chance every 30 seconds. Loaded only when a map or game is opened.
+  const SHOT_RES = { G: 'Goal', S: 'Saved', M: 'Missed', B: 'Blocked' };
+  const MISS_TXT = { wl: 'wide left', wr: 'wide right', hi: 'over the crossbar', hl: 'high and wide left', hr: 'high and wide right',
+    pl: 'off the left post', pr: 'off the right post', cb: 'off the crossbar', sh: 'short of the net', fb: 'failed bank shot' };
+  const TYPE_TXT = { wr: 'wrist shot', sn: 'snap shot', sl: 'slap shot', bk: 'backhand', tp: 'tip-in', df: 'deflection',
+    wa: 'wrap-around', pk: 'poke', bt: 'batted', bl: 'between the legs', cr: 'cradle' };
+  const STR_TXT = { EV: 'even strength', PP: 'power play', SH: 'shorthanded', EN: 'into an empty net', EA: 'extra attacker, goalie pulled' };
+  const OPP_COLOR = 'var(--series-2)';
+  const perName = (p) => (p <= 3 ? ['1st', '2nd', '3rd'][p - 1] : (p === 4 ? 'OT' : 'OT' + (p - 3)));
+  const gameClock = (gt) => { const p = Math.floor(gt / 1200) + 1; return perName(p) + ' ' + mmss(gt - (p - 1) * 1200); };
+
+  function flowFile(code) {
+    if (!code) return { status: 'missing', data: null };
+    return dash.data('shots:' + code);
+  }
+  function shotsOf(g) {
+    if (!g._s) {
+      g._s = g.shots.map((r) => ({ per: r[0], t: r[1], home: r[2] === 1, shooter: String(r[3]), x: r[4], y: r[5], res: r[6],
+        miss: r[7], type: r[8], xg: r[9] < 0 ? null : r[9] / 1000, str: r[10], reb: !!(r[11] & 1), rush: !!(r[11] & 2),
+        gt: (r[0] - 1) * 1200 + r[1] }));
+    }
+    return g._s;
+  }
+  const nameIndex = new WeakMap();
+  function playerName(id) {
+    const r = dash.data('ratings');
+    if (r.status !== 'ok' || !r.data) return '';
+    let m = nameIndex.get(r.data);
+    if (!m) { m = new Map(r.data.map((x) => [x.player_id, x.name])); nameIndex.set(r.data, m); }
+    return m.get(id) || '';
+  }
+  // The NHL's own clip of a goal, from nhl_goals.csv (matched on game, period, clock and team).
+  function goalClip(gameId, s, teamCode) {
+    const d = dash.data('goals');
+    if (d.status !== 'ok' || !d.data) return null;
+    const rows = groupOf(d.data, 'game', (r) => r.game_id).get(String(gameId)) || [];
+    const hit = rows.find((r) => +r.period === s.per && r.time === String(Math.floor(s.t / 60)).padStart(2, '0') + ':' + String(s.t % 60).padStart(2, '0') && r.team === teamCode);
+    return hit ? safeUrl(hit.clip_url) : null;
+  }
+  function shotLines(s, shooterTeam, gameLabelText) {
+    const name = playerName(s.shooter) || 'Unknown shooter';
+    const what = s.res === 'G' ? 'Goal' : s.res === 'S' ? 'Saved' : s.res === 'B' ? 'Blocked' : 'Missed' + (MISS_TXT[s.miss] ? ', ' + MISS_TXT[s.miss] : '');
+    const dist = Math.round(Math.hypot(89 - s.x, s.y));
+    const bits = [TYPE_TXT[s.type], s.res === 'B' ? 'blocked about ' + dist + ' ft out' : dist + ' ft out', STR_TXT[s.str] && s.str !== 'EV' ? STR_TXT[s.str] : null,
+      s.reb ? 'rebound' : null, s.rush ? 'off the rush' : null].filter(Boolean);
+    return [name + (shooterTeam ? ' · ' + shooterTeam : '') + ' · ' + what,
+      (gameLabelText ? gameLabelText + ' · ' : '') + gameClock(s.gt),
+      bits.join(' · '),
+      s.xg != null ? 'Expected goal chance ' + Math.round(s.xg * 100) + '%' : 'Blocked shots have no xG'];
+  }
+
+  // A rink in feet: x runs −100…100 along the ice (nets at ±89), y −42.5…42.5 across it.
+  // half: just the attacking end, turned so the net is at the top.
+  function drawRink(svg, half) {
+    const g = svg.append('g').attr('class', 'rink');
+    if (half) g.attr('transform', 'rotate(-90)');
+    const line = 'var(--rink-line)', red = 'var(--rink-red)', blue = 'var(--rink-blue)';
+    g.append('rect').attr('x', -100).attr('y', -42.5).attr('width', 200).attr('height', 85).attr('rx', 28)
+      .style('fill', 'var(--rink-ice)').style('stroke', line).style('stroke-width', 0.6);
+    if (!half) g.append('line').attr('x1', 0).attr('x2', 0).attr('y1', -42.5).attr('y2', 42.5).style('stroke', red).style('stroke-width', 1);
+    for (const side of half ? [1] : [1, -1]) {
+      const s = g.append('g').attr('transform', side < 0 ? 'scale(-1,1)' : null);
+      s.append('line').attr('x1', 25).attr('x2', 25).attr('y1', -42.5).attr('y2', 42.5).style('stroke', blue).style('stroke-width', 1);
+      // the goal line stops at the rounded corners
+      s.append('line').attr('x1', 89).attr('x2', 89).attr('y1', -36.8).attr('y2', 36.8).style('stroke', red).style('stroke-width', 0.35);
+      s.append('path').attr('d', 'M89 -4 H84.5 A1.6 4 0 0 0 84.5 4 H89 Z')
+        .style('fill', 'color-mix(in oklab, var(--rink-blue) 22%, transparent)').style('stroke', red).style('stroke-width', 0.3);
+      s.append('rect').attr('x', 89).attr('y', -3).attr('width', 3.3).attr('height', 6).attr('rx', 1)
+        .style('fill', 'none').style('stroke', red).style('stroke-width', 0.45);
+      for (const fy of [-22, 22]) {
+        s.append('circle').attr('cx', 69).attr('cy', fy).attr('r', 15).style('fill', 'none').style('stroke', red).style('stroke-width', 0.35);
+        s.append('circle').attr('cx', 69).attr('cy', fy).attr('r', 1).style('fill', red);
+        s.append('circle').attr('cx', 20).attr('cy', fy).attr('r', 1).style('fill', red);
+      }
+    }
+    if (!half) {
+      g.append('circle').attr('cx', 0).attr('cy', 0).attr('r', 15).style('fill', 'none').style('stroke', blue).style('stroke-width', 0.35);
+      g.append('circle').attr('cx', 0).attr('cy', 0).attr('r', 0.8).style('fill', blue);
+    }
+    return g;
+  }
+  // Markers: goal = filled dot, saved = ring, missed = cross, blocked = small faint triangle; size grows with xG.
+  function drawShots(g, shots, colorOf) {
+    const r = (s) => (s.xg == null ? 0.9 : Math.max(s.res === 'G' ? 1.5 : 1.1, 0.9 + 3.6 * Math.sqrt(s.xg)));
+    const order = { B: 0, M: 1, S: 2, G: 3 };
+    const sorted = shots.slice().sort((a, b) => order[a.res] - order[b.res]);
+    const sel = g.append('g').attr('class', 'shots').selectAll('path').data(sorted).join('path')
+      .attr('transform', (s) => `translate(${s.x},${s.y})`)
+      .attr('d', (s) => {
+        const k = r(s);
+        if (s.res === 'M') return `M${-k * 0.75},${-k * 0.75}L${k * 0.75},${k * 0.75}M${-k * 0.75},${k * 0.75}L${k * 0.75},${-k * 0.75}`;
+        if (s.res === 'B') return `M${k * 1.2},0L${-k * 0.7},${-k}L${-k * 0.7},${k}Z`;
+        return `M${-k},0a${k},${k} 0 1,0 ${2 * k},0a${k},${k} 0 1,0 ${-2 * k},0`;
+      })
+      .style('fill', (s) => (s.res === 'G' ? colorOf(s) : s.res === 'B' ? colorOf(s) : 'none'))
+      .style('fill-opacity', (s) => (s.res === 'B' ? 0.28 : 1))
+      .style('stroke', (s) => (s.res === 'B' ? 'none' : s.res === 'G' ? 'var(--color-panel)' : colorOf(s)))
+      .style('stroke-width', (s) => (s.res === 'G' ? 0.45 : s.res === 'M' ? 0.5 : 0.55))
+      .style('stroke-opacity', (s) => (s.res === 'M' ? 0.8 : 1));
+    return sel;
+  }
+  // Point at a shot: nearest marker within a few feet of the pointer (works for the turned half rink too).
+  function shotPicker(svg, g, shots, lines, open) {
+    const node = svg.node();
+    let last = null;
+    const pick = (ev) => {
+      const m = g.node().getScreenCTM();
+      if (!m) return null;
+      const pt = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(m.inverse());
+      const best = d3.least(shots, (s) => (s.x - pt.x) ** 2 + (s.y - pt.y) ** 2);
+      return best && (best.x - pt.x) ** 2 + (best.y - pt.y) ** 2 < 36 ? best : null;
+    };
+    const ring = g.append('circle').attr('r', 4.2).style('fill', 'none').style('stroke', 'var(--color-fg)').style('stroke-width', 0.5).style('display', 'none');
+    const show = (s) => {
+      ring.style('display', null).attr('cx', s.x).attr('cy', s.y);
+      const ls = lines(s);
+      if (s.res === 'G' && open(s, true)) ls.push(matchMedia('(hover: hover)').matches ? 'Click to watch the goal' : 'Tap again to watch the goal');
+      showTooltip(ring.node().getBoundingClientRect(), ls);
+    };
+    const hide = () => { ring.style('display', 'none'); hideTooltip(); last = null; };
+    svg.on('pointermove', (ev) => { const s = pick(ev); if (s) { if (s !== last) { last = s; show(s); } } else if (last) hide(); })
+      .on('pointerleave', hide)
+      .on('click', (ev) => {
+        const s = pick(ev);
+        if (!s) { hide(); return; }
+        if (s.res === 'G' && (ev.pointerType === 'mouse' || s === last)) open(s, false);
+        last = s; show(s);
+      });
+    node.setAttribute('tabindex', '-1');
+  }
+  function openClip(url) { if (url) window.open(url, '_blank', 'noopener'); }
+
+  function toggleGroup(label, options, value, onPick) {
+    const box = document.createElement('div');
+    box.className = 'hr-toggle'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', label);
+    for (const [v, text] of options) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'hr-tog'; b.textContent = text; b.setAttribute('aria-pressed', String(v === value));
+      b.addEventListener('click', () => onPick(v));
+      box.appendChild(b);
+    }
+    return box;
+  }
+  function shotKey() {
+    const k = document.createElement('div');
+    k.className = 'hr-key sm-key'; k.setAttribute('aria-hidden', 'true');
+    k.innerHTML = '<span><i class="sm-sw sm-goal"></i>Goal</span><span><i class="sm-sw sm-saved"></i>Saved</span>' +
+      '<span><i class="sm-sw sm-miss">×</i>Missed</span><span><i class="sm-sw sm-block"></i>Blocked</span><span class="sm-size">Bigger = better chance (xG)</span>';
+    return k;
+  }
+
+  // --- the picked player's shots
+  state.shotRange = 'season'; state.shotStr = 'all';
+  dash.draw('playerShots', (el) => {
+    const p = currentPlayer();
+    if (!p || p.pos === 'G') { el.replaceChildren(); builtFrom.delete(el); return; }   // goalies: no shot map
+    const f = flowFile(p.team);
+    const ro = dash.data('rolling');
+    const width = el.clientWidth;
+    if (unchanged(el, [f.data, ro.data, dash.data('ratings').data, p.team, p.player_id, state.shotRange, state.shotStr, Math.round(width / 8)])) return;
+    el.replaceChildren();
+    const head = document.createElement('div'); head.className = 'sm-head';
+    const h = document.createElement('h4'); h.textContent = 'Shot map';
+    const redraw = () => { builtFrom.delete(el); dash.draw('playerShots'); };
+    head.append(h,
+      toggleGroup('Games', [['season', 'Season'], ['10', 'Last 10'], ['1', 'Last game']], state.shotRange, (v) => { state.shotRange = v; redraw(); }),
+      toggleGroup('Situation', [['all', 'All'], ['EV', 'Even'], ['PP', 'Power play']], state.shotStr, (v) => { state.shotStr = v; redraw(); }));
+    el.append(head);
+    if (f.status === 'error') { el.append('Shot data failed to load.'); return; }
+    if (f.status !== 'ok' || !f.data || ro.status !== 'ok') { const w = document.createElement('p'); w.className = 'hr-sub'; w.textContent = 'Loading shots…'; el.append(w); return; }
+    const myGames = (groupOf(ro.data, 'teamPlayer', (r) => r.team + ',' + r.player_id).get(p.team + ',' + p.player_id) || [])
+      .slice().sort((a, b) => (a.date < b.date ? -1 : 1));
+    const pick = state.shotRange === 'season' ? myGames : myGames.slice(-(+state.shotRange));
+    const ids = new Set(pick.map((r) => String(r.game_id)));
+    const label = new Map();
+    const shots = [];
+    for (const g of f.data.games) {
+      if (!ids.has(String(g.id))) continue;
+      const home = g.home === p.team;
+      label.set(g, (home ? 'vs ' + g.away : 'at ' + g.home) + ', ' + dateFmt(parseDate(g.date)));
+      for (const s of shotsOf(g)) {
+        if (s.shooter !== p.player_id || s.home !== home) continue;
+        if (state.shotStr === 'EV' && s.str !== 'EV') continue;
+        if (state.shotStr === 'PP' && s.str !== 'PP') continue;
+        shots.push(Object.assign(Object.create(s), { game: g }));
+      }
+    }
+    el.append(shotKey());
+    const wrap = document.createElement('div'); wrap.className = 'sm-rink sm-half';
+    el.append(wrap);
+    const svg = d3.create('svg').attr('viewBox', '-44 -101.5 88 78').attr('width', '100%')
+      .attr('role', 'img').attr('aria-label', p.name + "'s shot attempts: " + shots.length + ', ' + shots.filter((s) => s.res === 'G').length + ' goals');
+    wrap.appendChild(svg.node());
+    const g = drawRink(svg, true);
+    drawShots(g, shots, () => dash.colors[0]);
+    shotPicker(svg, g, shots, (s) => shotLines(s, null, label.get(s.game)), (s, test) => {
+      const url = goalClip(s.game.id, s, p.team);
+      if (!test) openClip(url);
+      return !!url;
+    });
+    // summary
+    const n = (k) => shots.filter((s) => s.res === k).length;
+    const unblocked = shots.filter((s) => s.xg != null);
+    const goals = n('G'), xg = d3.sum(unblocked, (s) => s.xg);
+    const sum = document.createElement('p'); sum.className = 'sm-sum';
+    if (!shots.length) { sum.textContent = 'No shot attempts in these games.'; el.append(sum); return; }
+    const slot = unblocked.filter((s) => s.x >= 54 && s.x <= 89 && Math.abs(s.y) <= 22).length;
+    const avgDist = d3.mean(unblocked, (s) => Math.hypot(89 - s.x, s.y));
+    const diff = goals - xg;
+    const games = pick.length;
+    sum.textContent = shots.length + ' shot attempts in ' + games + (games === 1 ? ' game' : ' games') + ': ' +
+      goals + (goals === 1 ? ' goal' : ' goals') + ', ' + n('S') + ' saved, ' + n('M') + ' missed, ' + n('B') + ' blocked. ' +
+      goals + ' from ' + fmt1(xg) + ' expected goals' + (unblocked.length >= 15 ? ' (' + (Math.abs(diff) < 0.5 ? 'about as expected' : (diff > 0 ? fmt1(diff) + ' more than expected' : fmt1(-diff) + ' fewer than expected')) + ')' : '') +
+      (unblocked.length ? '. Average distance ' + Math.round(avgDist) + ' ft; ' + Math.round(100 * slot / unblocked.length) + '% from the slot.' : '.');
+    const note = document.createElement('p'); note.className = 'hr-sub sm-note';
+    note.textContent = 'Slot: between the faceoff dots, from the top of the circles to the goal line. Blocked shots are drawn where they were blocked.';
+    el.append(sum, note);
+  });
+
+  // --- the picked game: win chance, momentum and the shot map
+  state.flowPer = 'all';
+  dash.draw('gameFlow', (el) => {
+    const cur = currentGame();
+    const me = team();
+    const f = flowFile(me);
+    const width = el.clientWidth;
+    if (!cur || !me) { el.replaceChildren(); return; }
+    if (unchanged(el, [f.data, f.status, dash.data('ratings').data, dash.data('goals').data, cur.id, state.flowPer, Math.round(width / 8)])) return;
+    el.replaceChildren();
+    const head = document.createElement('div'); head.className = 'gf-head';
+    const h = document.createElement('h3'); h.textContent = 'Game flow';
+    const sub = document.createElement('p'); sub.className = 'hr-sub';
+    sub.textContent = 'Win chance: the score, time left and skaters on the ice, starting from the pre-game odds (a model fitted on the last two seasons). ' +
+      'Momentum: each shot pushes toward its team by its expected-goal value, fading over about two minutes.';
+    head.append(h, sub);
+    el.append(head);
+    if (f.status === 'error') { el.append('Game flow failed to load.'); return; }
+    if (f.status !== 'ok' || !f.data) { const w = document.createElement('p'); w.className = 'hr-sub'; w.textContent = 'Loading…'; el.append(w); return; }
+    const game = f.data.games.find((x) => String(x.id) === String(cur.id));
+    if (!game) { const w = document.createElement('p'); w.className = 'hr-sub'; w.textContent = 'No shot data for this game.'; el.append(w); return; }
+    const isHome = game.home === me;
+    const opp = isHome ? game.away : game.home;
+    const mine = (s) => s.home === isHome;
+    const colorOf = (s) => (mine(s) ? dash.colors[0] : OPP_COLOR);
+    const shots = shotsOf(game);
+    const end = game.len;
+    const goals = shots.filter((s) => s.res === 'G').sort((a, b) => a.gt - b.gt);
+
+    const key = document.createElement('div'); key.className = 'hr-key';
+    key.setAttribute('aria-hidden', 'true');
+    key.innerHTML = '<span><i class="hr-sw" style="background:var(--series-1)"></i></span><span><i class="hr-sw" style="background:var(--series-2)"></i></span>' +
+      '<span><i class="gf-sw-pp"></i>Power play or extra attacker</span>';
+    key.children[0].append(me); key.children[1].append(opp);
+    el.append(key);
+
+    // ----- charts: win chance on top, momentum below, one time axis
+    const box = document.createElement('div'); box.className = 'hr-chart gf-chart';
+    el.append(box);
+    const W = Math.max(300, width || 600);
+    const m = { l: 44, r: 14, t: 14 };
+    const wpH = 150, gap = 30, moH = 108, axisH = 24;
+    const H = m.t + wpH + gap + moH + axisH;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img')
+      .attr('aria-label', me + ' win chance and momentum through the game against ' + opp);
+    box.appendChild(svg.node());
+    const x = d3.scaleLinear().domain([0, Math.max(end, 3600)]).range([m.l, W - m.r]);
+    const yW = d3.scaleLinear().domain([0, 100]).range([m.t + wpH, m.t]);
+    const moTop = m.t + wpH + gap, moMid = moTop + moH / 2;
+    // power plays / extra attacker, shaded in the team's colour across both panels
+    for (const [a, b, k] of game.spans || []) {
+      const homeAdv = k.endsWith('h');
+      const forMe = homeAdv === isHome;
+      svg.append('rect').attr('x', x(a)).attr('width', Math.max(1, x(Math.min(b, end)) - x(a))).attr('y', m.t).attr('height', moTop + moH - m.t)
+        .style('fill', forMe ? dash.colors[0] : OPP_COLOR).style('opacity', k.startsWith('EN') ? 0.07 : 0.11);
+    }
+    // periods
+    const pers = [];
+    for (let p = 1; (p - 1) * 1200 < end; p++) pers.push(p);
+    pers.forEach((p) => {
+      const a = (p - 1) * 1200, b = Math.min(p * 1200, Math.max(end, 3600));
+      if (p > 1) svg.append('line').attr('x1', x(a)).attr('x2', x(a)).attr('y1', m.t).attr('y2', moTop + moH)
+        .style('stroke', 'var(--cds-chart-grid)').style('stroke-dasharray', '3 3');
+      svg.append('text').attr('class', 'lbl').attr('x', (x(a) + x(Math.min(b, p <= 3 ? p * 1200 : end))) / 2).attr('y', H - 6)
+        .attr('text-anchor', 'middle').text(perName(p));
+    });
+    // win chance
+    [0, 50, 100].forEach((v) => {
+      svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', yW(v)).attr('y2', yW(v))
+        .style('stroke', v === 50 ? 'var(--cds-chart-reference)' : 'var(--cds-chart-grid)').style('stroke-dasharray', v === 50 ? '5 4' : null);
+      svg.append('text').attr('class', 'lbl').attr('x', m.l - 8).attr('y', yW(v) + 4).attr('text-anchor', 'end').text(v + '%');
+    });
+    svg.append('text').attr('class', 'lbl gf-title').attr('x', m.l).attr('y', m.t - 2).text(me + ' win chance');
+    const step = f.data.step || 30;
+    const wp = (game.wp || []).map((v, i, arr) => ({ t: i === arr.length - 1 ? end : Math.min(i * step, end), v: (isHome ? v : 1000 - v) / 10 }));
+    if (wp.length) {
+      svg.append('path').datum(wp).attr('d', d3.line().x((d) => x(d.t)).y((d) => yW(d.v)).curve(d3.curveStepAfter))
+        .style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2).style('stroke-linejoin', 'round');
+    }
+    const wpAt = (t) => { if (!wp.length) return null; const i = Math.min(wp.length - 2, Math.floor(t / step)); return wp[Math.max(0, i)].v; };
+    // momentum: each unblocked shot pushes toward its team by its xG, fading over about two minutes (empty-net shots left out)
+    const TAU = 120, MSTEP = 15;
+    const flowShots = shots.filter((s) => s.xg != null && s.str !== 'EN');
+    const mo = [];
+    for (let t = 0; t <= end; t += MSTEP) {
+      let v = 0;
+      for (const s of flowShots) if (s.gt <= t && t - s.gt < TAU * 6) v += (mine(s) ? 1 : -1) * s.xg * Math.exp(-(t - s.gt) / TAU);
+      mo.push({ t, v: v * 60 / TAU });
+    }
+    const moMax = Math.max(0.2, d3.max(mo, (d) => Math.abs(d.v)) || 0);
+    const yM = d3.scaleLinear().domain([-moMax, moMax]).range([moTop + moH, moTop]);
+    svg.append('text').attr('class', 'lbl gf-title').attr('x', m.l).attr('y', moTop - 6).text('Momentum');
+    svg.append('path').datum(mo).attr('d', d3.area().x((d) => x(d.t)).y0(yM(0)).y1((d) => yM(Math.max(0, d.v))).curve(d3.curveMonotoneX))
+      .style('fill', dash.colors[0]).style('opacity', 0.55);
+    svg.append('path').datum(mo).attr('d', d3.area().x((d) => x(d.t)).y0(yM(0)).y1((d) => yM(Math.min(0, d.v))).curve(d3.curveMonotoneX))
+      .style('fill', OPP_COLOR).style('opacity', 0.55);
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', moMid).attr('y2', moMid).style('stroke', 'var(--cds-chart-reference)');
+    svg.append('text').attr('class', 'lbl').attr('x', m.l - 8).attr('y', moTop + 10).attr('text-anchor', 'end').text(me);
+    svg.append('text').attr('class', 'lbl').attr('x', m.l - 8).attr('y', moTop + moH).attr('text-anchor', 'end').text(opp);
+    // goals: on the win-chance line, and as ticks at the momentum edge
+    goals.forEach((s) => {
+      const v = wpAt(s.gt + 1);
+      const c = colorOf(s);
+      if (v != null) svg.append('circle').attr('cx', x(s.gt)).attr('cy', yW(v)).attr('r', 4.5)
+        .style('fill', 'var(--color-panel)').style('stroke', c).style('stroke-width', 2.5);
+      svg.append('line').attr('x1', x(s.gt)).attr('x2', x(s.gt)).attr('y1', mine(s) ? moTop : moTop + moH).attr('y2', mine(s) ? moTop + 9 : moTop + moH - 9)
+        .style('stroke', c).style('stroke-width', 2);
+    });
+    // readout + crosshair
+    const read = document.createElement('p'); read.className = 'gf-read'; read.setAttribute('aria-live', 'polite');
+    const score = (t) => { let a = 0, b = 0; goals.forEach((s) => { if (s.gt <= t) { if (mine(s)) a++; else b++; } }); return me + ' ' + a + '–' + b + ' ' + opp; };
+    const idle = () => {
+      const first = wp.length ? wp[0].v : null;
+      read.textContent = (first != null ? me + ' started with a ' + Math.round(first) + '% win chance. ' : '') + 'Point at or tap the charts to replay the game.';
+    };
+    idle();
+    el.append(read);
+    const cross = svg.append('line').attr('y1', m.t).attr('y2', moTop + moH).style('stroke', 'var(--color-fg-muted)').style('display', 'none');
+    let mapHighlight = () => {};
+    const move = (ev) => {
+      const [px] = d3.pointer(ev, svg.node());
+      const sx = px * W / svg.node().getBoundingClientRect().width;
+      const t = Math.max(0, Math.min(end, Math.round(x.invert(sx))));
+      cross.style('display', null).attr('x1', x(t)).attr('x2', x(t));
+      const v = wpAt(t), mv = mo[Math.min(mo.length - 1, Math.round(t / MSTEP))].v;
+      const push = Math.abs(mv) < 0.02 ? 'even' : (mv > 0 ? me : opp) + ' pushing (' + fmt2(Math.abs(mv)) + ' xG/min)';
+      read.textContent = gameClock(t) + ' · ' + score(t) + (v != null ? ' · ' + me + ' win chance ' + (v > 99.5 ? 'over 99' : v < 0.5 ? 'under 1' : Math.round(v)) + '%' : '') + ' · ' + push;
+      mapHighlight(t);
+    };
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', moTop + moH - m.t).style('fill', 'transparent')
+      .on('pointermove', move).on('pointerdown', move)
+      .on('pointerleave', () => { cross.style('display', 'none'); idle(); mapHighlight(null); });
+
+    // ----- shot map: me attacking right, the opponent left
+    const mapHead = document.createElement('div'); mapHead.className = 'sm-head';
+    const mh = document.createElement('h4'); mh.textContent = 'Shot map';
+    const perOpts = [['all', 'All']].concat(pers.map((p) => [String(p), perName(p)]));
+    mapHead.append(mh, toggleGroup('Period', perOpts, state.flowPer, (v) => { state.flowPer = v; builtFrom.delete(el); dash.draw('gameFlow'); }));
+    el.append(mapHead, shotKey());
+    const mapShots = shots.filter((s) => state.flowPer === 'all' || String(s.per) === state.flowPer)
+      .map((s) => Object.assign(Object.create(s), mine(s) ? {} : { x: -s.x, y: -s.y }));
+    const wrap = document.createElement('div'); wrap.className = 'sm-rink sm-full';
+    const dir = document.createElement('div'); dir.className = 'sm-dir'; dir.setAttribute('aria-hidden', 'true');
+    const dl = document.createElement('span'), dr = document.createElement('span');
+    dl.textContent = '← ' + opp + ' shooting'; dr.textContent = me + ' shooting →';
+    dl.style.color = OPP_COLOR; dr.style.color = dash.colors[0];
+    dir.append(dl, dr);
+    wrap.append(dir);
+    el.append(wrap);
+    const msvg = d3.create('svg').attr('viewBox', '-101 -43.5 202 87').attr('width', '100%').attr('role', 'img')
+      .attr('aria-label', 'Shot map: ' + me + ' shooting right, ' + opp + ' shooting left');
+    wrap.appendChild(msvg.node());
+    const mg = drawRink(msvg, false);
+    const marks = drawShots(mg, mapShots, colorOf);
+    shotPicker(msvg, mg, mapShots, (s) => shotLines(s, mine(s) ? me : opp, null), (s, test) => {
+      const url = goalClip(game.id, s, mine(s) ? me : opp);
+      if (!test) openClip(url);
+      return !!url;
+    });
+    mapHighlight = (t) => {
+      if (t == null) { marks.style('opacity', null); return; }
+      marks.style('opacity', (s) => (s.gt <= t && s.gt > t - 120 ? 1 : 0.12));
+    };
+    // totals
+    const tot = (own) => {
+      const ss = mapShots.filter((s) => mine(s) === own);
+      return { sog: ss.filter((s) => s.res === 'S' || s.res === 'G').length, att: ss.length, xg: d3.sum(ss, (s) => s.xg || 0), g: ss.filter((s) => s.res === 'G').length };
+    };
+    const a = tot(true), b = tot(false);
+    const sum = document.createElement('p'); sum.className = 'sm-sum';
+    sum.textContent = (state.flowPer === 'all' ? '' : perName(+state.flowPer) + ': ') +
+      me + ' ' + a.sog + ' shots on goal (' + a.att + ' attempts), ' + fmt1(a.xg) + ' expected goals, ' + a.g + (a.g === 1 ? ' goal' : ' goals') + ' · ' +
+      opp + ' ' + b.sog + ' shots on goal (' + b.att + ' attempts), ' + fmt1(b.xg) + ' expected goals, ' + b.g + (b.g === 1 ? ' goal' : ' goals') + '.';
+    el.append(sum);
   });
 })();
 

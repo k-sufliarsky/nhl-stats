@@ -12,10 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="theme.css?v=20261118a">
-<link rel="stylesheet" href="app.css?v=20261118a">
+<link rel="stylesheet" href="theme.css?v=20261201e">
+<link rel="stylesheet" href="app.css?v=20261201e">
 <script src="vendor/d3.min.js"></script>
-<script src="runtime.js?v=20261118a"></script>
+<script src="runtime.js?v=20261201e"></script>
 </head>
 <body>
 <header class="app-head" id="top">
@@ -134,6 +134,7 @@
       </div>
       <div class="hr-chart" data-source="rolling" data-draw="playerChart"></div>
       <div class="pt-stats" data-source="rolling season" data-draw="playerStats"></div>
+      <div class="pt-shots" data-source="rolling ratings goals" data-draw="playerShots"></div>
     </section>
       </div>
       <div class="psplit" id="split-hot">
@@ -193,6 +194,7 @@
       <select id="hr-game" class="dash-select" data-draw="gamePick" aria-label="Game" data-source="ratings"></select>
       <span data-draw="gameLinks">—</span>
     </div>
+    <div class="gflow" data-source="ratings goals" data-draw="gameFlow"></div>
     <div class="hr-scroll">
       <table class="hr-full" data-source="ratings" data-row-key="game_id,player_id" aria-label="Skater ratings for the selected game">
         <thead><tr>
@@ -369,6 +371,6 @@
   <a href="https://github.com/k-sufliarsky/nhl-stats">Source and licensing notes on GitHub</a>.
 </footer>
 </main>
-<script src="app.js?v=20261118a"></script>
+<script src="app.js?v=20261201e"></script>
 </body>
 </html>

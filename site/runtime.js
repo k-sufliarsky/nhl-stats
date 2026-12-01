@@ -62,6 +62,8 @@
 
   function data(id) {
     if (calcs[id]) return calcValue(id);
+    // Per-team game flow (shots, power plays, win chance): 'shots:MTL' loads data/shots/MTL.json on first use.
+    if (!SOURCES[id] && /^shots:[A-Z]{3}$/.test(id)) SOURCES[id] = { url: 'data/shots/' + id.slice(6) + '.json', type: 'json' };
     if (!SOURCES[id]) return { status: 'missing', data: [] };
     return loaded[id] || load(id);
   }

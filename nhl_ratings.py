@@ -33,6 +33,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 
+import game_flow as GF
 import rating_model as M
 
 WEB = "https://api-web.nhle.com/v1"
@@ -185,7 +186,7 @@ def parse_game(gid, box, pbp, shifts):
                     if len(sit) == 4 and sit.isdigit():
                         ag, a_s, h_s, hg = map(int, sit)
                         own, opp, opp_goalie = (h_s, a_s, ag) if is_home else (a_s, h_s, hg)
-                    shots.append(dict(gid=gid, team=team, shooter=shooter, goalie=d.get("goalieInNetId"),
+                    shots.append(dict(gid=gid, eid=pl.get("eventId"), team=team, shooter=shooter, goalie=d.get("goalieInNetId"),
                                       goal=int(kind == "goal"), dist=geo[0], angle=geo[1],
                                       rebound=rebound, rush=rush, shot_type=d.get("shotType") or "",
                                       pp=own > opp, sh=own < opp, en=opp_goalie == 0 or not d.get("goalieInNetId"),
@@ -817,6 +818,14 @@ def main():
     games_out, goals_out = league_games(all_ids, boxes, {gid: pbp for gid, _, pbp, _ in raw}, by_game, gtype)
     write_csv("nhl_games.csv", games_out, list(games_out[0].keys()))
     write_csv("nhl_goals.csv", goals_out, list(goals_out[0].keys()))
+    # --- shots, power plays and the win chance through each game: one file per team (loaded only when needed)
+    p_home = {g["game_id"]: g["winner_pregame_prob"] if g["winner"] == g["home"] else 1 - g["winner_pregame_prob"] for g in games_out}
+    flows = GF.team_files(all_ids, boxes, {gid: pbp for gid, _, pbp, _ in raw}, parsed, p_home, model.get("winprob") if model else None)
+    shots_dir = os.path.join(a.out, "shots")
+    os.makedirs(shots_dir, exist_ok=True)
+    for t, body in flows.items():
+        with open(os.path.join(shots_dir, f"{t}.json"), "w") as f:
+            json.dump(body, f, separators=(",", ":"))
     rating_of = {(r["game_id"], r["player_id"]): r["rating"] for r in rows}
     lines = [u for gid, box, pbp, sh in raw for u in lines_for_game(gid, box, pbp, sh, rating_of)]
     write_csv("nhl_lines.csv", lines, list(lines[0].keys()))

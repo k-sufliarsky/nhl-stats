@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 
+import game_flow as GF
 import nhl_ratings as N
 import rating_model as M
 
@@ -118,13 +119,65 @@ def fit_expected(games, rows, train, check, f):
     return out
 
 
+def winprob_games(seasons):
+    """[(pbp, home pre-game chance, home won)] per season. The pre-game chance is worked out the way the site does
+    it (points % shrunk toward last season's, plus home ice, through log5), from the results before each game day."""
+    out, last_pct = {}, {}
+    for season in seasons:
+        sid, first, last = N.season_window(season)
+        ids = [g for g in N.league_game_ids(first, 2, last) if str(g)[:4] == str(season)[:4]]
+        with ThreadPoolExecutor(8) as ex:
+            raw = sorted(ex.map(N.load_game, ids), key=lambda g: (g[1]["gameDate"], g[0]))
+        rec = defaultdict(lambda: [0, 0])          # team -> [games, points]
+        games, day, todays = [], None, []
+        def settle():
+            for h, a, hp, ap in todays:
+                for t, pts in ((h, hp), (a, ap)):
+                    rec[t][0] += 1; rec[t][1] += pts
+            todays.clear()
+        for gid, box, pbp, _ in raw:
+            if box["gameDate"] != day:
+                settle(); day = box["gameDate"]
+            h, a = box["homeTeam"], box["awayTeam"]
+            def strength(t):
+                gp, pts = rec[t]
+                pct = pts / (2 * gp) if gp else 0.5
+                return (gp * pct + N.PRIOR_GAMES * last_pct.get(t, 0.5)) / (gp + N.PRIOR_GAMES)
+            p_home = N.log5(min(strength(h["abbrev"]) + N.HOME_EDGE, 0.95), strength(a["abbrev"]))
+            hw = h["score"] > a["score"]
+            ot = (box.get("gameOutcome") or {}).get("lastPeriodType", "REG") != "REG"
+            todays.append((h["abbrev"], a["abbrev"], 2 if hw else (1 if ot else 0), 0 if hw and not ot else (1 if hw else 2)))
+            games.append((pbp, p_home, hw))
+        settle()
+        last_pct = {t: pts / (2 * gp) for t, (gp, pts) in rec.items() if gp}
+        out[season] = games
+        print(f"{season}: {len(games)} games for the win-chance model", file=sys.stderr)
+    return out
+
+
+def fit_winprob(train, check):
+    g = winprob_games(list(train) + ([check] if check else []))
+    wp = GF.fit_winprob([x for s in train for x in g[s]])
+    if check:
+        wp["check"] = GF.check_winprob(g[check], wp)
+    return wp
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--train", nargs="+", default=["20242025", "20252026"])
     ap.add_argument("--check", default="20262027", help="season used only to check the model (out of sample)")
     ap.add_argument("--expected-only", action="store_true", help="only (re)fit the expected game score; keep the rest of model.json")
+    ap.add_argument("--winprob-only", action="store_true", help="only (re)fit the in-game win chance; keep the rest of model.json")
     a = ap.parse_args()
     t0 = time.time()
+    if a.winprob_only:
+        model = M.load()
+        model["winprob"] = fit_winprob(a.train, a.check)
+        print(json.dumps(model["winprob"], indent=1), file=sys.stderr)
+        with open(os.path.join(M.MODEL_DIR, "model.json"), "w") as f:
+            json.dump(model, f, indent=1)
+        return
     train = {s: season_games(s) for s in a.train}
     check = season_games(a.check) if a.check and a.check not in a.train else []
     last = a.train[-1]
@@ -239,8 +292,9 @@ def main():
     if check:
         rows[a.check] = ck_rows; games[a.check] = check
     expected = fit_expected(games, rows, a.train, a.check, filters["form"])
+    winprob = fit_winprob(a.train, a.check)
     os.makedirs(M.MODEL_DIR, exist_ok=True)
-    model = dict(expected=expected, built=time.strftime("%Y-%m-%d"), trained_on=a.train, checked_on=a.check, xg=xg,
+    model = dict(expected=expected, winprob=winprob, built=time.strftime("%Y-%m-%d"), trained_on=a.train, checked_on=a.check, xg=xg,
                  xg_onice_weight=round(k, 4), filters=filters, trade_games=M.TRADE_GAMES,
                  rapm=dict(penalty=lam, cv_error=errs), checks=checks)
     with open(os.path.join(M.MODEL_DIR, "model.json"), "w") as f:

@@ -369,3 +369,34 @@ details.how a { color: inherit; }
 .hr details#method .method-body { columns: 2 340px; column-gap: 40px; margin-top: 10px; }
 .hr details#method .method-body p { max-width: none; margin: 0 0 12px; break-inside: avoid-column; }
 
+
+/* Shot maps and game flow */
+:root { --rink-ice: var(--color-panel); --rink-line: var(--color-border-line);
+  --rink-red: color-mix(in oklab, #d03b3b 55%, var(--color-panel)); --rink-blue: color-mix(in oklab, #2a78d6 55%, var(--color-panel)); }
+.pt-shots { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.pt-shots:empty { display: none; }
+.sm-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.sm-head h4 { margin: 0 auto 0 0; font-size: var(--cds-font-size-body, 14px); font-weight: 600; }
+.sm-key { gap: 6px 14px; }
+.sm-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; }
+.sm-goal { background: var(--series-1); }
+.sm-saved { border: 1.5px solid var(--series-1); }
+.sm-miss { width: auto; height: auto; border-radius: 0; color: var(--series-1); font-style: normal; font-weight: 700; line-height: 1; }
+.sm-block { width: 0; height: 0; border-radius: 0; border-left: 9px solid color-mix(in oklab, var(--series-1) 35%, transparent); border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+.sm-size { color: var(--color-fg-muted); }
+.sm-rink { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 12px; padding: 10px; touch-action: manipulation; }
+.sm-rink svg { display: block; width: 100%; height: auto; cursor: crosshair; }
+.sm-half svg { max-height: 420px; }
+.sm-sum { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg); line-height: 1.5; }
+.sm-note { margin: 0; }
+.gflow { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 18px; }
+.gflow:empty { display: none; }
+.gf-head h3 { margin: 0; }
+.gf-chart { min-height: 0; padding: 6px 0 2px; }
+.gf-chart .gf-title { font-weight: 600; fill: var(--color-fg); }
+.gf-read { margin: 0; min-height: 1.5em; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.gf-sw-pp { display: inline-block; width: 16px; height: 10px; border-radius: 2px; background: color-mix(in oklab, var(--color-fg) 12%, transparent); }
+.sm-dir { display: flex; justify-content: space-between; font-size: var(--cds-font-size-caption); font-weight: 600; margin: 0 4px 4px; }
+@media (max-width: 640px) { .sm-head h4 { flex-basis: 100%; } .sm-rink { padding: 6px; } }
+/* The team picker scrolls away with the page (four rows of logos are too tall to keep pinned); the view tabs stay. */
+.scope { position: relative; top: auto; }
