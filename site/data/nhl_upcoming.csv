@@ -1,10 +1,4 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020436,2026-12-01,2026-12-02T00:00:00Z,CGY,DET,Little Caesars Arena,SNW,57,43,J. Farabee,56.32,D. Tarasov,60.45,https://www.nhl.com/gamecenter/2026020436
-2026020438,2026-12-01,2026-12-02T00:00:00Z,FLA,NYI,UBS Arena,,53,47,M. Tkachuk,60.89,M. Schaefer,62.35,https://www.nhl.com/gamecenter/2026020438
-2026020439,2026-12-01,2026-12-02T00:00:00Z,VAN,WSH,Capital One Arena,SNP,77,23,E. Pettersson,51.33,J. Chychrun,57.75,https://www.nhl.com/gamecenter/2026020439
-2026020437,2026-12-01,2026-12-02T00:30:00Z,SJS,NJD,Prudential Center,"ESPN+, HULU, Disney+, SN+",71,29,M. Celebrini,64.44,J. Hughes,67.52,https://www.nhl.com/gamecenter/2026020437
-2026020440,2026-12-01,2026-12-02T01:00:00Z,COL,BOS,TD Garden,"TNT, truTV, HBO MAX, TVAS",46,54,C. Makar,64.91,D. Pastrnak,63.72,https://www.nhl.com/gamecenter/2026020440
-2026020441,2026-12-01,2026-12-02T01:00:00Z,BUF,EDM,Rogers Place,"SN, SN1, TVAS2",65,35,Z. Benson,63.48,C. McDavid,70.72,https://www.nhl.com/gamecenter/2026020441
-2026020442,2026-12-01,2026-12-02T02:40:00Z,DAL,SEA,Climate Pledge Arena,,39,61,J. Robertson,60.65,J. McCann,55.0,https://www.nhl.com/gamecenter/2026020442
-2026020443,2026-12-01,2026-12-02T03:00:00Z,MIN,ANA,Honda Center,TVAS,30,70,K. Kaprizov,67.21,M. Granlund,55.63,https://www.nhl.com/gamecenter/2026020443
-2026020444,2026-12-01,2026-12-02T03:00:00Z,VGK,LAK,Crypto.com Arena,"SN, TVAS2",37,63,M. Marner,64.42,A. Panarin,62.5,https://www.nhl.com/gamecenter/2026020444
+2026020445,2026-12-02,2026-12-03T00:30:00Z,TBL,MTL,Centre Bell,"TNT, truTV, HBO MAX, Prime",48,52,B. Hagel,67.5,L. Hutson,62.71,https://www.nhl.com/gamecenter/2026020445
+2026020446,2026-12-02,2026-12-03T01:00:00Z,PIT,STL,Enterprise Center,,66,34,E. Malkin,56.83,L. Mailloux,58.8,https://www.nhl.com/gamecenter/2026020446
+2026020447,2026-12-02,2026-12-03T02:30:00Z,WPG,UTA,Delta Center,,56,44,M. Scheifele,59.86,M. Sergachev,60.89,https://www.nhl.com/gamecenter/2026020447
