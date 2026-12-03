@@ -1618,10 +1618,11 @@
   }
 
   // A rink in feet: x runs −100…100 along the ice (nets at ±89), y −42.5…42.5 across it.
-  // half: just the attacking end, turned so the net is at the top.
+  // half: just the attacking end.
   function drawRink(svg, half) {
-    const g = svg.append('g').attr('class', 'rink');
-    if (half) g.attr('transform', 'rotate(-90)');
+    // The NHL's y axis points up as seen on TV (for a team shooting right, +y is the shooter's left); SVG's points
+    // down, so flip it. The half rink is then turned so the net is at the top, seen from the shooter's side.
+    const g = svg.append('g').attr('class', 'rink').attr('transform', half ? 'rotate(-90) scale(1,-1)' : 'scale(1,-1)');
     const line = 'var(--rink-line)', red = 'var(--rink-red)', blue = 'var(--rink-blue)';
     g.append('rect').attr('x', -100).attr('y', -42.5).attr('width', 200).attr('height', 85).attr('rx', 28)
       .style('fill', 'var(--rink-ice)').style('stroke', line).style('stroke-width', 0.6);
