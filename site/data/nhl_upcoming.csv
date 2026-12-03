@@ -1,4 +1,13 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020445,2026-12-02,2026-12-03T00:30:00Z,TBL,MTL,Centre Bell,"TNT, truTV, HBO MAX, Prime",48,52,B. Hagel,67.5,L. Hutson,62.71,https://www.nhl.com/gamecenter/2026020445
-2026020446,2026-12-02,2026-12-03T01:00:00Z,PIT,STL,Enterprise Center,,66,34,E. Malkin,56.83,L. Mailloux,58.8,https://www.nhl.com/gamecenter/2026020446
-2026020447,2026-12-02,2026-12-03T02:30:00Z,WPG,UTA,Delta Center,,56,44,M. Scheifele,59.86,M. Sergachev,60.89,https://www.nhl.com/gamecenter/2026020447
+2026020448,2026-12-03,2026-12-04T00:00:00Z,FLA,TOR,Scotiabank Arena,TVAS,39,61,M. Tkachuk,61.29,A. Matthews,63.59,https://www.nhl.com/gamecenter/2026020448
+2026020449,2026-12-03,2026-12-04T00:00:00Z,NJD,OTT,Canadian Tire Centre,,52,48,J. Hughes,67.36,J. Sanderson,61.48,https://www.nhl.com/gamecenter/2026020449
+2026020450,2026-12-03,2026-12-04T00:00:00Z,COL,DET,Little Caesars Arena,,29,71,C. Makar,65.78,A. DeBrincat,59.52,https://www.nhl.com/gamecenter/2026020450
+2026020451,2026-12-03,2026-12-04T00:00:00Z,SJS,NYR,Madison Square Garden,,59,41,M. Celebrini,64.11,A. Fox,65.11,https://www.nhl.com/gamecenter/2026020451
+2026020453,2026-12-03,2026-12-04T00:00:00Z,CBJ,CAR,Lenovo Center,,85,15,Z. Werenski,61.56,J. Blake,66.59,https://www.nhl.com/gamecenter/2026020453
+2026020452,2026-12-03,2026-12-04T00:30:00Z,NYI,PHI,Xfinity Mobile Arena,"ESPN+, HULU, Disney+, SN+",44,56,M. Schaefer,61.93,T. Konecny,51.6,https://www.nhl.com/gamecenter/2026020452
+2026020454,2026-12-03,2026-12-04T01:00:00Z,CHI,NSH,Bridgestone Arena,,67,33,C. Bedard,56.27,R. Josi,59.78,https://www.nhl.com/gamecenter/2026020454
+2026020455,2026-12-03,2026-12-04T01:00:00Z,BUF,CGY,Scotiabank Saddledome,SN1,44,56,Z. Benson,63.48,J. Farabee,56.59,https://www.nhl.com/gamecenter/2026020455
+2026020456,2026-12-03,2026-12-04T01:00:00Z,WSH,EDM,Rogers Place,"SN, TVAS2",66,34,J. Chychrun,57.75,C. McDavid,71.03,https://www.nhl.com/gamecenter/2026020456
+2026020457,2026-12-03,2026-12-04T03:00:00Z,DAL,SEA,Climate Pledge Arena,"ESPN+, HULU, Disney+, SN+",36,64,J. Robertson,60.85,J. McCann,55.0,https://www.nhl.com/gamecenter/2026020457
+2026020458,2026-12-03,2026-12-04T03:00:00Z,UTA,VGK,T-Mobile Arena,SN360,59,41,M. Sergachev,60.93,M. Marner,63.78,https://www.nhl.com/gamecenter/2026020458
+2026020459,2026-12-03,2026-12-04T03:00:00Z,MIN,LAK,Crypto.com Arena,,32,68,K. Kaprizov,66.63,A. Panarin,62.86,https://www.nhl.com/gamecenter/2026020459

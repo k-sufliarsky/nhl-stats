@@ -2776,3 +2776,21 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020444,3,REG,01:30,LAK,Quinton Byfield,"Brandt Clarke, Alex Laferriere",PP,1-3 (VGK-LAK),https://nhl.com/video/vgk-lak-byfield-scores-ppg-against-carter-hart-6409132941112
 2026020444,3,REG,07:09,VGK,Victor Olofsson,"Tomas Hertl, Mitch Marner",PP,2-3 (VGK-LAK),https://nhl.com/video/vgk-lak-olofsson-scores-ppg-against-darcy-kuemper-6409133732112
 2026020444,3,REG,10:00,VGK,William Karlsson,"Dylan Coghlan, Rasmus Andersson",EV,3-3 (VGK-LAK),https://nhl.com/video/vgk-lak-karlsson-scores-goal-against-darcy-kuemper-6409133844112
+2026020445,2,REG,15:15,TBL,Lucas Mercuri,"Scott Sabourin, Jake Guentzel",EV,1-0 (TBL-MTL),https://nhl.com/video/tbl-mtl-mercuri-scores-goal-against-jacob-fowler-6409185570112
+2026020445,3,REG,01:34,MTL,Juraj Slafkovský,"Lane Hutson, David Reinbacher",EV,1-1 (TBL-MTL),https://nhl.com/video/tbl-mtl-slafkovsky-scores-goal-against-andrei-vasilevskiy-6409188444112
+2026020445,3,REG,09:52,TBL,Sam O'Reilly,"John Carlson, Brayden Point",EV,2-1 (TBL-MTL),https://nhl.com/video/tbl-mtl-o-reilly-scores-goal-against-jacob-fowler-6409188152112
+2026020446,1,REG,13:36,STL,Colton Parayko,"Pavel Buchnevich, Aleksanteri Kaskimaki",EV,0-1 (PIT-STL),https://nhl.com/video/pit-stl-parayko-scores-goal-against-arturs-silovs-6409185629112
+2026020446,1,REG,18:20,PIT,Spencer Stastney,"Sidney Crosby, Rickard Rakell",EV,1-1 (PIT-STL),https://nhl.com/video/spencer-stastney-with-a-goal-vs-st-louis-blues-6409186704112
+2026020446,2,REG,01:22,PIT,Evgeni Malkin,"Kaedan Korczak, Ben Kindel",EV,2-1 (PIT-STL),https://nhl.com/video/pit-stl-malkin-scores-goal-against-joel-hofer-6409187237112
+2026020446,2,REG,04:47,STL,Jake Neighbours,"Philip Broberg, Jimmy Snuggerud",PP,2-2 (PIT-STL),https://nhl.com/video/pit-stl-neighbours-scores-ppg-against-arturs-silovs-6409187824112
+2026020446,3,REG,17:26,PIT,Ben Kindel,"Evgeni Malkin, Erik Karlsson",EV,3-2 (PIT-STL),https://nhl.com/video/pit-stl-kindel-scores-goal-against-joel-hofer-6409190080112
+2026020447,1,REG,04:05,WPG,Adam Lowry,"Neal Pionk, Viggo Björck",EV,1-0 (WPG-UTA),https://nhl.com/video/wpg-uta-lowry-scores-goal-against-karel-vejmelka-6409187472112
+2026020447,1,REG,09:49,UTA,Clayton Keller,,EV,1-1 (WPG-UTA),https://nhl.com/video/wpg-uta-keller-scores-goal-against-stuart-skinner-6409188461112
+2026020447,1,REG,18:55,UTA,Vincent Trocheck,Jack McBain,SH,1-2 (WPG-UTA),https://nhl.com/video/wpg-uta-trocheck-scores-shg-against-stuart-skinner-6409189663112
+2026020447,2,REG,03:52,WPG,Adam Lowry,Alex Iafallo,EV,2-2 (WPG-UTA),https://nhl.com/video/wpg-uta-lowry-scores-goal-against-karel-vejmelka-6409191552112
+2026020447,2,REG,04:16,WPG,Morgan Barron,"Dawson Mercer, Dylan Samberg",EV,3-2 (WPG-UTA),https://nhl.com/video/wpg-uta-barron-scores-goal-against-karel-vejmelka-6409191361112
+2026020447,2,REG,15:29,UTA,Anders Lee,"Gregor Biber, Vincent Trocheck",EV,3-3 (WPG-UTA),https://nhl.com/video/wpg-uta-lee-scores-goal-against-stuart-skinner-6409191683112
+2026020447,2,REG,16:57,UTA,Clayton Keller,"Kevin Stenlund, Jack McBain",EV,3-4 (WPG-UTA),https://nhl.com/video/wpg-uta-keller-scores-goal-against-stuart-skinner-6409192372112
+2026020447,3,REG,04:37,WPG,Dylan Samberg,Brayden Yager,PP,4-4 (WPG-UTA),https://nhl.com/video/wpg-uta-samberg-scores-ppg-against-karel-vejmelka-6409194114112
+2026020447,3,REG,06:22,WPG,Alex Iafallo,"Cole Perfetti, Elias Salomonsson",EV,5-4 (WPG-UTA),https://nhl.com/video/wpg-uta-iafallo-scores-goal-against-karel-vejmelka-6409193435112
+2026020447,3,REG,19:11,UTA,Vincent Trocheck,"Anders Lee, Dylan Guenther",PP,5-5 (WPG-UTA),https://nhl.com/video/wpg-uta-trocheck-scores-goal-against-stuart-skinner-6409194729112
