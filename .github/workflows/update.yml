@@ -3,6 +3,8 @@ name: Update data and publish site
 # A quick check runs often and asks: has the last game day finished, has it been HOURS_AFTER_LAST_START hours
 # since its last game started, and is it not processed yet? Only then does the full update run: recompute ratings,
 # commit the new data, publish the site.
+# In between, twice a day (morning and afternoon, US Eastern) and whenever the published list has fallen behind the
+# NHL schedule, it refreshes just the upcoming games (a minute's work, no ratings recomputed) and republishes.
 # GitHub's scheduler is best-effort and often skips runs at :00 and :30, so the checks run at odd minutes:
 # twice an hour overnight (US Eastern), and hourly the rest of the day so a skipped night is caught up next morning.
 # GitHub drops many scheduled runs, so a scheduled run that finds tonight's games under way doesn't give up: its
@@ -104,6 +106,12 @@ jobs:
           pip install -r requirements.txt
           python nhl_ratings.py
 
+      - name: Refresh just the upcoming games
+        if: steps.check.outputs.update != 'true' && steps.check.outputs.refresh == 'true'
+        run: |
+          pip install -r requirements.txt
+          python nhl_ratings.py --upcoming-only
+
       - name: Save NHL API cache
         if: steps.check.outputs.update == 'true'
         uses: actions/cache/save@v6
@@ -113,7 +121,9 @@ jobs:
 
       - name: Commit new data
         id: commit
-        if: steps.check.outputs.update == 'true'
+        if: steps.check.outputs.update == 'true' || steps.check.outputs.refresh == 'true'
+        env:
+          MESSAGE: ${{ steps.check.outputs.update == 'true' && format('Update data through {0}', steps.check.outputs.game_day) || 'Refresh upcoming games' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -121,7 +131,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "Update data through ${{ steps.check.outputs.game_day }}"
+            git commit -m "$MESSAGE"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

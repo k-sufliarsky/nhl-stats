@@ -669,6 +669,27 @@ def upcoming_games(rows, gtype):
     return out
 
 
+UP_COLS = ["game_id", "date", "start_utc", "away", "home", "venue", "tv_national", "home_win_pct", "away_win_pct",
+           "away_star", "away_star_avg", "home_star", "home_star_avg", "gamecenter_url"]
+
+
+def refresh_upcoming(out):
+    """Rewrite only nhl_upcoming.csv (and the time it was written, in nhl_meta.json) from today's NHL schedule,
+    using the player ratings already published. Cheap: run between full updates to keep the schedule current."""
+    meta_path = os.path.join(out, "nhl_meta.json")
+    meta = json.load(open(meta_path))
+    with open(os.path.join(out, "nhl_ratings.csv"), newline="") as f:
+        rows = [dict(r, rating=float(r["rating"])) for r in csv.DictReader(f) if r["rating"]]
+    upcoming = upcoming_games(rows, 3 if meta.get("playoffs") else 2)
+    with open(os.path.join(out, "nhl_upcoming.csv"), "w", newline="") as f:
+        wr = csv.DictWriter(f, UP_COLS, extrasaction="ignore"); wr.writeheader(); wr.writerows(upcoming)
+    meta["upcoming_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with open(meta_path, "w") as f:
+        json.dump(meta, f, indent=1)
+    day = upcoming[0]["date"] if upcoming else "none"
+    print(f"Upcoming games refreshed: {len(upcoming)} on {day}", file=sys.stderr)
+
+
 # ----------------------------------------------------------------------------- per-player summary
 def player_table(rows, model, priors):
     """One row per player: current ratings, where he started the season, and teammate-adjusted 5v5 impact (RAPM)."""
@@ -728,9 +749,13 @@ def main():
     ap.add_argument("--playoffs", action="store_true", help="rate playoff games instead of the regular season")
     ap.add_argument("--team", help="team code such as MTL: also print its summary and write <team>_ratings.csv")
     ap.add_argument("--out", default=os.path.join(HERE, "site", "data"), help="where to write the files (default: site/data)")
+    ap.add_argument("--upcoming-only", action="store_true",
+                    help="only refresh nhl_upcoming.csv from the NHL schedule, using the ratings already in --out")
     a = ap.parse_args()
     if a.team:
         a.team = a.team.upper()
+    if a.upcoming_only:
+        return refresh_upcoming(a.out)
 
     gtype = 3 if a.playoffs else 2
     season_id, first_day, last_day = season_window(a.season)
@@ -831,13 +856,12 @@ def main():
     write_csv("nhl_lines.csv", lines, list(lines[0].keys()))
     standings = write_standings_and_logos(a.out)
     upcoming = upcoming_games(rows, gtype)
-    up_cols = ["game_id", "date", "start_utc", "away", "home", "venue", "tv_national", "home_win_pct", "away_win_pct",
-               "away_star", "away_star_avg", "home_star", "home_star_avg", "gamecenter_url"]
-    write_csv("nhl_upcoming.csv", upcoming, up_cols)
+    write_csv("nhl_upcoming.csv", upcoming, UP_COLS)
     players = player_table(rows, model, priors)
     write_csv("nhl_players.csv", players, list(players[0].keys()))
     meta = dict(season=str(season_id), playoffs=a.playoffs, games=len(all_ids), generated=time.strftime("%Y-%m-%d"),
-                generated_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), last_game_day=max(g["date"] for g in games_out),
+                generated_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                upcoming_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), last_game_day=max(g["date"] for g in games_out),
                 reference=ref, scale="rank -> 50 + %g * normal quantile, 0-100" % SPREAD, weights=W, xg_onice_weight=k,
                 xg=dict(shots=len(all_shots), frozen=bool(model), trained_on=model["trained_on"] if model else [str(season_id)],
                         coef=dict(zip(xg_model["names"], xg_model["coef"]))),

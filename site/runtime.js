@@ -8,7 +8,7 @@
     goals: { url: 'data/nhl_goals.csv', type: 'csv' },
     lines: { url: 'data/nhl_lines.csv', type: 'csv' },
     standings: { url: 'data/nhl_standings.csv', type: 'csv' },
-    upcoming: { url: 'data/nhl_upcoming.csv', type: 'csv' },
+    upcoming: { url: 'data/nhl_upcoming.csv', type: 'csv', ver: 'upcoming_at' },   // refreshed between full updates
     players: { url: 'data/nhl_players.csv', type: 'csv' },
     logosLight: { url: 'data/logos-light.json', type: 'json' },
     logosDark: { url: 'data/logos-dark.json', type: 'json' },
@@ -28,16 +28,17 @@
   if (groupUrl && /^[A-Za-z]{4,20}$/.test(groupUrl)) params.group = groupUrl;
 
   // The data files keep their names between updates. nhl_meta.json is always fetched fresh, and its update time
-  // tags every other file's URL, so a browser never reuses data from before the latest update.
-  const version = fetch('data/nhl_meta.json', { cache: 'no-store' })
+  // tags every other file's URL, so a browser never reuses data from before the latest update. (The upcoming games
+  // are refreshed more often than the rest, so they're tagged with their own time.)
+  const metaNow = fetch('data/nhl_meta.json', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
-    .then((m) => (m && m.generated_at) || String(Date.now()))
-    .catch(() => String(Date.now()));
+    .catch(() => null);
   function load(id) {
     const src = SOURCES[id];
     const entry = (loaded[id] = { status: 'loading', data: [], message: null });
-    version
-      .then((v) => {
+    metaNow
+      .then((m) => {
+        const v = (m && (m[src.ver] || m.generated_at)) || String(Date.now());
         const url = src.url + '?v=' + encodeURIComponent(v);
         return src.type === 'csv' ? d3.csv(url) : d3.json(url);
       })

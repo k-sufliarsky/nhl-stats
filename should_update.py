@@ -8,13 +8,18 @@ It's time when the most recent NHL game day (US Eastern date) has finished, i.e.
     (default 3: a game takes about 2.5 hours, plus a little time for the NHL to post recaps), and
   * that game day hasn't been processed yet (site/data/nhl_meta.json -> last_game_day).
 
-Prints `update=true|false` and `game_day=YYYY-MM-DD` lines; in GitHub Actions they're also written to $GITHUB_OUTPUT.
+When there's no full update to do, it also decides whether to refresh just the upcoming games (`refresh=true`):
+  * twice a day, in the morning and afternoon (US Eastern), so start times, TV and win chances are current, and
+  * whenever the published list is behind the NHL schedule (e.g. it still shows a game day that has finished).
+
+Prints `update=true|false`, `refresh=true|false` and `game_day=YYYY-MM-DD` lines; in GitHub Actions they're also written to $GITHUB_OUTPUT.
 
 With --wait (used by scheduled runs): if the newest game day has started but isn't ready yet, keep checking every
 10 minutes until it is, for at most WAIT_HOURS hours (default 5). If it's still not ready then, it prints
 still_waiting=true and the workflow starts a fresh run to carry on. GitHub's scheduler drops most runs, so one run
 that fires mid-evening has to be enough to catch the night's games.
 """
+import csv
 import datetime as dt
 import json
 import os
@@ -26,8 +31,13 @@ from zoneinfo import ZoneInfo
 HOURS = float(os.environ.get("HOURS_AFTER_LAST_START", "3"))
 WAIT_HOURS = float(os.environ.get("WAIT_HOURS", "5"))
 POLL_SECONDS = 600
+# Refresh the upcoming games between ET hours REFRESH_FROM and REFRESH_UNTIL whenever the list is older than
+# REFRESH_EVERY hours: with hourly checks that's once in the morning and once in the afternoon.
+REFRESH_FROM, REFRESH_UNTIL, REFRESH_EVERY = 9, 19, 6
 FORCE = os.environ.get("FORCE", "").lower() in ("1", "true", "yes")
-META = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site", "data", "nhl_meta.json")
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site", "data")
+META = os.path.join(DATA, "nhl_meta.json")
+UPCOMING = os.path.join(DATA, "nhl_upcoming.csv")
 ET = ZoneInfo("America/New_York")
 
 
@@ -75,6 +85,32 @@ def decide(now_utc):
     return FORCE, "", "no games in the last two days" + (" (forced)" if FORCE else ""), None
 
 
+def refresh_due(now_utc):
+    """(refresh, reason): should the upcoming games list be rebuilt from the NHL schedule?"""
+    meta = json.load(open(META)) if os.path.exists(META) else {}
+    gtype = 3 if meta.get("playoffs") else 2
+    listed = set()
+    if os.path.exists(UPCOMING):
+        with open(UPCOMING, newline="") as f:
+            listed = {r["date"] for r in csv.DictReader(f)}
+    # The day the list should show: the first day from today (ET) with a game still to finish, as nhl_ratings.py picks it.
+    today = now_utc.astimezone(ET).date().isoformat()
+    want = ""
+    for d in get(f"https://api-web.nhle.com/v1/schedule/{today}").get("gameWeek", []):
+        if any(g.get("gameType") == gtype and g.get("gameState") not in ("OFF", "FINAL")
+               and g.get("gameScheduleState", "OK") == "OK" for g in d["games"]):
+            want = d["date"]
+            break
+    if listed != ({want} if want else set()):
+        return True, f"upcoming list shows {', '.join(sorted(listed)) or 'nothing'}, the schedule says {want or 'nothing'}"
+    written = meta.get("upcoming_at") or meta.get("generated_at")
+    age = (now_utc - dt.datetime.fromisoformat(written.replace("Z", "+00:00"))).total_seconds() / 3600 if written else 99
+    hour = now_utc.astimezone(ET).hour
+    if want and REFRESH_FROM <= hour < REFRESH_UNTIL and age >= REFRESH_EVERY:
+        return True, f"upcoming list is {age:.0f} h old: twice-daily refresh"
+    return False, f"upcoming list is current ({want or 'no games ahead'}, {age:.0f} h old)"
+
+
 def now():
     return dt.datetime.now(dt.timezone.utc)
 
@@ -104,7 +140,12 @@ def decide_waiting(wait):
 if __name__ == "__main__":
     update, day, why, still_waiting = decide_waiting("--wait" in sys.argv[1:])
     print(why, file=sys.stderr)
-    lines = [f"update={'true' if update else 'false'}", f"game_day={day}", f"still_waiting={'true' if still_waiting else 'false'}"]
+    refresh = False
+    if not update and "--wait" not in sys.argv[1:]:
+        refresh, why_r = refresh_due(now())
+        print(why_r, file=sys.stderr)
+    lines = [f"update={'true' if update else 'false'}", f"refresh={'true' if refresh else 'false'}", f"game_day={day}",
+             f"still_waiting={'true' if still_waiting else 'false'}"]
     print("\n".join(lines))
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
