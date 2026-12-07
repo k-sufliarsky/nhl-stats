@@ -1,7 +1,5 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020476,2026-12-06,2026-12-06T20:00:00Z,SJS,PIT,PPG Paints Arena,"NHLN, SN1, TVAS",51,49,M. Celebrini,63.9,E. Malkin,57.36,https://www.nhl.com/gamecenter/2026020476
-2026020477,2026-12-06,2026-12-06T22:00:00Z,NSH,STL,Enterprise Center,SN+,49,51,R. Josi,60.03,D. Holloway,57.93,https://www.nhl.com/gamecenter/2026020477
-2026020478,2026-12-06,2026-12-07T00:00:00Z,OTT,MTL,Centre Bell,TVAS,48,52,J. Sanderson,60.83,L. Hutson,63.97,https://www.nhl.com/gamecenter/2026020478
-2026020479,2026-12-06,2026-12-07T00:00:00Z,EDM,CHI,United Center,SN,29,71,C. McDavid,71.35,C. Bedard,56.27,https://www.nhl.com/gamecenter/2026020479
-2026020480,2026-12-06,2026-12-07T01:00:00Z,WPG,ANA,Honda Center,,50,50,K. Connor,56.97,M. Granlund,55.66,https://www.nhl.com/gamecenter/2026020480
-2026020481,2026-12-06,2026-12-07T01:00:00Z,BUF,SEA,Climate Pledge Arena,"NHLN, SN+",47,53,Z. Benson,62.44,J. McCann,55.0,https://www.nhl.com/gamecenter/2026020481
+2026020482,2026-12-07,2026-12-07T18:00:00Z,COL,NYI,UBS Arena,"NHLN, SN+",37,63,C. Makar,66.88,M. Schaefer,60.1,https://www.nhl.com/gamecenter/2026020482
+2026020483,2026-12-07,2026-12-08T00:00:00Z,CBJ,TBL,Benchmark International Arena,"SN+, TVAS",68,32,Z. Werenski,61.59,B. Hagel,67.5,https://www.nhl.com/gamecenter/2026020483
+2026020484,2026-12-07,2026-12-08T00:00:00Z,NJD,NYR,Madison Square Garden,NHLN,37,63,J. Hughes,67.1,A. Fox,65.32,https://www.nhl.com/gamecenter/2026020484
+2026020485,2026-12-07,2026-12-08T02:00:00Z,WSH,VAN,Rogers Arena,"SN+, TVAS",25,75,C. Hutson,58.37,E. Pettersson,51.25,https://www.nhl.com/gamecenter/2026020485
