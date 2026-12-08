@@ -3015,3 +3015,26 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020481,3,REG,14:39,SEA,Ryan Winterton,"Jacob Melanson, Ben Meyers",EV,2-4 (BUF-SEA),https://nhl.com/video/buf-sea-winterton-scores-goal-against-ukko-pekka-luukkonen-6409366628112
 2026020481,3,REG,15:16,BUF,Konsta Helenius,"Josh Doan, Olen Zellweger",EV,3-4 (BUF-SEA),https://nhl.com/video/buf-sea-helenius-scores-goal-against-niklas-kokko-6409367124112
 2026020481,3,REG,19:53,SEA,Brandon Montour,Nikke Kokko,EN,3-5 (BUF-SEA),https://nhl.com/video/buf-sea-montour-scores-empty-net-goal-6409365867112
+2026020482,2,REG,01:40,COL,Nazem Kadri,"Cale Makar, Gabriel Landeskog",EV,1-0 (COL-NYI),https://nhl.com/video/col-nyi-kadri-scores-goal-against-ilya-sorokin-6409392469112
+2026020482,2,REG,06:24,NYI,Mitchell Chaffee,"Tony DeAngelo, Adam Pelech",EV,1-1 (COL-NYI),https://nhl.com/video/col-nyi-chaffee-scores-goal-against-ilya-nabokov-6409393245112
+2026020483,1,REG,07:45,CBJ,Charlie Coyle,,EV,1-0 (CBJ-TBL),https://nhl.com/video/cbj-tbl-coyle-scores-goal-against-andrei-vasilevskiy-6409404054112
+2026020483,2,REG,15:36,CBJ,Zach Werenski,"Matthew Knies, Kent Johnson",EV,2-0 (CBJ-TBL),https://nhl.com/video/cbj-tbl-werenski-scores-goal-against-andrei-vasilevskiy-6409405896112
+2026020483,3,REG,09:05,TBL,Ilya Mikheyev,Jake Guentzel,EV,2-1 (CBJ-TBL),https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407296112
+2026020483,3,REG,12:59,TBL,Ilya Mikheyev,"Charle-Edouard D'Astous, Andrei Vasilevskiy",EV,2-2 (CBJ-TBL),https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407027112
+2026020484,1,REG,16:12,NJD,Nico Hischier,"Luke Evangelista, Luke Hughes",EV,1-0 (NJD-NYR),https://nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409404382112
+2026020484,2,REG,00:18,NYR,J.T. Miller,"Mika Zibanejad, Adam Fox",PP,1-1 (NJD-NYR),https://nhl.com/video/njd-nyr-miller-scores-ppg-against-connor-hellebuyck-6409405473112
+2026020484,2,REG,01:41,NJD,Luke Evangelista,"Arseny Gritsyuk, Nico Hischier",EV,2-1 (NJD-NYR),https://nhl.com/video/njd-nyr-evangelista-scores-goal-against-joonas-korpisalo-6409403705112
+2026020484,2,REG,04:16,NJD,Timo Meier,"Jack Hughes, Jonas Siegenthaler",EV,3-1 (NJD-NYR),https://nhl.com/video/njd-nyr-meier-scores-goal-against-joonas-korpisalo-6409405682112
+2026020484,2,REG,07:53,NJD,Jonas Siegenthaler,"Nico Hischier, Luke Evangelista",EV,4-1 (NJD-NYR),https://nhl.com/video/njd-nyr-siegenthaler-scores-goal-against-joonas-korpisalo-6409405598112
+2026020484,2,REG,08:08,NJD,Connor Brown,"Nico Hischier, Jack Hughes",PP,5-1 (NJD-NYR),https://nhl.com/video/njd-nyr-brown-scores-ppg-against-joonas-korpisalo-6409404435112
+2026020484,2,REG,10:00,NJD,Jesper Boqvist,"Timo Meier, Luke Evangelista",EV,6-1 (NJD-NYR),https://nhl.com/video/njd-nyr-boqvist-scores-goal-against-joonas-korpisalo-6409405125112
+2026020484,2,REG,13:51,NJD,Nico Hischier,"Arseny Gritsyuk, Anton Silaev",EV,7-1 (NJD-NYR),https://nhl.com/video/njd-nyr-hischier-scores-goal-against-joonas-korpisalo-6409405621112
+2026020484,2,REG,18:59,NYR,Tye Kartye,"Marcus Pettersson, Braden Schneider",EV,7-2 (NJD-NYR),https://nhl.com/video/njd-nyr-kartye-scores-goal-against-connor-hellebuyck-6409405912112
+2026020484,3,REG,03:14,NJD,Luke Hughes,"Jonas Siegenthaler, Luke Evangelista",EV,8-2 (NJD-NYR),https://nhl.com/video/njd-nyr-hughes-scores-goal-against-dylan-garand-6409407121112
+2026020484,3,REG,11:36,NJD,Luke Hughes,Luke Evangelista,EV,9-2 (NJD-NYR),https://nhl.com/video/njd-nyr-hughes-scores-goal-against-dylan-garand-6409407815112
+2026020485,2,REG,03:57,WSH,Ryan Leonard,"Cole Hutson, Alex Tuch",PP,1-0 (WSH-VAN),https://nhl.com/video/wsh-van-leonard-scores-ppg-against-leevi-merilainen-6409407960112
+2026020485,2,REG,10:37,WSH,Cole Hutson,"Ilya Protas, Ryan Leonard",PP,2-0 (WSH-VAN),https://nhl.com/video/wsh-van-hutson-scores-ppg-against-leevi-merilainen-6409409640112
+2026020485,3,REG,04:19,VAN,Arshdeep Bains,"Marco Rossi, Brock Boeser",EV,2-1 (WSH-VAN),https://nhl.com/video/wsh-van-bains-scores-goal-against-logan-thompson-6409410537112
+2026020485,3,REG,07:05,WSH,Boone Jenner,Justin Sourdif,EV,3-1 (WSH-VAN),https://nhl.com/video/boone-jenner-with-a-goal-vs-vancouver-canucks-6409409881112
+2026020485,3,REG,14:55,VAN,Filip Hronek,"Marco Rossi, Liam Ohgren",PP,3-2 (WSH-VAN),https://nhl.com/video/wsh-van-hronek-scores-goal-against-logan-thompson-6409410078112
+2026020485,3,REG,18:12,WSH,Justin Sourdif,"Alex Tuch, Aliaksei Protas",EN,4-2 (WSH-VAN),https://nhl.com/video/wsh-van-sourdif-scores-empty-net-goal-6409410971112
