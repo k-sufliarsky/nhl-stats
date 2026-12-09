@@ -1,4 +1,4 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020496,2026-12-09,2026-12-10T00:00:00Z,DET,NJD,Prudential Center,"TNT, truTV, HBO MAX",77,23,A. DeBrincat,59.28,J. Hughes,67.74,https://www.nhl.com/gamecenter/2026020496
-2026020497,2026-12-09,2026-12-10T00:30:00Z,TOR,DAL,American Airlines Center,Prime,74,26,A. Matthews,63.42,W. Johnston,62.52,https://www.nhl.com/gamecenter/2026020497
-2026020498,2026-12-09,2026-12-10T02:30:00Z,SJS,LAK,Crypto.com Arena,"TNT, truTV, HBO MAX",57,43,M. Celebrini,63.77,A. Panarin,61.0,https://www.nhl.com/gamecenter/2026020498
+2026020496,2026-12-09,2026-12-10T00:00:00Z,DET,NJD,Prudential Center,"TNT, truTV, HBO MAX",77,23,A. DeBrincat,59.17,J. Hughes,67.65,https://www.nhl.com/gamecenter/2026020496
+2026020497,2026-12-09,2026-12-10T00:30:00Z,TOR,DAL,American Airlines Center,Prime,74,26,A. Matthews,63.29,W. Johnston,62.44,https://www.nhl.com/gamecenter/2026020497
+2026020498,2026-12-09,2026-12-10T02:30:00Z,SJS,LAK,Crypto.com Arena,"TNT, truTV, HBO MAX",56,44,M. Celebrini,64.5,A. Panarin,60.96,https://www.nhl.com/gamecenter/2026020498
