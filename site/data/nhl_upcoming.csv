@@ -1,11 +1,4 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020486,2026-12-08,2026-12-09T00:00:00Z,VGK,MTL,Centre Bell,,46,54,M. Marner,64.9,L. Hutson,63.87,https://www.nhl.com/gamecenter/2026020486
-2026020487,2026-12-08,2026-12-09T00:00:00Z,ANA,OTT,Canadian Tire Centre,,68,32,M. Granlund,56.03,J. Sanderson,59.71,https://www.nhl.com/gamecenter/2026020487
-2026020488,2026-12-08,2026-12-09T00:00:00Z,BOS,FLA,Amerant Bank Arena,SN,50,50,D. Pastrnak,63.88,M. Tkachuk,60.47,https://www.nhl.com/gamecenter/2026020488
-2026020490,2026-12-08,2026-12-09T00:00:00Z,NYR,CAR,Lenovo Center,,80,20,A. Fox,65.24,J. Blake,66.93,https://www.nhl.com/gamecenter/2026020490
-2026020492,2026-12-08,2026-12-09T00:00:00Z,PHI,WPG,Canada Life Centre,,59,41,T. Konecny,51.82,K. Connor,56.88,https://www.nhl.com/gamecenter/2026020492
-2026020489,2026-12-08,2026-12-09T00:30:00Z,CHI,PIT,PPG Paints Arena,"SN+, TVAS",56,44,C. Bedard,56.27,E. Malkin,57.62,https://www.nhl.com/gamecenter/2026020489
-2026020491,2026-12-08,2026-12-09T01:00:00Z,COL,STL,Enterprise Center,"ESPN+, HULU, Disney+",36,64,C. Makar,67.35,D. Holloway,58.23,https://www.nhl.com/gamecenter/2026020491
-2026020493,2026-12-08,2026-12-09T01:00:00Z,NSH,CGY,Scotiabank Saddledome,,37,63,R. Josi,60.7,J. Farabee,56.65,https://www.nhl.com/gamecenter/2026020493
-2026020494,2026-12-08,2026-12-09T01:00:00Z,EDM,MIN,Grand Casino Arena,"TNT, HBO MAX, SN1",59,41,C. McDavid,71.56,Q. Hughes,66.5,https://www.nhl.com/gamecenter/2026020494
-2026020495,2026-12-08,2026-12-09T03:00:00Z,SEA,SJS,SAP Center at San Jose,SN,47,53,J. McCann,55.0,M. Celebrini,63.77,https://www.nhl.com/gamecenter/2026020495
+2026020496,2026-12-09,2026-12-10T00:00:00Z,DET,NJD,Prudential Center,"TNT, truTV, HBO MAX",77,23,A. DeBrincat,59.28,J. Hughes,67.74,https://www.nhl.com/gamecenter/2026020496
+2026020497,2026-12-09,2026-12-10T00:30:00Z,TOR,DAL,American Airlines Center,Prime,74,26,A. Matthews,63.42,W. Johnston,62.52,https://www.nhl.com/gamecenter/2026020497
+2026020498,2026-12-09,2026-12-10T02:30:00Z,SJS,LAK,Crypto.com Arena,"TNT, truTV, HBO MAX",57,43,M. Celebrini,63.77,A. Panarin,61.0,https://www.nhl.com/gamecenter/2026020498
