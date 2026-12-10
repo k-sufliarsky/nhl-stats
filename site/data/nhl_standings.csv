@@ -1,33 +1,33 @@
 team,name,conference,division,league_rank,conference_rank,division_rank,wildcard_rank,gp,w,l,otl,pts,pts_pct,rw,gf,ga,diff,home,road,l10,streak,as_of
-CAR,Carolina Hurricanes,Eastern,Metropolitan,1,1,1,0,30,23,4,3,49,0.817,21,123,64,59,11-2-2,12-2-1,8-1-1,W2,2026-12-08
-MIN,Minnesota Wild,Western,Central,2,1,1,0,33,21,6,6,48,0.727,19,116,82,34,7-2-3,14-4-3,5-3-2,L1,2026-12-08
-EDM,Edmonton Oilers,Western,Pacific,3,2,1,0,33,22,7,4,48,0.727,17,125,95,30,9-5-2,13-2-2,5-4-1,W5,2026-12-08
-NJD,New Jersey Devils,Eastern,Metropolitan,4,2,2,0,31,23,8,0,46,0.742,17,127,90,37,13-3-0,10-5-0,8-2-0,W8,2026-12-08
-OTT,Ottawa Senators,Eastern,Atlantic,5,3,1,0,33,21,9,3,45,0.682,18,108,90,18,11-3-2,10-6-1,7-3-0,W3,2026-12-08
-VGK,Vegas Golden Knights,Western,Pacific,6,3,2,0,32,19,7,6,44,0.688,16,114,94,20,10-4-3,9-3-3,6-1-3,W3,2026-12-08
-COL,Colorado Avalanche,Western,Central,7,4,2,0,31,20,8,3,43,0.694,17,124,86,38,10-1-2,10-7-1,8-2-0,L1,2026-12-08
-FLA,Florida Panthers,Eastern,Atlantic,8,4,2,0,31,18,10,3,39,0.629,16,102,89,13,8-4-0,10-6-3,6-3-1,W1,2026-12-08
-DAL,Dallas Stars,Western,Central,9,5,3,0,29,18,9,2,38,0.655,12,88,76,12,10-6-0,8-3-2,7-3-0,W1,2026-12-08
-TBL,Tampa Bay Lightning,Eastern,Atlantic,10,5,3,0,29,17,9,3,37,0.638,15,93,86,7,10-4-1,7-5-2,4-5-1,OT1,2026-12-08
-STL,St. Louis Blues,Western,Central,11,6,4,1,31,17,11,3,37,0.597,14,105,96,9,12-5-1,5-6-2,7-2-1,W3,2026-12-08
-NSH,Nashville Predators,Western,Central,12,7,5,2,31,15,9,7,37,0.597,12,100,94,6,8-5-3,7-4-4,4-4-2,L1,2026-12-08
-BOS,Boston Bruins,Eastern,Atlantic,13,6,4,1,29,17,11,1,35,0.603,13,102,87,15,11-7-0,6-4-1,4-6-0,L1,2026-12-08
-UTA,Utah Mammoth,Western,Central,14,8,6,3,32,16,13,3,35,0.547,11,105,115,-10,8-3-2,8-10-1,6-4-0,L2,2026-12-08
-MTL,Montréal Canadiens,Eastern,Atlantic,15,7,5,2,32,15,12,5,35,0.547,10,89,97,-8,6-8-3,9-4-2,2-7-1,L2,2026-12-08
-WPG,Winnipeg Jets,Western,Central,16,9,7,4,33,15,13,5,35,0.53,12,103,108,-5,8-6-2,7-7-3,4-4-2,W1,2026-12-08
-NYI,New York Islanders,Eastern,Metropolitan,17,8,3,0,30,14,10,6,34,0.567,11,88,86,2,6-7-3,8-3-3,4-4-2,OT1,2026-12-08
-NYR,New York Rangers,Eastern,Metropolitan,18,9,4,3,31,15,14,2,32,0.516,15,87,97,-10,11-5-1,4-9-1,3-6-1,L2,2026-12-08
-SEA,Seattle Kraken,Western,Pacific,19,10,3,0,29,14,12,3,31,0.534,11,96,103,-7,9-6-1,5-6-2,4-4-2,OT1,2026-12-08
-BUF,Buffalo Sabres,Eastern,Atlantic,20,10,6,4,30,13,12,5,31,0.517,11,96,102,-6,5-7-0,8-5-5,5-4-1,L1,2026-12-08
-SJS,San Jose Sharks,Western,Pacific,21,11,4,5,34,14,17,3,31,0.456,6,93,132,-39,8-7-1,6-10-2,4-5-1,W1,2026-12-08
-WSH,Washington Capitals,Eastern,Metropolitan,22,11,5,5,28,15,13,0,30,0.536,13,104,99,5,9-7-0,6-6-0,5-5-0,W2,2026-12-08
-ANA,Anaheim Ducks,Western,Pacific,23,12,5,6,32,14,16,2,30,0.469,13,119,123,-4,7-7-2,7-9-0,3-6-1,L1,2026-12-08
-CGY,Calgary Flames,Western,Pacific,24,13,6,7,32,13,17,2,28,0.438,12,82,115,-33,7-8-1,6-9-1,3-6-1,W1,2026-12-08
-CBJ,Columbus Blue Jackets,Eastern,Metropolitan,25,12,6,6,28,13,14,1,27,0.482,7,71,84,-13,6-7-1,7-7-0,6-3-1,W4,2026-12-08
-TOR,Toronto Maple Leafs,Eastern,Atlantic,26,13,7,7,31,11,15,5,27,0.435,10,94,104,-10,5-11-2,6-4-3,3-4-3,OT1,2026-12-08
-LAK,Los Angeles Kings,Western,Pacific,27,14,7,8,27,12,13,2,26,0.481,8,81,87,-6,5-9-0,7-4-2,7-3-0,W1,2026-12-08
-PIT,Pittsburgh Penguins,Eastern,Metropolitan,28,14,7,8,31,12,17,2,26,0.419,6,97,111,-14,7-8-1,5-9-1,5-5-0,W2,2026-12-08
-CHI,Chicago Blackhawks,Western,Central,29,15,8,9,32,12,18,2,26,0.406,9,80,120,-40,8-7-1,4-11-1,6-4-0,L4,2026-12-08
-PHI,Philadelphia Flyers,Eastern,Metropolitan,30,15,8,9,33,10,17,6,26,0.394,9,84,111,-27,5-7-3,5-10-3,4-6-0,L5,2026-12-08
-DET,Detroit Red Wings,Eastern,Atlantic,31,16,8,10,29,10,16,3,23,0.397,8,73,88,-15,5-10-1,5-6-2,3-7-0,L4,2026-12-08
-VAN,Vancouver Canucks,Western,Pacific,32,16,8,10,33,6,25,2,14,0.212,3,88,146,-58,2-13-0,4-12-2,1-8-1,L4,2026-12-08
+CAR,Carolina Hurricanes,Eastern,Metropolitan,1,1,1,0,30,23,4,3,49,0.817,21,123,64,59,11-2-2,12-2-1,8-1-1,W2,2026-12-09
+NJD,New Jersey Devils,Eastern,Metropolitan,2,2,2,0,32,24,8,0,48,0.75,18,134,91,43,14-3-0,10-5-0,9-1-0,W9,2026-12-09
+MIN,Minnesota Wild,Western,Central,3,1,1,0,33,21,6,6,48,0.727,19,116,82,34,7-2-3,14-4-3,5-3-2,L1,2026-12-09
+EDM,Edmonton Oilers,Western,Pacific,4,2,1,0,33,22,7,4,48,0.727,17,125,95,30,9-5-2,13-2-2,5-4-1,W5,2026-12-09
+OTT,Ottawa Senators,Eastern,Atlantic,5,3,1,0,33,21,9,3,45,0.682,18,108,90,18,11-3-2,10-6-1,7-3-0,W3,2026-12-09
+VGK,Vegas Golden Knights,Western,Pacific,6,3,2,0,32,19,7,6,44,0.688,16,114,94,20,10-4-3,9-3-3,6-1-3,W3,2026-12-09
+COL,Colorado Avalanche,Western,Central,7,4,2,0,31,20,8,3,43,0.694,17,124,86,38,10-1-2,10-7-1,8-2-0,L1,2026-12-09
+DAL,Dallas Stars,Western,Central,8,5,3,0,30,19,9,2,40,0.667,13,91,76,15,11-6-0,8-3-2,7-3-0,W2,2026-12-09
+FLA,Florida Panthers,Eastern,Atlantic,9,4,2,0,31,18,10,3,39,0.629,16,102,89,13,8-4-0,10-6-3,6-3-1,W1,2026-12-09
+TBL,Tampa Bay Lightning,Eastern,Atlantic,10,5,3,0,29,17,9,3,37,0.638,15,93,86,7,10-4-1,7-5-2,4-5-1,OT1,2026-12-09
+STL,St. Louis Blues,Western,Central,11,6,4,1,31,17,11,3,37,0.597,14,105,96,9,12-5-1,5-6-2,7-2-1,W3,2026-12-09
+NSH,Nashville Predators,Western,Central,12,7,5,2,31,15,9,7,37,0.597,12,100,94,6,8-5-3,7-4-4,4-4-2,L1,2026-12-09
+BOS,Boston Bruins,Eastern,Atlantic,13,6,4,1,29,17,11,1,35,0.603,13,102,87,15,11-7-0,6-4-1,4-6-0,L1,2026-12-09
+UTA,Utah Mammoth,Western,Central,14,8,6,3,32,16,13,3,35,0.547,11,105,115,-10,8-3-2,8-10-1,6-4-0,L2,2026-12-09
+MTL,Montréal Canadiens,Eastern,Atlantic,15,7,5,2,32,15,12,5,35,0.547,10,89,97,-8,6-8-3,9-4-2,2-7-1,L2,2026-12-09
+WPG,Winnipeg Jets,Western,Central,16,9,7,4,33,15,13,5,35,0.53,12,103,108,-5,8-6-2,7-7-3,4-4-2,W1,2026-12-09
+NYI,New York Islanders,Eastern,Metropolitan,17,8,3,0,30,14,10,6,34,0.567,11,88,86,2,6-7-3,8-3-3,4-4-2,OT1,2026-12-09
+NYR,New York Rangers,Eastern,Metropolitan,18,9,4,3,31,15,14,2,32,0.516,15,87,97,-10,11-5-1,4-9-1,3-6-1,L2,2026-12-09
+SEA,Seattle Kraken,Western,Pacific,19,10,3,0,29,14,12,3,31,0.534,11,96,103,-7,9-6-1,5-6-2,4-4-2,OT1,2026-12-09
+BUF,Buffalo Sabres,Eastern,Atlantic,20,10,6,4,30,13,12,5,31,0.517,11,96,102,-6,5-7-0,8-5-5,5-4-1,L1,2026-12-09
+SJS,San Jose Sharks,Western,Pacific,21,11,4,5,35,14,18,3,31,0.443,6,96,138,-42,8-7-1,6-11-2,3-6-1,L1,2026-12-09
+WSH,Washington Capitals,Eastern,Metropolitan,22,11,5,5,28,15,13,0,30,0.536,13,104,99,5,9-7-0,6-6-0,5-5-0,W2,2026-12-09
+ANA,Anaheim Ducks,Western,Pacific,23,12,5,6,32,14,16,2,30,0.469,13,119,123,-4,7-7-2,7-9-0,3-6-1,L1,2026-12-09
+LAK,Los Angeles Kings,Western,Pacific,24,13,6,7,28,13,13,2,28,0.5,9,87,90,-3,6-9-0,7-4-2,8-2-0,W2,2026-12-09
+CGY,Calgary Flames,Western,Pacific,25,14,7,8,32,13,17,2,28,0.438,12,82,115,-33,7-8-1,6-9-1,3-6-1,W1,2026-12-09
+CBJ,Columbus Blue Jackets,Eastern,Metropolitan,26,12,6,6,28,13,14,1,27,0.482,7,71,84,-13,6-7-1,7-7-0,6-3-1,W4,2026-12-09
+TOR,Toronto Maple Leafs,Eastern,Atlantic,27,13,7,7,32,11,16,5,27,0.422,10,94,107,-13,5-11-2,6-5-3,3-4-3,L1,2026-12-09
+PIT,Pittsburgh Penguins,Eastern,Metropolitan,28,14,7,8,31,12,17,2,26,0.419,6,97,111,-14,7-8-1,5-9-1,5-5-0,W2,2026-12-09
+CHI,Chicago Blackhawks,Western,Central,29,15,8,9,32,12,18,2,26,0.406,9,80,120,-40,8-7-1,4-11-1,6-4-0,L4,2026-12-09
+PHI,Philadelphia Flyers,Eastern,Metropolitan,30,15,8,9,33,10,17,6,26,0.394,9,84,111,-27,5-7-3,5-10-3,4-6-0,L5,2026-12-09
+DET,Detroit Red Wings,Eastern,Atlantic,31,16,8,10,30,10,17,3,23,0.383,8,74,95,-21,5-10-1,5-7-2,3-7-0,L5,2026-12-09
+VAN,Vancouver Canucks,Western,Pacific,32,16,8,10,33,6,25,2,14,0.212,3,88,146,-58,2-13-0,4-12-2,1-8-1,L4,2026-12-09

@@ -1,4 +1,12 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020496,2026-12-09,2026-12-10T00:00:00Z,DET,NJD,Prudential Center,"TNT, truTV, HBO MAX",77,23,A. DeBrincat,59.17,J. Hughes,67.65,https://www.nhl.com/gamecenter/2026020496
-2026020497,2026-12-09,2026-12-10T00:30:00Z,TOR,DAL,American Airlines Center,Prime,74,26,A. Matthews,63.29,W. Johnston,62.44,https://www.nhl.com/gamecenter/2026020497
-2026020498,2026-12-09,2026-12-10T02:30:00Z,SJS,LAK,Crypto.com Arena,"TNT, truTV, HBO MAX",56,44,M. Celebrini,64.5,A. Panarin,60.96,https://www.nhl.com/gamecenter/2026020498
+2026020499,2026-12-10,2026-12-11T00:00:00Z,EDM,BUF,KeyBank Center,SNW,39,61,C. McDavid,70.42,Z. Benson,63.0,https://www.nhl.com/gamecenter/2026020499
+2026020500,2026-12-10,2026-12-11T00:00:00Z,ANA,MTL,Centre Bell,,61,39,L. Carlsson,55.41,L. Hutson,63.56,https://www.nhl.com/gamecenter/2026020500
+2026020501,2026-12-10,2026-12-11T00:00:00Z,VGK,OTT,Canadian Tire Centre,,54,46,M. Marner,64.57,J. Sanderson,59.92,https://www.nhl.com/gamecenter/2026020501
+2026020502,2026-12-10,2026-12-11T00:00:00Z,BOS,TBL,Benchmark International Arena,TVAS,57,43,D. Pastrnak,62.19,B. Hagel,67.14,https://www.nhl.com/gamecenter/2026020502
+2026020503,2026-12-10,2026-12-11T00:00:00Z,PIT,FLA,Amerant Bank Arena,"ESPN, SN+",66,34,E. Malkin,58.0,M. Tkachuk,61.03,https://www.nhl.com/gamecenter/2026020503
+2026020504,2026-12-10,2026-12-11T00:00:00Z,CGY,NYI,UBS Arena,SN1,65,35,J. Farabee,56.75,M. Schaefer,59.43,https://www.nhl.com/gamecenter/2026020504
+2026020505,2026-12-10,2026-12-11T00:00:00Z,MIN,CBJ,Nationwide Arena,,32,68,Q. Hughes,66.04,Z. Werenski,62.07,https://www.nhl.com/gamecenter/2026020505
+2026020506,2026-12-10,2026-12-11T00:00:00Z,CHI,WPG,Canada Life Centre,,64,36,C. Bedard,56.2,M. Scheifele,55.88,https://www.nhl.com/gamecenter/2026020506
+2026020507,2026-12-10,2026-12-11T02:00:00Z,STL,UTA,Delta Center,,50,50,J. Hofer,58.14,M. Sergachev,60.82,https://www.nhl.com/gamecenter/2026020507
+2026020508,2026-12-10,2026-12-11T02:00:00Z,NSH,VAN,Rogers Arena,SNP,22,78,R. Josi,61.32,E. Pettersson,51.25,https://www.nhl.com/gamecenter/2026020508
+2026020509,2026-12-10,2026-12-11T02:30:00Z,WSH,SEA,Climate Pledge Arena,"ESPN, SN+, TVAS",50,50,C. Hutson,58.93,J. McCann,54.82,https://www.nhl.com/gamecenter/2026020509
