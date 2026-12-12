@@ -3205,3 +3205,28 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020509,2,REG,17:16,WSH,Boone Jenner,"Ethen Frank, Martin Fehérváry",EV,5-2 (WSH-SEA),https://nhl.com/video/wsh-sea-jenner-scores-goal-against-joey-daccord-6409551748112
 2026020509,3,REG,03:42,WSH,Ethen Frank,"Martin Fehérváry, Vincent Desharnais",EV,6-2 (WSH-SEA),https://nhl.com/video/wsh-sea-frank-scores-goal-against-niklas-kokko-6409553961112
 2026020509,3,REG,17:23,SEA,Jagger Firkus,Kaapo Kakko,PP,6-3 (WSH-SEA),https://nhl.com/video/wsh-sea-firkus-scores-ppg-against-logan-thompson-6409554290112
+2026020510,1,REG,03:10,NYR,Adam Fox,"Vladimir Tarasenko, Alexis Lafrenière",PP,1-0 (NYR-DET),https://nhl.com/video/nyr-det-fox-scores-ppg-against-daniil-tarasov-6409591220112
+2026020510,1,REG,12:45,NYR,Will Cuylle,"Adam Fox, J.T. Miller",EV,2-0 (NYR-DET),https://nhl.com/video/nyr-det-cuylle-scores-goal-against-daniil-tarasov-6409590975112
+2026020510,1,REG,17:49,NYR,Vladislav Gavrikov,"Will Cuylle, Vladimir Tarasenko",EV,3-0 (NYR-DET),https://nhl.com/video/nyr-det-gavrikov-scores-goal-against-daniil-tarasov-6409591958112
+2026020510,2,REG,08:15,NYR,Mika Zibanejad,"Alexis Lafrenière, J.T. Miller",PP,4-0 (NYR-DET),https://nhl.com/video/nyr-det-zibanejad-scores-ppg-against-daniil-tarasov-6409592502112
+2026020510,2,REG,08:48,DET,Lucas Raymond,"Viktor Arvidsson, William Wallinder",EV,4-1 (NYR-DET),https://nhl.com/video/nyr-det-raymond-scores-goal-against-joonas-korpisalo-6409595460112
+2026020510,2,REG,09:34,DET,J.T. Compher,"Marco Kasper, Moritz Seider",EV,4-2 (NYR-DET),https://nhl.com/video/nyr-det-compher-scores-goal-against-joonas-korpisalo-6409593772112
+2026020510,2,REG,13:35,DET,Alex DeBrincat,"Emmitt Finnie, Lucas Raymond",PP,4-3 (NYR-DET),https://nhl.com/video/nyr-det-debrincat-scores-ppg-against-joonas-korpisalo-6409593000112
+2026020510,3,REG,19:21,DET,Justin Faulk,"Moritz Seider, Lucas Raymond",PP,4-4 (NYR-DET),https://nhl.com/video/nyr-det-faulk-scores-goal-against-joonas-korpisalo-6409597746112
+2026020510,4,OT,01:25,NYR,Will Cuylle,"Vladislav Gavrikov, J.T. Miller",EV,5-4 (NYR-DET),https://nhl.com/video/nyr-det-cuylle-scores-goal-against-daniil-tarasov-6409599645112
+2026020511,1,REG,05:00,PHI,Owen Tippett,Simon Benoit,EV,0-1 (CGY-PHI),https://nhl.com/video/cgy-phi-tippett-scores-goal-against-devin-cooley-6409591321112
+2026020511,1,REG,09:19,PHI,Tyson Foerster,"Jamie Drysdale, Denver Barkey",EV,0-2 (CGY-PHI),https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409591138112
+2026020511,2,REG,14:45,PHI,Tyson Foerster,Cole Knuble,EV,0-3 (CGY-PHI),https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409594368112
+2026020511,3,REG,07:25,PHI,Tyson Foerster,"Cole Knuble, Denver Barkey",EV,0-4 (CGY-PHI),https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409596082112
+2026020512,1,REG,01:31,CAR,Andrei Svechnikov,"Jackson Blake, Shayne Gostisbehere",PP,0-1 (NYI-CAR),https://nhl.com/video/andrei-svechnikov-with-a-powerplay-goal-vs-new-york-islanders-6409591034112
+2026020512,1,REG,08:01,NYI,Bo Horvat,"Ben Hutton, Logan Stanley",SH,1-1 (NYI-CAR),https://nhl.com/video/nyi-car-horvat-scores-shg-against-brandon-bussi-6409591548112
+2026020512,2,REG,19:17,NYI,Ondrej Palat,"Jean-Gabriel Pageau, Logan Stanley",EV,2-1 (NYI-CAR),https://nhl.com/video/nyi-car-palat-scores-goal-against-brandon-bussi-6409594282112
+2026020512,3,REG,01:28,CAR,Seth Jarvis,Sebastian Aho,SH,2-2 (NYI-CAR),https://nhl.com/video/nyi-car-jarvis-scores-shg-against-semyon-varlamov-6409594112112
+2026020512,4,OT,00:56,CAR,Sebastian Aho,"Seth Jarvis, Shayne Gostisbehere",EV,2-3 (NYI-CAR),https://nhl.com/video/nyi-car-aho-scores-goal-against-semyon-varlamov-6409599439112
+2026020513,1,REG,03:49,SJS,Sam Dickinson,Macklin Celebrini,EV,0-1 (LAK-SJS),https://nhl.com/video/lak-sjs-dickinson-scores-goal-against-darcy-kuemper-6409602616112
+2026020513,1,REG,11:06,LAK,Alex Laferriere,"Artemi Panarin, Adrian Kempe",EV,1-1 (LAK-SJS),https://nhl.com/video/lak-sjs-laferriere-scores-goal-against-alex-nedeljkovic-6409601376112
+2026020513,2,REG,07:57,SJS,Will Smith,"Macklin Celebrini, Ivar Stenberg",EV,1-2 (LAK-SJS),https://nhl.com/video/lak-sjs-smith-scores-goal-against-darcy-kuemper-6409603464112
+2026020513,2,REG,08:08,LAK,Artemi Panarin,"Alex Laferriere, Adrian Kempe",EV,2-2 (LAK-SJS),https://nhl.com/video/lak-sjs-panarin-scores-goal-against-alex-nedeljkovic-6409603570112
+2026020513,2,REG,19:09,SJS,Michael Misa,"Jacob Trouba, Sam Dickinson",EV,2-3 (LAK-SJS),https://nhl.com/video/lak-sjs-misa-scores-goal-against-darcy-kuemper-6409605251112
+2026020513,3,REG,11:00,SJS,Jacob Trouba,"Sam Dickinson, Macklin Celebrini",EV,2-4 (LAK-SJS),https://nhl.com/video/lak-sjs-trouba-scores-goal-against-darcy-kuemper-6409605575112
+2026020513,3,REG,18:08,SJS,Ivar Stenberg,"Will Smith, Darnell Nurse",EN,2-5 (LAK-SJS),https://nhl.com/video/lak-sjs-stenberg-scores-empty-net-goal-6409604102112
