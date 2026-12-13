@@ -1,5 +1,5 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020527,2026-12-13,2026-12-13T18:00:00Z,BOS,CAR,Lenovo Center,"NHLN, SN, TVAS",75,25,D. Pastrnak,62.22,J. Blake,66.06,https://www.nhl.com/gamecenter/2026020527
-2026020528,2026-12-13,2026-12-13T23:00:00Z,CBJ,NYR,Madison Square Garden,,54,46,Z. Werenski,61.14,A. Fox,63.06,https://www.nhl.com/gamecenter/2026020528
-2026020529,2026-12-13,2026-12-14T00:00:00Z,ANA,TOR,Scotiabank Arena,"SN, TVAS",48,52,S. Solberg,60.18,A. Matthews,62.78,https://www.nhl.com/gamecenter/2026020529
-2026020530,2026-12-13,2026-12-14T01:00:00Z,TBL,STL,Enterprise Center,SN+,46,54,B. Hagel,67.18,J. Hofer,58.17,https://www.nhl.com/gamecenter/2026020530
+2026020527,2026-12-13,2026-12-13T18:00:00Z,BOS,CAR,Lenovo Center,"NHLN, SN, TVAS",75,25,D. Pastrnak,62.19,J. Blake,66.19,https://www.nhl.com/gamecenter/2026020527
+2026020528,2026-12-13,2026-12-13T23:00:00Z,CBJ,NYR,Madison Square Garden,,54,46,Z. Werenski,60.23,A. Fox,63.1,https://www.nhl.com/gamecenter/2026020528
+2026020529,2026-12-13,2026-12-14T00:00:00Z,ANA,TOR,Scotiabank Arena,"SN, TVAS",48,52,S. Solberg,57.33,A. Matthews,63.0,https://www.nhl.com/gamecenter/2026020529
+2026020530,2026-12-13,2026-12-14T01:00:00Z,TBL,STL,Enterprise Center,SN+,46,54,B. Hagel,67.18,D. Holloway,57.06,https://www.nhl.com/gamecenter/2026020530
