@@ -3304,3 +3304,27 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020526,1,REG,14:58,SEA,Bobby McMann,"Vince Dunn, Jordan Eberle",PP,1-2 (NSH-SEA),https://nhl.com/video/nsh-sea-mcmann-scores-ppg-against-juuse-saros-6409642547112
 2026020526,3,REG,16:38,NSH,Shane Wright,"Filip Forsberg, Nicolas Hague",EV,2-2 (NSH-SEA),https://nhl.com/video/nsh-sea-wright-scores-goal-against-philipp-grubauer-6409646356112
 2026020526,4,OT,01:10,NSH,Alexander Kerfoot,"Adam Wilsby, Steven Stamkos",EV,3-2 (NSH-SEA),https://nhl.com/video/nsh-sea-kerfoot-scores-goal-against-philipp-grubauer-6409646282112
+2026020527,1,REG,01:45,CAR,Jordan Staal,,EV,0-1 (BOS-CAR),https://nhl.com/video/bos-car-staal-scores-goal-against-michael-dipietro-6409658104112
+2026020527,1,REG,15:49,BOS,Marat Khusnutdinov,"Casey Mittelstadt, Jonathan Aspirot",EV,1-1 (BOS-CAR),https://nhl.com/video/bos-car-khusnutdinov-scores-goal-against-pyotr-kochetkov-6409658830112
+2026020527,2,REG,06:03,CAR,William Carrier,"Sebastian Aho, Andrei Svechnikov",EV,1-2 (BOS-CAR),https://nhl.com/video/bos-car-carrier-scores-goal-against-michael-dipietro-6409659045112
+2026020527,2,REG,18:17,CAR,Jackson Blake,"Taylor Hall, Logan Stankoven",EV,1-3 (BOS-CAR),https://nhl.com/video/bos-car-blake-scores-goal-against-michael-dipietro-6409659462112
+2026020527,3,REG,11:13,CAR,Logan Stankoven,,EV,1-4 (BOS-CAR),https://nhl.com/video/bos-car-stankoven-scores-goal-against-michael-dipietro-6409661149112
+2026020528,1,REG,04:36,CBJ,Luca Del Bel Belluz,"Matthew Knies, Charlie Coyle",PP,1-0 (CBJ-NYR),https://nhl.com/video/cbj-nyr-del-bel-belluz-scores-ppg-against-dylan-garand-6409664485112
+2026020528,2,REG,17:13,NYR,Will Cuylle,"J.T. Miller, Vladislav Gavrikov",EV,1-1 (CBJ-NYR),https://nhl.com/video/cbj-nyr-cuylle-scores-goal-against-jet-greaves-6409665410112
+2026020528,3,REG,13:18,NYR,Vladimir Tarasenko,"Mika Zibanejad, Alexis Lafrenière",EV,1-2 (CBJ-NYR),https://nhl.com/video/vladimir-tarasenko-with-a-goal-vs-columbus-blue-jackets-6409667909112
+2026020529,1,REG,19:11,TOR,Auston Matthews,"Easton Cowan, Morgan Rielly",EV,0-1 (ANA-TOR),https://nhl.com/video/ana-tor-matthews-scores-goal-against-ville-husso-6409666694112
+2026020529,1,REG,19:34,ANA,Leo Carlsson,,EV,1-1 (ANA-TOR),https://nhl.com/video/ana-tor-carlsson-scores-goal-against-sergei-bobrovsky-6409666813112
+2026020529,2,REG,00:35,ANA,Judd Caulfield,,EV,2-1 (ANA-TOR),https://nhl.com/video/ana-tor-caulfield-scores-goal-against-sergei-bobrovsky-6409667783112
+2026020529,2,REG,18:26,ANA,Cutter Gauthier,"Leo Carlsson, Jackson LaCombe",PP,3-1 (ANA-TOR),https://nhl.com/video/ana-tor-gauthier-scores-ppg-against-sergei-bobrovsky-6409667529112
+2026020529,3,REG,07:43,TOR,Gavin McKenna,"John Tavares, Ben Danford",EV,3-2 (ANA-TOR),https://nhl.com/video/ana-tor-mckenna-scores-goal-against-ville-husso-6409669130112
+2026020529,3,REG,09:35,TOR,Jack Roslovic,"Troy Stecher, John Tavares",EV,3-3 (ANA-TOR),https://nhl.com/video/ana-tor-roslovic-scores-goal-against-ville-husso-6409669521112
+2026020529,3,REG,13:51,ANA,Leo Carlsson,"Jackson LaCombe, Cutter Gauthier",EV,4-3 (ANA-TOR),https://nhl.com/video/ana-tor-carlsson-scores-goal-against-sergei-bobrovsky-6409669153112
+2026020530,1,REG,00:58,TBL,Jake Guentzel,"Erik Cernak, Gage Goncalves",EV,1-0 (TBL-STL),https://nhl.com/video/tbl-stl-guentzel-scores-goal-against-jordan-binnington-6409667586112
+2026020530,1,REG,02:25,STL,Jimmy Snuggerud,"Justin Barron, Robert Thomas",EV,1-1 (TBL-STL),https://nhl.com/video/tbl-stl-snuggerud-scores-goal-against-dennis-hildeby-6409668168112
+2026020530,1,REG,08:17,STL,Dylan Holloway,"Philip Broberg, Connor McMichael",EV,1-2 (TBL-STL),https://nhl.com/video/tbl-stl-holloway-scores-goal-against-dennis-hildeby-6409668689112
+2026020530,2,REG,01:03,TBL,Brayden Point,"Ilya Mikheyev, John Carlson",EV,2-2 (TBL-STL),https://nhl.com/video/tbl-stl-point-scores-goal-against-jordan-binnington-6409669504112
+2026020530,2,REG,01:53,TBL,John Carlson,"Jake Guentzel, Brayden Point",EV,3-2 (TBL-STL),https://nhl.com/video/tbl-stl-carlson-scores-goal-against-jordan-binnington-6409668222112
+2026020530,2,REG,07:24,TBL,Jakob Pelletier,,EV,4-2 (TBL-STL),https://nhl.com/video/tbl-stl-pelletier-scores-goal-against-jordan-binnington-6409669913112
+2026020530,2,REG,19:59,TBL,Gage Goncalves,"Brayden Point, John Carlson",PP,5-2 (TBL-STL),https://nhl.com/video/tbl-stl-goncalves-scores-goal-against-jordan-binnington-6409670903112
+2026020530,3,REG,04:07,TBL,Brayden Point,"Charle-Edouard D'Astous, Gage Goncalves",PP,6-2 (TBL-STL),https://nhl.com/video/tbl-stl-point-scores-ppg-against-jordan-binnington-6409669363112
+2026020530,3,REG,09:57,TBL,Ryan McDonagh,"Ilya Mikheyev, Erik Cernak",SH,7-2 (TBL-STL),https://nhl.com/video/tbl-stl-mcdonagh-scores-shg-against-jordan-binnington-6409669671112
