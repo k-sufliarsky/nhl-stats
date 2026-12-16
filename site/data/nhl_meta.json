@@ -1,23 +1,23 @@
 {
  "season": "20262027",
  "playoffs": false,
- "games": 535,
- "generated": "2026-12-15",
- "generated_at": "2026-12-15T06:00:43Z",
- "upcoming_at": "2026-12-15T23:23:04Z",
- "last_game_day": "2026-12-14",
+ "games": 546,
+ "generated": "2026-12-16",
+ "generated_at": "2026-12-16T06:38:30Z",
+ "upcoming_at": "2026-12-16T06:38:30Z",
+ "last_game_day": "2026-12-15",
  "reference": {
   "F": {
-   "games": 12757,
+   "games": 13020,
    "median_raw": 0.406
   },
   "D": {
-   "games": 6502,
-   "median_raw": 0.28
+   "games": 6635,
+   "median_raw": 0.281
   },
   "G": {
-   "games": 1130,
-   "median_raw": 0.047
+   "games": 1155,
+   "median_raw": 0.041
   }
  },
  "scale": "rank -> 50 + 15 * normal quantile, 0-100",
@@ -38,7 +38,7 @@
  },
  "xg_onice_weight": 1.3008,
  "xg": {
-  "shots": 44561,
+  "shots": 45475,
   "frozen": true,
   "trained_on": [
    "20242025",
