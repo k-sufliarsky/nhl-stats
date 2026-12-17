@@ -3424,3 +3424,29 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020546,2,REG,02:04,WSH,Aliaksei Protas,Anthony Beauvillier,EV,1-1 (WSH-DAL),https://nhl.com/video/wsh-dal-protas-scores-goal-against-jake-oettinger-6409776495112
 2026020546,2,REG,09:40,WSH,Alex Ovechkin,Dylan Strome,EV,2-1 (WSH-DAL),https://nhl.com/video/wsh-dal-ovechkin-scores-goal-against-jake-oettinger-6409776127112
 2026020546,3,REG,08:31,WSH,Cole Hutson,"Aliaksei Protas, Pierre-Luc Dubois",EV,3-1 (WSH-DAL),https://nhl.com/video/wsh-dal-hutson-scores-goal-against-jake-oettinger-6409778040112
+2026020547,1,REG,02:22,PHI,Matvei Michkov,"Noah Cates, Michael Bunting",EV,0-1 (NYR-PHI),https://nhl.com/video/nyr-phi-michkov-scores-goal-against-dylan-garand-6409816802112
+2026020547,1,REG,19:49,PHI,Sean Couturier,Porter Martone,EV,0-2 (NYR-PHI),https://nhl.com/video/nyr-phi-couturier-scores-goal-against-dylan-garand-6409818876112
+2026020547,2,REG,02:19,PHI,Denver Barkey,Simon Benoit,EV,0-3 (NYR-PHI),https://nhl.com/video/nyr-phi-barkey-scores-goal-against-dylan-garand-6409819882112
+2026020547,3,REG,11:23,NYR,Alexis Lafrenière,"Adam Fox, J.T. Miller",PP,1-3 (NYR-PHI),https://nhl.com/video/nyr-phi-lafreniere-scores-ppg-against-joseph-woll-6409822099112
+2026020547,3,REG,13:06,NYR,Alexis Lafrenière,"Adam Fox, Mika Zibanejad",PP,2-3 (NYR-PHI),https://nhl.com/video/nyr-phi-lafreniere-scores-ppg-against-joseph-woll-6409821170112
+2026020547,3,REG,19:43,PHI,Christian Dvorak,Denver Barkey,EN,2-4 (NYR-PHI),https://nhl.com/video/christian-dvorak-with-a-powerplay-goal-vs-new-york-rangers-6409823314112
+2026020548,1,REG,10:29,NYI,Matias Maccelli,"Matthew Schaefer, Mitchell Chaffee",EV,1-0 (NYI-COL),https://nhl.com/video/nyi-col-maccelli-scores-goal-against-ilya-nabokov-6409820043112
+2026020548,1,REG,16:19,COL,Nicolas Roy,"Martin Necas, Cale Makar",PP,1-1 (NYI-COL),https://nhl.com/video/nyi-col-necas-scores-ppg-against-semyon-varlamov-6409821330112
+2026020548,2,REG,09:14,COL,Nicolas Roy,"Brett Kulak, Matthew DiMarsico",EV,1-2 (NYI-COL),https://nhl.com/video/nyi-col-roy-scores-goal-against-semyon-varlamov-6409823421112
+2026020548,2,REG,13:47,COL,Parker Kelly,"Jaden Schwartz, Cale Makar",EV,1-3 (NYI-COL),https://nhl.com/video/nyi-col-kelly-scores-goal-against-semyon-varlamov-6409823074112
+2026020548,3,REG,02:30,NYI,Jean-Gabriel Pageau,Ondrej Palat,EV,2-3 (NYI-COL),https://nhl.com/video/nyi-col-pageau-scores-goal-against-ilya-nabokov-6409825151112
+2026020548,3,REG,10:01,COL,Nicolas Roy,"Cale Makar, Martin Necas",PP,2-4 (NYI-COL),https://nhl.com/video/nyi-col-roy-scores-ppg-against-ilya-sorokin-6409826047112
+2026020548,3,REG,13:59,NYI,Matthew Kessel,Ondrej Palat,EV,3-4 (NYI-COL),https://nhl.com/video/nyi-col-kessel-scores-goal-against-ilya-nabokov-6409824871112
+2026020548,3,REG,19:28,COL,Artturi Lehkonen,,EN,3-5 (NYI-COL),https://nhl.com/video/nyi-col-lehkonen-scores-empty-net-goal-6409825593112
+2026020549,1,REG,05:43,ANA,Nikita Nesterenko,"Sam Colangelo, A.J. Greer",EV,0-1 (VAN-ANA),https://nhl.com/video/van-ana-nesterenko-scores-goal-against-leevi-merilainen-6409819938112
+2026020549,1,REG,09:42,VAN,Luke Schenn,"Drew O'Connor, Ty Mueller",EV,1-1 (VAN-ANA),https://nhl.com/video/van-ana-schenn-scores-goal-against-ville-husso-6409821883112
+2026020549,2,REG,01:41,ANA,Beckett Sennecke,"Leo Carlsson, Jackson LaCombe",PP,1-2 (VAN-ANA),https://nhl.com/video/van-ana-sennecke-scores-ppg-against-leevi-merilainen-6409820769112
+2026020549,2,REG,07:22,VAN,Brendan Gallagher,"Liam Ohgren, Kirill Kudryavtsev",EV,2-2 (VAN-ANA),https://nhl.com/video/van-ana-gallagher-scores-goal-against-ville-husso-6409823920112
+2026020549,3,REG,02:54,ANA,Cutter Gauthier,"Ryan Poehling, Stian Solberg",EV,2-3 (VAN-ANA),https://nhl.com/video/van-ana-gauthier-scores-goal-against-leevi-merilainen-6409826030112
+2026020549,3,REG,18:24,ANA,Alex Killorn,Beckett Sennecke,EN,2-4 (VAN-ANA),https://nhl.com/video/van-ana-killorn-scores-empty-net-goal-6409826576112
+2026020550,1,REG,02:08,VGK,Jeremy Lauzon,"Raphael Lavoie, Braeden Bowman",EV,0-1 (SJS-VGK),https://nhl.com/video/sjs-vgk-lauzon-scores-goal-against-yaroslav-askarov-6409823149112
+2026020550,1,REG,07:13,SJS,Will Smith,"Macklin Celebrini, Ivar Stenberg",EV,1-1 (SJS-VGK),https://nhl.com/video/sjs-vgk-smith-scores-goal-against-adin-hill-6409822260112
+2026020550,1,REG,10:25,VGK,Trevor Connelly,"Mark Stone, Mitch Marner",PP,1-2 (SJS-VGK),https://nhl.com/video/sjs-vgk-connelly-scores-ppg-against-yaroslav-askarov-6409824236112
+2026020550,2,REG,02:56,SJS,Kiefer Sherwood,"Michael Kesselring, Mason Marchment",EV,2-2 (SJS-VGK),https://nhl.com/video/sjs-vgk-sherwood-scores-goal-against-adin-hill-6409826147112
+2026020550,2,REG,10:01,VGK,Shea Theodore,"Braeden Bowman, Ivan Barbashev",PP,2-3 (SJS-VGK),https://nhl.com/video/sjs-vgk-theodore-scores-ppg-against-yaroslav-askarov-6409824302112
+2026020550,3,REG,00:18,SJS,Tyler Toffoli,"Ivar Stenberg, Luca Cagnoni",PP,3-3 (SJS-VGK),https://nhl.com/video/sjs-vgk-toffoli-scores-ppg-against-adin-hill-6409827860112
