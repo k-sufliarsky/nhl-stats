@@ -1,9 +1,9 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020551,2026-12-17,2026-12-18T00:00:00Z,STL,BOS,TD Garden,TVAS,59,41,D. Holloway,57.2,D. Pastrnak,62.3,https://www.nhl.com/gamecenter/2026020551
-2026020552,2026-12-17,2026-12-18T00:00:00Z,CGY,TBL,Benchmark International Arena,SNW,69,31,J. Farabee,56.94,B. Hagel,67.27,https://www.nhl.com/gamecenter/2026020552
-2026020554,2026-12-17,2026-12-18T00:00:00Z,LAK,PIT,PPG Paints Arena,,53,47,A. Panarin,61.74,E. Malkin,57.83,https://www.nhl.com/gamecenter/2026020554
-2026020555,2026-12-17,2026-12-18T00:00:00Z,DET,WSH,Capital One Arena,,66,34,A. DeBrincat,59.55,C. Hutson,59.32,https://www.nhl.com/gamecenter/2026020555
-2026020556,2026-12-17,2026-12-18T00:00:00Z,SEA,CBJ,Nationwide Arena,,49,51,J. McCann,54.91,Z. Werenski,59.19,https://www.nhl.com/gamecenter/2026020556
-2026020553,2026-12-17,2026-12-18T00:30:00Z,TOR,NJD,Prudential Center,"ESPN+, HULU, Disney+",77,23,A. Matthews,62.89,J. Hughes,66.56,https://www.nhl.com/gamecenter/2026020553
-2026020557,2026-12-17,2026-12-18T01:00:00Z,DAL,EDM,Rogers Place,SN1,57,43,W. Johnston,62.27,C. McDavid,70.31,https://www.nhl.com/gamecenter/2026020557
-2026020558,2026-12-17,2026-12-18T02:00:00Z,CAR,UTA,Delta Center,"SN+, TVAS",28,72,J. Blake,65.7,M. Sergachev,60.71,https://www.nhl.com/gamecenter/2026020558
+2026020560,2026-12-18,2026-12-18T18:00:00Z,CHI,OTT,PSD Bank Dome,NHLN,78,22,C. Bedard,56.27,J. Sanderson,58.93,https://www.nhl.com/gamecenter/2026020560
+2026020561,2026-12-18,2026-12-19T00:00:00Z,NSH,NYR,Madison Square Garden,,47,53,R. Josi,60.32,A. Fox,63.21,https://www.nhl.com/gamecenter/2026020561
+2026020562,2026-12-18,2026-12-19T00:00:00Z,DET,PHI,Xfinity Mobile Arena,SN,55,45,A. DeBrincat,59.59,T. Konecny,51.27,https://www.nhl.com/gamecenter/2026020562
+2026020563,2026-12-18,2026-12-19T00:00:00Z,SEA,PIT,PPG Paints Arena,SN,49,51,J. McCann,54.91,E. Malkin,57.29,https://www.nhl.com/gamecenter/2026020563
+2026020559,2026-12-18,2026-12-19T00:30:00Z,MTL,BUF,KeyBank Center,"ESPN+, HULU, Disney+",51,49,L. Hutson,63.51,Z. Benson,63.88,https://www.nhl.com/gamecenter/2026020559
+2026020564,2026-12-18,2026-12-19T01:00:00Z,ANA,MIN,Grand Casino Arena,SN+,71,29,S. Solberg,57.93,Q. Hughes,67.5,https://www.nhl.com/gamecenter/2026020564
+2026020565,2026-12-18,2026-12-19T02:00:00Z,CAR,COL,Ball Arena,,42,58,J. Blake,65.5,C. Makar,68.23,https://www.nhl.com/gamecenter/2026020565
+2026020566,2026-12-18,2026-12-19T03:00:00Z,NYI,VGK,T-Mobile Arena,SN,63,37,M. Schaefer,61.12,M. Marner,63.79,https://www.nhl.com/gamecenter/2026020566
