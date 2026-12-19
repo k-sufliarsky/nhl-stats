@@ -1,10 +1,10 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020567,2026-12-19,2026-12-19T17:00:00Z,BOS,NJD,Prudential Center,,66,34,D. Pastrnak,62.11,J. Hughes,66.09,https://www.nhl.com/gamecenter/2026020567
-2026020568,2026-12-19,2026-12-19T18:00:00Z,CGY,FLA,Amerant Bank Arena,"NHLN, SN",69,31,J. Farabee,56.64,M. Tkachuk,59.91,https://www.nhl.com/gamecenter/2026020568
-2026020569,2026-12-19,2026-12-19T20:30:00Z,UTA,EDM,Rogers Place,"SN, SN1, TVAS",65,35,M. Sergachev,60.76,C. McDavid,70.3,https://www.nhl.com/gamecenter/2026020569
-2026020570,2026-12-19,2026-12-20T00:00:00Z,TBL,TOR,Scotiabank Arena,SN,34,66,B. Hagel,67.36,A. Matthews,62.44,https://www.nhl.com/gamecenter/2026020570
-2026020571,2026-12-19,2026-12-20T00:00:00Z,STL,WSH,Capital One Arena,,55,45,D. Holloway,56.92,C. Hutson,59.59,https://www.nhl.com/gamecenter/2026020571
+2026020567,2026-12-19,2026-12-19T17:00:00Z,BOS,NJD,Prudential Center,,66,34,D. Pastrnak,62.11,J. Hughes,66.0,https://www.nhl.com/gamecenter/2026020567
+2026020568,2026-12-19,2026-12-19T18:00:00Z,CGY,FLA,Amerant Bank Arena,"NHLN, SN",69,31,J. Farabee,56.64,M. Tkachuk,59.88,https://www.nhl.com/gamecenter/2026020568
+2026020569,2026-12-19,2026-12-19T20:30:00Z,UTA,EDM,Rogers Place,"SN, SN1, TVAS",65,35,M. Sergachev,60.76,C. McDavid,70.27,https://www.nhl.com/gamecenter/2026020569
+2026020570,2026-12-19,2026-12-20T00:00:00Z,TBL,TOR,Scotiabank Arena,SN,34,66,B. Hagel,67.32,A. Matthews,62.39,https://www.nhl.com/gamecenter/2026020570
+2026020571,2026-12-19,2026-12-20T00:00:00Z,STL,WSH,Capital One Arena,,55,45,D. Holloway,56.86,C. Hutson,59.59,https://www.nhl.com/gamecenter/2026020571
 2026020572,2026-12-19,2026-12-20T00:00:00Z,LAK,CBJ,Nationwide Arena,,53,47,A. Panarin,62.14,Z. Werenski,59.48,https://www.nhl.com/gamecenter/2026020572
-2026020573,2026-12-19,2026-12-20T00:00:00Z,MTL,MIN,Grand Casino Arena,"SNE, TVAS",67,33,L. Hutson,63.51,Q. Hughes,67.5,https://www.nhl.com/gamecenter/2026020573
-2026020574,2026-12-19,2026-12-20T00:00:00Z,DAL,WPG,Canada Life Centre,SNW,41,59,W. Johnston,62.42,K. Connor,56.78,https://www.nhl.com/gamecenter/2026020574
-2026020575,2026-12-19,2026-12-20T03:00:00Z,SJS,VAN,Rogers Arena,SN,28,72,M. Celebrini,65.64,E. Pettersson,50.15,https://www.nhl.com/gamecenter/2026020575
+2026020573,2026-12-19,2026-12-20T00:00:00Z,MTL,MIN,Grand Casino Arena,"SNE, TVAS",67,33,L. Hutson,63.47,Q. Hughes,67.16,https://www.nhl.com/gamecenter/2026020573
+2026020574,2026-12-19,2026-12-20T00:00:00Z,DAL,WPG,Canada Life Centre,SNW,41,59,W. Johnston,62.35,K. Connor,56.75,https://www.nhl.com/gamecenter/2026020574
+2026020575,2026-12-19,2026-12-20T03:00:00Z,SJS,VAN,Rogers Arena,SN,28,72,M. Celebrini,65.61,E. Pettersson,50.15,https://www.nhl.com/gamecenter/2026020575
