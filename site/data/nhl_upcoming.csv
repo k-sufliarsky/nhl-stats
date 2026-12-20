@@ -1,6 +1,4 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020577,2026-12-20,2026-12-20T13:00:00Z,OTT,CHI,PSD Bank Dome,"ESPN+, NHLN",30,70,J. Sanderson,58.55,C. Bedard,56.27,https://www.nhl.com/gamecenter/2026020577
-2026020576,2026-12-20,2026-12-20T18:00:00Z,PHI,BOS,TD Garden,"SN1, TVAS",61,39,T. Konecny,50.96,D. Pastrnak,62.03,https://www.nhl.com/gamecenter/2026020576
 2026020578,2026-12-20,2026-12-20T22:00:00Z,TBL,DET,Little Caesars Arena,"SN1, TVAS",35,65,B. Hagel,67.27,A. DeBrincat,59.11,https://www.nhl.com/gamecenter/2026020578
 2026020580,2026-12-20,2026-12-20T22:00:00Z,DAL,WPG,Canada Life Centre,,44,56,W. Johnston,62.28,K. Connor,56.84,https://www.nhl.com/gamecenter/2026020580
 2026020579,2026-12-20,2026-12-20T23:00:00Z,LAK,BUF,KeyBank Center,"NHLN, SN+",62,38,A. Panarin,63.38,Z. Benson,64.06,https://www.nhl.com/gamecenter/2026020579
