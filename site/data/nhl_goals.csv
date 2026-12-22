@@ -3658,3 +3658,36 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020584,3,REG,06:27,SEA,Matty Beniers,Josh Mahura,EV,4-3 (SEA-COL),https://nhl.com/video/sea-col-beniers-scores-goal-against-ilya-nabokov-6409977019112
 2026020584,3,REG,19:37,COL,Nathan MacKinnon,"Brock Nelson, Cale Makar",PP,4-4 (SEA-COL),https://nhl.com/video/sea-col-mackinnon-scores-goal-against-philipp-grubauer-6409976945112
 2026020584,4,OT,02:03,COL,Nazem Kadri,Cale Makar,EV,4-5 (SEA-COL),https://nhl.com/video/sea-col-kadri-scores-goal-6409976740112
+2026020585,2,REG,07:31,WSH,Ryan Leonard,"Vincent Desharnais, Martin Fehérváry",EV,1-0 (WSH-TOR),https://nhl.com/video/wsh-tor-leonard-scores-goal-against-sergei-bobrovsky-6410005545112
+2026020585,2,REG,11:37,WSH,Justin Sourdif,"Ivan Miroshnichenko, Vincent Desharnais",EV,2-0 (WSH-TOR),https://nhl.com/video/wsh-tor-sourdif-scores-goal-against-sergei-bobrovsky-6410006340112
+2026020585,3,REG,14:01,WSH,Ilya Protas,Alex Tuch,EV,3-0 (WSH-TOR),https://nhl.com/video/wsh-tor-protas-scores-goal-against-sergei-bobrovsky-6410006785112
+2026020586,1,REG,06:07,STL,Pavel Buchnevich,"Colton Parayko, Dylan Holloway",EV,1-0 (STL-FLA),https://nhl.com/video/stl-fla-buchnevich-scores-goal-against-jacob-markstrom-6410013629112
+2026020586,1,REG,08:13,FLA,Matthew Tkachuk,"Sam Bennett, Dmitry Kulikov",EV,1-1 (STL-FLA),https://nhl.com/video/matthew-tkachuk-with-a-goal-vs-st-louis-blues-6410014448112
+2026020586,1,REG,16:37,FLA,Gustav Forsling,"Aaron Ekblad, Sandis Vilmanis",EV,1-2 (STL-FLA),https://nhl.com/video/stl-fla-forsling-scores-goal-against-jordan-binnington-6410015335112
+2026020586,1,REG,18:05,STL,Dylan Holloway,"Pavel Buchnevich, Aleksanteri Kaskimaki",EV,2-2 (STL-FLA),https://nhl.com/video/stl-fla-holloway-scores-goal-against-jacob-markstrom-6410015711112
+2026020586,1,REG,19:14,STL,Jake Neighbours,"Jimmy Snuggerud, Robert Thomas",PP,3-2 (STL-FLA),https://nhl.com/video/stl-fla-neighbours-scores-ppg-against-jacob-markstrom-6410016113112
+2026020586,2,REG,08:09,STL,Jimmy Snuggerud,"Pavel Buchnevich, Philip Broberg",PP,4-2 (STL-FLA),https://nhl.com/video/stl-fla-snuggerud-scores-ppg-against-jacob-markstrom-6410016465112
+2026020586,2,REG,13:13,FLA,Sam Reinhart,"Brady Tkachuk, Matthew Tkachuk",PP,4-3 (STL-FLA),https://nhl.com/video/stl-fla-reinhart-scores-ppg-against-jordan-binnington-6410016687112
+2026020586,2,REG,19:18,FLA,Aleksander Barkov,Seth Jones,PP,4-4 (STL-FLA),https://nhl.com/video/stl-fla-barkov-scores-ppg-against-jordan-binnington-6410017168112
+2026020586,3,REG,02:06,FLA,Carter Verhaeghe,"Brad Marchand, Sam Bennett",PP,4-5 (STL-FLA),https://nhl.com/video/stl-fla-verhaeghe-scores-ppg-against-jordan-binnington-6410018673112
+2026020586,3,REG,05:01,STL,Robert Thomas,"Philip Broberg, Jimmy Snuggerud",PP,5-5 (STL-FLA),https://nhl.com/video/stl-fla-thomas-scores-ppg-against-jacob-markstrom-6410018760112
+2026020586,3,REG,15:52,STL,Connor McMichael,"Jonatan Berggren, Mason McTavish",EV,6-5 (STL-FLA),https://nhl.com/video/stl-fla-mcmichael-scores-goal-against-jacob-markstrom-6410019201112
+2026020586,3,REG,17:56,STL,Colton Parayko,Connor McMichael,EN,7-5 (STL-FLA),https://nhl.com/video/stl-fla-parayko-scores-goal-against-jacob-markstrom-6410019977112
+2026020587,1,REG,03:53,PHI,Christian Dvorak,"Trevor Zegras, Travis Konecny",EV,0-1 (CBJ-PHI),https://nhl.com/video/cbj-phi-dvorak-scores-goal-against-cam-talbot-6410012061112
+2026020587,2,REG,06:09,PHI,Cole Knuble,"Porter Martone, Christian Dvorak",PP,0-2 (CBJ-PHI),https://nhl.com/video/cbj-phi-knuble-scores-ppg-against-cam-talbot-6410016160112
+2026020587,2,REG,08:33,CBJ,Adam Fantilli,"Denton Mateychuk, Matthew Knies",EV,1-2 (CBJ-PHI),https://nhl.com/video/cbj-phi-fantilli-scores-goal-against-joseph-woll-6410014987112
+2026020587,2,REG,18:12,PHI,Travis Konecny,Noah Cates,EV,1-3 (CBJ-PHI),https://nhl.com/video/cbj-phi-konecny-scores-goal-against-cam-talbot-6410016003112
+2026020587,3,REG,08:38,CBJ,Kent Johnson,"Damon Severson, Luca Del Bel Belluz",EV,2-3 (CBJ-PHI),https://nhl.com/video/cbj-phi-johnson-scores-goal-against-joseph-woll-6410018274112
+2026020587,3,REG,19:23,CBJ,Sean Monahan,"Conor Garland, Zach Werenski",PP,3-3 (CBJ-PHI),https://nhl.com/video/cbj-phi-monahan-scores-goal-against-joseph-woll-6410018892112
+2026020587,4,OT,02:18,CBJ,Adam Fantilli,"Valeri Nichushkin, Denton Mateychuk",EV,4-3 (CBJ-PHI),https://nhl.com/video/cbj-phi-fantilli-scores-goal-against-joseph-woll-6410019294112
+2026020588,1,REG,07:52,VAN,Jacob Quillan,,EV,0-1 (UTA-VAN),https://nhl.com/video/uta-van-quillan-scores-goal-against-karel-vejmelka-6410017210112
+2026020588,2,REG,05:46,VAN,Brock Boeser,"Tom Willander, Liam Ohgren",EV,0-2 (UTA-VAN),https://nhl.com/video/uta-van-boeser-scores-goal-against-karel-vejmelka-6410021764112
+2026020588,2,REG,18:52,VAN,Linus Karlsson,Elias Pettersson,EV,0-3 (UTA-VAN),https://nhl.com/video/uta-van-karlsson-scores-goal-against-karel-vejmelka-6410022493112
+2026020588,3,REG,04:25,VAN,Jonathan Lekkerimäki,"Marco Rossi, Liam Ohgren",PP,0-4 (UTA-VAN),https://nhl.com/video/uta-van-lekkerimaki-scores-ppg-against-karel-vejmelka-6410022718112
+2026020588,3,REG,06:05,UTA,Dylan Guenther,"Logan Cooley, John Marino",EV,1-4 (UTA-VAN),https://nhl.com/video/uta-van-guenther-scores-goal-against-leevi-merilainen-6410023117112
+2026020588,3,REG,17:51,VAN,Marco Rossi,,EN,1-5 (UTA-VAN),https://nhl.com/video/uta-van-rossi-scores-empty-net-goal-6410022637112
+2026020589,1,REG,02:06,VGK,Mitch Marner,"Trevor Connelly, William Karlsson",EV,0-1 (CAR-VGK),https://nhl.com/video/car-vgk-marner-scores-goal-against-brandon-bussi-6410020882112
+2026020589,1,REG,07:59,VGK,Mark Stone,"Ivan Barbashev, Jack Eichel",EV,0-2 (CAR-VGK),https://nhl.com/video/car-vgk-stone-scores-goal-against-brandon-bussi-6410021210112
+2026020589,1,REG,09:53,VGK,Braeden Bowman,"Raphael Lavoie, Nic Dowd",EV,0-3 (CAR-VGK),https://nhl.com/video/car-vgk-bowman-scores-goal-against-brandon-bussi-6410021983112
+2026020589,3,REG,11:06,CAR,Seth Jarvis,"Jackson Blake, Sebastian Aho",PP,1-3 (CAR-VGK),https://nhl.com/video/car-vgk-jarvis-scores-ppg-against-adin-hill-6410024668112
+2026020589,3,REG,19:47,VGK,Mitch Marner,Jonas Rondbjerg,EN,1-4 (CAR-VGK),https://nhl.com/video/car-vgk-marner-scores-empty-net-goal-6410027026112
