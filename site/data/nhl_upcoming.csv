@@ -1,12 +1,12 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020590,2026-12-22,2026-12-23T00:00:00Z,STL,TBL,Benchmark International Arena,"TNT, truTV, HBO MAX, SN+",58,42,D. Holloway,57.11,B. Hagel,67.32,https://www.nhl.com/gamecenter/2026020590
-2026020591,2026-12-22,2026-12-23T00:00:00Z,BOS,NYI,UBS Arena,,54,46,D. Pastrnak,61.87,M. Schaefer,62.0,https://www.nhl.com/gamecenter/2026020591
-2026020592,2026-12-22,2026-12-23T00:00:00Z,NJD,NYR,Madison Square Garden,,35,65,J. Hughes,65.3,A. Fox,63.08,https://www.nhl.com/gamecenter/2026020592
-2026020593,2026-12-22,2026-12-23T00:00:00Z,BUF,PIT,PPG Paints Arena,,43,57,Z. Benson,64.74,E. Malkin,57.29,https://www.nhl.com/gamecenter/2026020593
-2026020594,2026-12-22,2026-12-23T00:00:00Z,MTL,CBJ,Nationwide Arena,,45,55,L. Hutson,62.76,Z. Werenski,59.66,https://www.nhl.com/gamecenter/2026020594
-2026020595,2026-12-22,2026-12-23T00:00:00Z,TOR,DET,Little Caesars Arena,SN,58,42,A. Matthews,62.71,A. DeBrincat,59.22,https://www.nhl.com/gamecenter/2026020595
-2026020596,2026-12-22,2026-12-23T01:00:00Z,WPG,NSH,Bridgestone Arena,,60,40,K. Connor,56.71,R. Josi,60.94,https://www.nhl.com/gamecenter/2026020596
-2026020597,2026-12-22,2026-12-23T01:00:00Z,CGY,DAL,American Airlines Center,,72,28,J. Farabee,55.65,W. Johnston,62.64,https://www.nhl.com/gamecenter/2026020597
-2026020598,2026-12-22,2026-12-23T01:00:00Z,LAK,MIN,Grand Casino Arena,"ESPN+, HULU, Disney+",75,25,A. Panarin,62.33,Q. Hughes,67.38,https://www.nhl.com/gamecenter/2026020598
-2026020600,2026-12-22,2026-12-23T02:30:00Z,VGK,ANA,Honda Center,"TNT, truTV, HBO MAX, SN+",39,61,M. Marner,63.69,S. Solberg,58.0,https://www.nhl.com/gamecenter/2026020600
-2026020599,2026-12-22,2026-12-23T02:40:00Z,SJS,SEA,Climate Pledge Arena,"SN, SN360",54,46,M. Celebrini,65.76,J. McCann,53.77,https://www.nhl.com/gamecenter/2026020599
+2026020601,2026-12-26,2026-12-26T23:00:00Z,TBL,FLA,Amerant Bank Arena,,39,61,B. Hagel,67.36,M. Tkachuk,60.26,https://www.nhl.com/gamecenter/2026020601
+2026020602,2026-12-26,2026-12-27T00:00:00Z,NYI,BOS,TD Garden,,59,41,M. Schaefer,62.35,D. Pastrnak,61.68,https://www.nhl.com/gamecenter/2026020602
+2026020603,2026-12-26,2026-12-27T00:00:00Z,NJD,BUF,KeyBank Center,,67,33,J. Hughes,65.18,Z. Benson,63.74,https://www.nhl.com/gamecenter/2026020603
+2026020604,2026-12-26,2026-12-27T00:00:00Z,TOR,MTL,Centre Bell,"SN, TVAS",70,30,A. Matthews,63.1,L. Hutson,63.26,https://www.nhl.com/gamecenter/2026020604
+2026020606,2026-12-26,2026-12-27T00:00:00Z,PIT,CAR,Lenovo Center,,63,37,E. Malkin,57.32,J. Blake,65.58,https://www.nhl.com/gamecenter/2026020606
+2026020607,2026-12-26,2026-12-27T00:00:00Z,DET,NSH,Bridgestone Arena,,49,51,A. DeBrincat,59.89,R. Josi,60.81,https://www.nhl.com/gamecenter/2026020607
+2026020608,2026-12-26,2026-12-27T00:00:00Z,WPG,MIN,Grand Casino Arena,SNW,66,34,K. Connor,56.74,Q. Hughes,66.91,https://www.nhl.com/gamecenter/2026020608
+2026020605,2026-12-26,2026-12-27T01:00:00Z,CBJ,WSH,Capital One Arena,,55,45,Z. Werenski,59.78,C. Hutson,60.68,https://www.nhl.com/gamecenter/2026020605
+2026020609,2026-12-26,2026-12-27T03:00:00Z,VAN,CGY,Scotiabank Saddledome,SN,65,35,E. Pettersson,50.15,J. Farabee,55.18,https://www.nhl.com/gamecenter/2026020609
+2026020610,2026-12-26,2026-12-27T03:00:00Z,UTA,LAK,Crypto.com Arena,,52,48,M. Sergachev,59.84,A. Panarin,62.52,https://www.nhl.com/gamecenter/2026020610
+2026020611,2026-12-26,2026-12-27T03:00:00Z,VGK,SJS,SAP Center at San Jose,TVAS2,47,53,M. Marner,63.69,M. Celebrini,65.76,https://www.nhl.com/gamecenter/2026020611
