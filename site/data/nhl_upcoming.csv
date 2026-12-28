@@ -1,8 +1,8 @@
 game_id,date,start_utc,away,home,venue,tv_national,home_win_pct,away_win_pct,away_star,away_star_avg,home_star,home_star_avg,gamecenter_url
-2026020612,2026-12-27,2026-12-27T20:00:00Z,PHI,CHI,United Center,"SN, TVAS",43,57,M. Bunting,50.38,C. Bedard,56.27,https://www.nhl.com/gamecenter/2026020612
-2026020614,2026-12-27,2026-12-27T22:00:00Z,NYR,STL,Enterprise Center,SN+,58,42,A. Fox,62.11,J. Hofer,57.36,https://www.nhl.com/gamecenter/2026020614
-2026020613,2026-12-27,2026-12-27T23:00:00Z,EDM,CBJ,Nationwide Arena,SN,33,67,C. McDavid,70.38,Z. Werenski,59.19,https://www.nhl.com/gamecenter/2026020613
-2026020615,2026-12-27,2026-12-28T00:00:00Z,DAL,MTL,Centre Bell,,48,52,W. Johnston,63.29,L. Hutson,63.59,https://www.nhl.com/gamecenter/2026020615
-2026020616,2026-12-27,2026-12-28T00:00:00Z,BOS,NJD,Prudential Center,,64,36,D. Pastrnak,61.5,J. Hughes,64.79,https://www.nhl.com/gamecenter/2026020616
-2026020617,2026-12-27,2026-12-28T00:00:00Z,OTT,NYI,UBS Arena,,43,57,J. Sanderson,58.57,M. Schaefer,62.16,https://www.nhl.com/gamecenter/2026020617
-2026020618,2026-12-27,2026-12-28T01:00:00Z,COL,ANA,Honda Center,SN1,34,66,C. Makar,68.41,S. Solberg,57.53,https://www.nhl.com/gamecenter/2026020618
+2026020619,2026-12-28,2026-12-28T19:00:00Z,VGK,MIN,Grand Casino Arena,"ESPN+, SN, TVAS",59,41,M. Marner,63.86,Q. Hughes,66.94,https://www.nhl.com/gamecenter/2026020619
+2026020620,2026-12-28,2026-12-29T00:00:00Z,DET,BUF,KeyBank Center,,67,33,A. DeBrincat,60.29,Z. Benson,63.97,https://www.nhl.com/gamecenter/2026020620
+2026020621,2026-12-28,2026-12-29T00:00:00Z,NSH,FLA,Amerant Bank Arena,,54,46,R. Josi,61.08,M. Tkachuk,61.08,https://www.nhl.com/gamecenter/2026020621
+2026020622,2026-12-28,2026-12-29T00:00:00Z,EDM,WSH,Capital One Arena,"SN+, TVAS",38,62,C. McDavid,70.88,C. Hutson,60.34,https://www.nhl.com/gamecenter/2026020622
+2026020623,2026-12-28,2026-12-29T00:00:00Z,TBL,CAR,Lenovo Center,,73,27,B. Hagel,66.0,J. Blake,65.35,https://www.nhl.com/gamecenter/2026020623
+2026020624,2026-12-28,2026-12-29T00:00:00Z,SJS,WPG,Canada Life Centre,SN+,56,44,M. Celebrini,65.67,K. Connor,57.12,https://www.nhl.com/gamecenter/2026020624
+2026020625,2026-12-28,2026-12-29T02:30:00Z,LAK,VAN,Rogers Arena,SN+,28,72,A. Panarin,62.66,E. Pettersson,50.22,https://www.nhl.com/gamecenter/2026020625

@@ -3827,3 +3827,40 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020611,2,REG,08:00,SJS,Will Smith,"Luca Cagnoni, Macklin Celebrini",EV,2-2 (VGK-SJS),https://nhl.com/video/vgk-sjs-smith-scores-goal-against-adin-hill-6410214521112
 2026020611,2,REG,10:28,VGK,Shea Theodore,"Tomas Hertl, Braeden Bowman",EV,3-2 (VGK-SJS),https://nhl.com/video/vgk-sjs-theodore-scores-goal-against-alex-nedeljkovic-6410215102112
 2026020611,3,REG,13:07,SJS,Tyler Toffoli,"Darnell Nurse, Alexander Wennberg",EV,3-3 (VGK-SJS),https://nhl.com/video/vgk-sjs-toffoli-scores-goal-against-adin-hill-6410215050112
+2026020612,3,REG,06:12,CHI,Tyler Bertuzzi,"Roman Kantserov, Ethan Del Mastro",EV,0-1 (PHI-CHI),https://nhl.com/video/phi-chi-bertuzzi-scores-goal-against-joseph-woll-6410226028112
+2026020612,3,REG,16:45,PHI,Denver Barkey,"Tyson Foerster, Rasmus Ristolainen",EV,1-1 (PHI-CHI),https://nhl.com/video/phi-chi-barkey-scores-goal-against-spencer-knight-6410226438112
+2026020612,3,REG,17:21,CHI,Frank Nazar,"Oliver Moore, Wyatt Kaiser",EV,1-2 (PHI-CHI),https://nhl.com/video/phi-chi-nazar-scores-goal-against-joseph-woll-6410225357112
+2026020612,3,REG,19:12,CHI,Frank Nazar,"Roman Kantserov, Alex Vlasic",EN,1-3 (PHI-CHI),https://nhl.com/video/phi-chi-nazar-scores-empty-net-goal-6410226352112
+2026020613,1,REG,00:26,EDM,Vasily Podkolzin,"Connor McDavid, Leon Draisaitl",EV,1-0 (EDM-CBJ),https://nhl.com/video/edm-cbj-podkolzin-scores-goal-against-cam-talbot-6410226374112
+2026020613,1,REG,18:01,CBJ,Matthew Knies,"Luca Del Bel Belluz, Charlie Coyle",PP,1-1 (EDM-CBJ),https://nhl.com/video/edm-cbj-knies-scores-ppg-against-devon-levi-6410227378112
+2026020613,3,REG,03:17,EDM,Vasily Podkolzin,"Connor McDavid, Leon Draisaitl",EV,2-1 (EDM-CBJ),https://nhl.com/video/edm-cbj-podkolzin-scores-goal-against-cam-talbot-6410230168112
+2026020613,3,REG,03:51,CBJ,Cole Sillinger,Isac Lundeström,EV,2-2 (EDM-CBJ),https://nhl.com/video/edm-cbj-sillinger-scores-goal-against-devon-levi-6410229395112
+2026020613,3,REG,11:31,EDM,Owen Michaels,Matt Savoie,EV,3-2 (EDM-CBJ),https://nhl.com/video/edm-cbj-michaels-scores-goal-against-cam-talbot-6410229815112
+2026020613,3,REG,19:21,CBJ,Matthew Knies,"Conor Garland, Damon Severson",PP,3-3 (EDM-CBJ),https://nhl.com/video/matthew-knies-with-a-goal-vs-edmonton-oilers-6410231178112
+2026020613,4,OT,01:21,EDM,Connor McDavid,"Leon Draisaitl, Evan Bouchard",PP,4-3 (EDM-CBJ),https://nhl.com/video/edm-cbj-mcdavid-scores-ppg-against-cam-talbot-6410231191112
+2026020614,1,REG,10:08,NYR,Scott Morrow,,EV,1-0 (NYR-STL),https://nhl.com/video/nyr-stl-morrow-scores-goal-against-joel-hofer-6410226149112
+2026020614,1,REG,14:57,NYR,Pavel Dorofeyev,"Tye Kartye, J.T. Miller",EV,2-0 (NYR-STL),https://nhl.com/video/nyr-stl-dorofeyev-scores-goal-against-joel-hofer-6410226637112
+2026020614,2,REG,04:04,STL,Aleksanteri Kaskimaki,"Pavel Buchnevich, Dylan Holloway",EV,2-1 (NYR-STL),https://nhl.com/video/nyr-stl-kaskimaki-scores-goal-against-joonas-korpisalo-6410227636112
+2026020614,2,REG,10:52,NYR,Alexis Lafrenière,"Adam Fox, Mika Zibanejad",PP,3-1 (NYR-STL),https://nhl.com/video/nyr-stl-lafreniere-scores-goal-against-joel-hofer-6410227254112
+2026020614,3,REG,08:56,STL,Pius Suter,"Alexey Toropchenko, Dylan Holloway",EV,3-2 (NYR-STL),https://nhl.com/video/nyr-stl-suter-scores-goal-against-joonas-korpisalo-6410229352112
+2026020614,3,REG,19:50,NYR,J.T. Miller,"Alexis Lafrenière, Mika Zibanejad",EN,4-2 (NYR-STL),https://nhl.com/video/nyr-stl-miller-scores-empty-net-goal-6410229868112
+2026020615,1,REG,05:28,DAL,Wyatt Johnston,"Sam Steel, Kyle Capobianco",EV,1-0 (DAL-MTL),https://nhl.com/video/dal-mtl-johnston-scores-goal-against-jacob-fowler-6410229732112
+2026020615,1,REG,07:23,MTL,Mike Matheson,"Cole Caufield, Zachary Bolduc",EV,1-1 (DAL-MTL),https://nhl.com/video/dal-mtl-matheson-scores-goal-against-jake-oettinger-6410229451112
+2026020615,2,REG,09:16,DAL,Wyatt Johnston,"Sam Steel, Kyle Capobianco",EV,2-1 (DAL-MTL),https://nhl.com/video/dal-mtl-johnston-scores-goal-against-jacob-fowler-6410230778112
+2026020615,3,REG,06:02,MTL,Josh Anderson,"Alexandre Carrier, Phillip Danault",EV,2-2 (DAL-MTL),https://nhl.com/video/dal-mtl-anderson-scores-goal-against-jake-oettinger-6410232691112
+2026020615,4,OT,04:51,MTL,Zachary Bolduc,"Oliver Kapanen, Lane Hutson",EV,2-3 (DAL-MTL),https://nhl.com/video/dal-mtl-bolduc-scores-goal-against-jake-oettinger-6410233600112
+2026020616,1,REG,03:50,BOS,Fraser Minten,James Hagens,EV,1-0 (BOS-NJD),https://nhl.com/video/bos-njd-minten-scores-goal-against-jake-allen-6410227780112
+2026020616,1,REG,16:14,NJD,Dougie Hamilton,"Luke Evangelista, Arseny Gritsyuk",PP,1-1 (BOS-NJD),https://nhl.com/video/bos-njd-hamilton-scores-ppg-against-michael-dipietro-6410229176112
+2026020616,2,REG,06:38,BOS,Marat Khusnutdinov,Matthew Poitras,EV,2-1 (BOS-NJD),https://nhl.com/video/bos-njd-khusnutdinov-scores-goal-against-jake-allen-6410229312112
+2026020616,2,REG,11:27,BOS,Matthew Poitras,"Marat Khusnutdinov, JJ Peterka",EV,3-1 (BOS-NJD),https://nhl.com/video/bos-njd-poitras-scores-goal-against-jake-allen-6410230822112
+2026020616,2,REG,19:31,BOS,David Pastrnak,"Charlie McAvoy, Pavel Zacha",PP,4-1 (BOS-NJD),https://nhl.com/video/bos-njd-pastrnak-scores-goal-against-jake-allen-6410230418112
+2026020617,1,REG,06:35,OTT,Andre Burakovsky,"Shane Pinto, Drake Batherson",EV,1-0 (OTT-NYI),https://nhl.com/video/ott-nyi-burakovsky-scores-goal-against-semyon-varlamov-6410228185112
+2026020617,2,REG,01:25,NYI,Quinn Finley,"Matthew Kessel, Jean-Gabriel Pageau",EV,1-1 (OTT-NYI),https://nhl.com/video/ott-nyi-finley-scores-goal-against-linus-ullmark-6410230452112
+2026020617,2,REG,08:57,NYI,Kyle MacLean,Casey Cizikas,EV,1-2 (OTT-NYI),https://nhl.com/video/ott-nyi-maclean-scores-goal-against-linus-ullmark-6410230586112
+2026020618,1,REG,02:55,ANA,Mikael Granlund,,SH,0-1 (COL-ANA),https://nhl.com/video/col-ana-granlund-scores-shg-against-scott-wedgewood-6410229917112
+2026020618,2,REG,00:24,COL,Nathan MacKinnon,"Martin Necas, Cale Makar",EV,1-1 (COL-ANA),https://nhl.com/video/col-ana-mackinnon-scores-goal-against-ville-husso-6410231331112
+2026020618,2,REG,01:17,ANA,Tristan Luneau,"Leo Carlsson, Cutter Gauthier",EV,1-2 (COL-ANA),https://nhl.com/video/col-ana-luneau-scores-goal-against-scott-wedgewood-6410232312112
+2026020618,2,REG,17:33,COL,Brock Nelson,Brent Burns,SH,2-2 (COL-ANA),https://nhl.com/video/col-ana-nelson-scores-shg-against-ville-husso-6410234481112
+2026020618,3,REG,01:13,ANA,Leo Carlsson,"Drew Helleson, Pavel Mintyukov",EV,2-3 (COL-ANA),https://nhl.com/video/col-ana-carlsson-scores-goal-against-scott-wedgewood-6410234586112
+2026020618,3,REG,16:19,ANA,Cutter Gauthier,"Leo Carlsson, Stian Solberg",EV,2-4 (COL-ANA),https://nhl.com/video/col-ana-gauthier-scores-goal-against-scott-wedgewood-6410233047112
+2026020618,3,REG,19:34,COL,Nathan MacKinnon,"Brock Nelson, Gabriel Landeskog",PP,3-4 (COL-ANA),https://nhl.com/video/col-ana-mackinnon-scores-goal-against-lukas-dostal-6410233555112
