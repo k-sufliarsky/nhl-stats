@@ -3864,3 +3864,47 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020618,3,REG,01:13,ANA,Leo Carlsson,"Drew Helleson, Pavel Mintyukov",EV,2-3 (COL-ANA),https://nhl.com/video/col-ana-carlsson-scores-goal-against-scott-wedgewood-6410234586112
 2026020618,3,REG,16:19,ANA,Cutter Gauthier,"Leo Carlsson, Stian Solberg",EV,2-4 (COL-ANA),https://nhl.com/video/col-ana-gauthier-scores-goal-against-scott-wedgewood-6410233047112
 2026020618,3,REG,19:34,COL,Nathan MacKinnon,"Brock Nelson, Gabriel Landeskog",PP,3-4 (COL-ANA),https://nhl.com/video/col-ana-mackinnon-scores-goal-against-lukas-dostal-6410233555112
+2026020619,1,REG,12:53,MIN,Marcus Foligno,"Danila Yurov, Matt Kiersted",SH,0-1 (VGK-MIN),https://nhl.com/video/vgk-min-foligno-scores-shg-against-carter-hart-6410253039112
+2026020619,2,REG,07:05,MIN,Rieger Lorenz,"Ryan Hartman, Matt Kiersted",EV,0-2 (VGK-MIN),https://nhl.com/video/rieger-lorenz-with-a-goal-vs-vegas-golden-knights-6410255502112
+2026020619,2,REG,13:29,VGK,Mark Stone,"Jack Eichel, Mitch Marner",PP,1-2 (VGK-MIN),https://nhl.com/video/vgk-min-stone-scores-ppg-against-filip-gustavsson-6410254635112
+2026020619,2,REG,18:04,MIN,Maxim Shabanov,"Matt Boldy, Kirill Kaprizov",PP,1-3 (VGK-MIN),https://nhl.com/video/vgk-min-shabanov-scores-ppg-against-carter-hart-6410255324112
+2026020619,3,REG,06:55,VGK,William Karlsson,"Shea Theodore, Mark Stone",EV,2-3 (VGK-MIN),https://nhl.com/video/vgk-min-karlsson-scores-goal-against-filip-gustavsson-6410257395112
+2026020619,3,REG,16:20,VGK,Braeden Bowman,"Tomas Hertl, Raphael Lavoie",EV,3-3 (VGK-MIN),https://nhl.com/video/vgk-min-bowman-scores-goal-against-filip-gustavsson-6410256632112
+2026020619,4,OT,00:32,MIN,Matt Boldy,"Quinn Hughes, Kirill Kaprizov",EV,3-4 (VGK-MIN),https://nhl.com/video/vgk-min-boldy-scores-goal-against-carter-hart-6410257033112
+2026020620,2,REG,09:04,BUF,Tage Thompson,,EV,0-1 (DET-BUF),https://nhl.com/video/det-buf-thompson-scores-goal-against-michal-postava-6410263389112
+2026020620,2,REG,16:25,DET,Lucas Raymond,"Alex DeBrincat, Michal Postava",EV,1-1 (DET-BUF),https://nhl.com/video/det-buf-raymond-scores-goal-against-colten-ellis-6410264684112
+2026020620,2,REG,17:17,DET,Marco Kasper,"Simon Edvinsson, J.T. Compher",EV,2-1 (DET-BUF),https://nhl.com/video/det-buf-kasper-scores-goal-against-colten-ellis-6410263138112
+2026020620,2,REG,18:11,DET,Emmitt Finnie,,EV,3-1 (DET-BUF),https://nhl.com/video/det-buf-finnie-scores-goal-against-colten-ellis-6410264315112
+2026020620,3,REG,09:34,DET,Lucas Raymond,,EV,4-1 (DET-BUF),https://nhl.com/video/det-buf-raymond-scores-goal-against-colten-ellis-6410263851112
+2026020620,3,REG,13:53,BUF,Zach Benson,"Olen Zellweger, Josh Doan",EV,4-2 (DET-BUF),https://nhl.com/video/det-buf-benson-scores-goal-against-michal-postava-6410264649112
+2026020620,3,REG,18:02,DET,Andrew Copp,"Kirby Dach, Ben Chiarot",EN,5-2 (DET-BUF),https://nhl.com/video/det-buf-copp-scores-empty-net-goal-6410266200112
+2026020620,3,REG,19:14,DET,Marco Kasper,"Carter Mazur, Moritz Seider",EN,6-2 (DET-BUF),https://nhl.com/video/det-buf-kasper-scores-empty-net-goal-6410265436112
+2026020621,2,REG,11:35,NSH,Roman Josi,"Steven Stamkos, Jonathan Marchessault",PP,1-0 (NSH-FLA),https://nhl.com/video/nsh-fla-josi-scores-ppg-against-akira-schmid-6410264087112
+2026020621,2,REG,16:11,FLA,Aleksander Barkov,"Sam Reinhart, Seth Jones",PP,1-1 (NSH-FLA),https://nhl.com/video/nsh-fla-barkov-scores-ppg-against-justus-annunen-6410264595112
+2026020621,3,REG,01:17,FLA,Niko Mikkola,"Sam Bennett, Carter Verhaeghe",EV,1-2 (NSH-FLA),https://nhl.com/video/nsh-fla-mikkola-scores-goal-against-justus-annunen-6410265886112
+2026020621,3,REG,11:04,NSH,Jack Drury,"Alexander Kerfoot, Brady Skjei",SH,2-2 (NSH-FLA),https://nhl.com/video/nsh-fla-drury-scores-shg-against-akira-schmid-6410264952112
+2026020621,4,OT,02:44,FLA,Anton Lundell,Brad Marchand,EV,2-3 (NSH-FLA),https://nhl.com/video/nsh-fla-lundell-scores-goal-against-justus-annunen-6410266435112
+2026020622,1,REG,00:37,EDM,Connor McDavid,"Leon Draisaitl, Evan Bouchard",EV,1-0 (EDM-WSH),https://nhl.com/video/edm-wsh-mcdavid-scores-goal-against-logan-thompson-6410261237112
+2026020622,1,REG,03:35,WSH,Ilya Protas,"Ryan Leonard, Matt Roy",EV,1-1 (EDM-WSH),https://nhl.com/video/edm-wsh-protas-scores-goal-against-tristan-jarry-6410261450112
+2026020622,1,REG,08:02,EDM,Evan Bouchard,"Connor McDavid, Leon Draisaitl",PP,2-1 (EDM-WSH),https://nhl.com/video/edm-wsh-bouchard-scores-ppg-against-logan-thompson-6410261963112
+2026020622,1,REG,16:41,WSH,Anthony Beauvillier,"Aliaksei Protas, Justin Sourdif",EV,2-2 (EDM-WSH),https://nhl.com/video/anthony-beauvillier-with-a-goal-vs-edmonton-oilers-6410261507112
+2026020622,3,REG,01:15,WSH,Jakob Chychrun,"Dylan Strome, Alex Ovechkin",PP,2-3 (EDM-WSH),https://nhl.com/video/edm-wsh-chychrun-scores-ppg-against-tristan-jarry-6410265681112
+2026020622,3,REG,19:22,WSH,Aliaksei Protas,Tom Wilson,EN,2-4 (EDM-WSH),https://nhl.com/video/edm-wsh-protas-scores-goal-against-tristan-jarry-6410264967112
+2026020623,1,REG,06:02,CAR,Eric Robinson,"K'Andre Miller, Mark Jankowski",EV,0-1 (TBL-CAR),https://nhl.com/video/tbl-car-robinson-scores-goal-against-andrei-vasilevskiy-6410260977112
+2026020623,1,REG,13:14,CAR,Sebastian Aho,"Seth Jarvis, Andrei Svechnikov",PP,0-2 (TBL-CAR),https://nhl.com/video/tbl-car-aho-scores-ppg-against-andrei-vasilevskiy-6410261007112
+2026020623,2,REG,00:10,CAR,Taylor Hall,Logan Stankoven,EV,0-3 (TBL-CAR),https://nhl.com/video/tbl-car-hall-scores-goal-against-andrei-vasilevskiy-6410262613112
+2026020623,2,REG,02:01,CAR,K'Andre Miller,Andrei Svechnikov,EV,0-4 (TBL-CAR),https://nhl.com/video/tbl-car-miller-scores-goal-against-andrei-vasilevskiy-6410262118112
+2026020623,2,REG,04:33,CAR,Jalen Chatfield,"Jackson Blake, Logan Stankoven",EV,0-5 (TBL-CAR),https://nhl.com/video/tbl-car-chatfield-scores-goal-against-dennis-hildeby-6410262817112
+2026020623,2,REG,16:08,TBL,Anthony Cirelli,"John Carlson, Nikita Kucherov",PP,1-5 (TBL-CAR),https://nhl.com/video/tbl-car-cirelli-scores-ppg-against-pyotr-kochetkov-6410264298112
+2026020623,3,REG,02:02,TBL,Lucas Mercuri,"Jeffrey Viel, Victor Hedman",EV,2-5 (TBL-CAR),https://nhl.com/video/tbl-car-mercuri-scores-goal-against-pyotr-kochetkov-6410263450112
+2026020623,3,REG,19:13,CAR,Seth Jarvis,"Nikolaj Ehlers, Jalen Chatfield",EN,2-6 (TBL-CAR),https://nhl.com/video/tbl-car-jarvis-scores-empty-net-goal-6410264359112
+2026020624,1,REG,01:56,SJS,Mason Marchment,"Michael Kesselring, Dmitry Orlov",EV,1-0 (SJS-WPG),https://nhl.com/video/sjs-wpg-marchment-scores-goal-against-stuart-skinner-6410260890112
+2026020624,1,REG,07:09,SJS,Will Smith,"Alexander Wennberg, Macklin Celebrini",PP,2-0 (SJS-WPG),https://nhl.com/video/sjs-wpg-smith-scores-ppg-against-stuart-skinner-6410261186112
+2026020624,1,REG,08:33,SJS,Dmitry Orlov,"Alexander Wennberg, Kiefer Sherwood",EV,3-0 (SJS-WPG),https://nhl.com/video/sjs-wpg-orlov-scores-goal-against-stuart-skinner-6410262654112
+2026020624,2,REG,05:31,SJS,Macklin Celebrini,"Darnell Nurse, Luca Cagnoni",EV,4-0 (SJS-WPG),https://nhl.com/video/sjs-wpg-celebrini-scores-goal-against-stuart-skinner-6410263109112
+2026020624,2,REG,05:56,SJS,Tyler Toffoli,"Alexander Wennberg, Kiefer Sherwood",EV,5-0 (SJS-WPG),https://nhl.com/video/sjs-wpg-toffoli-scores-goal-against-stuart-skinner-6410263495112
+2026020625,1,REG,02:55,LAK,Artemi Panarin,"Erik Gustafsson, Adrian Kempe",EV,1-0 (LAK-VAN),https://nhl.com/video/lak-van-panarin-scores-goal-against-kevin-lankinen-6410265562112
+2026020625,1,REG,07:32,VAN,Liam Ohgren,Brock Boeser,EV,1-1 (LAK-VAN),https://nhl.com/video/lak-van-ohgren-scores-goal-against-anton-forsberg-6410266046112
+2026020625,1,REG,16:59,VAN,Drew O'Connor,"Linus Karlsson, Tom Willander",EV,1-2 (LAK-VAN),https://nhl.com/video/lak-van-o-connor-scores-goal-against-anton-forsberg-6410266940112
+2026020625,3,REG,03:19,LAK,Adrian Kempe,"Mats Zuccarello, Alex Laferriere",EV,2-2 (LAK-VAN),https://nhl.com/video/lak-van-kempe-scores-goal-against-kevin-lankinen-6410269438112
+2026020625,3,REG,11:11,LAK,Drew Doughty,"Joel Edmundson, Erik Haula",EV,3-2 (LAK-VAN),https://nhl.com/video/lak-van-doughty-scores-goal-against-kevin-lankinen-6410268661112
