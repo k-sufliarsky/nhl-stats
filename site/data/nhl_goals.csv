@@ -3989,3 +3989,29 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020636,2,REG,15:12,ANA,Judd Caulfield,Ryan Poehling,SH,3-2 (TOR-ANA),https://nhl.com/video/tor-ana-caulfield-scores-shg-against-anthony-stolarz-6410305705112
 2026020636,2,REG,16:11,TOR,Gavin McKenna,"William Nylander, Kirill Marchenko",PP,4-2 (TOR-ANA),https://nhl.com/video/tor-ana-mckenna-scores-ppg-against-lukas-dostal-6410306098112
 2026020636,3,REG,16:47,TOR,Nick Paul,Gavin McKenna,EN,5-2 (TOR-ANA),https://nhl.com/video/nicholas-paul-with-a-goal-vs-anaheim-ducks-6410306247112
+2026020637,2,REG,04:03,NYI,Emil Heineman,"Brayden Schenn, Matthew Schaefer",EV,0-1 (WSH-NYI),https://nhl.com/video/wsh-nyi-heineman-scores-goal-against-logan-thompson-6410332301112
+2026020637,2,REG,13:13,NYI,Jean-Gabriel Pageau,"Adam Pelech, Scott Mayfield",EV,0-2 (WSH-NYI),https://nhl.com/video/jean-gabriel-pageau-with-a-goal-vs-washington-capitals-6410333764112
+2026020637,2,REG,15:49,WSH,Pierre-Luc Dubois,"Martin Fehérváry, Aliaksei Protas",EV,1-2 (WSH-NYI),https://nhl.com/video/wsh-nyi-dubois-scores-goal-against-ilya-sorokin-6410333490112
+2026020637,3,REG,09:45,WSH,Alex Tuch,Ilya Protas,EV,2-2 (WSH-NYI),https://nhl.com/video/wsh-nyi-tuch-scores-goal-against-ilya-sorokin-6410334622112
+2026020637,3,REG,12:18,WSH,Pierre-Luc Dubois,"Ilya Protas, Cole Hutson",PP,3-2 (WSH-NYI),https://nhl.com/video/wsh-nyi-dubois-scores-ppg-against-ilya-sorokin-6410335307112
+2026020637,3,REG,18:19,WSH,Aliaksei Protas,"Tom Wilson, Pierre-Luc Dubois",EN,4-2 (WSH-NYI),https://nhl.com/video/wsh-nyi-protas-scores-empty-net-goal-6410334947112
+2026020638,1,REG,00:23,FLA,Uvis Balinskis,,PP,0-1 (BUF-FLA),https://nhl.com/video/buf-fla-balinskis-scores-goal-against-ukko-pekka-luukkonen-6410338923112
+2026020638,1,REG,08:23,BUF,Jiri Kulich,"Rasmus Dahlin, Zach Benson",PP,1-1 (BUF-FLA),https://nhl.com/video/buf-fla-kulich-scores-ppg-against-jacob-markstrom-6410337626112
+2026020638,1,REG,09:23,BUF,Jason Polin,"Beck Malenstyn, Sam Carrick",EV,2-1 (BUF-FLA),https://nhl.com/video/buf-fla-polin-scores-goal-against-jacob-markstrom-6410337228112
+2026020638,1,REG,15:17,BUF,Zach Benson,Tage Thompson,EV,3-1 (BUF-FLA),https://nhl.com/video/buf-fla-benson-scores-goal-against-jacob-markstrom-6410338322112
+2026020638,2,REG,04:44,FLA,Sam Reinhart,"Brady Tkachuk, Aleksander Barkov",EV,3-2 (BUF-FLA),https://nhl.com/video/buf-fla-reinhart-scores-goal-against-ukko-pekka-luukkonen-6410338163112
+2026020638,2,REG,16:55,FLA,Matthew Tkachuk,Gustav Forsling,EV,3-3 (BUF-FLA),https://nhl.com/video/buf-fla-tkachuk-scores-goal-against-ukko-pekka-luukkonen-6410338291112
+2026020639,1,REG,03:24,EDM,Evan Bouchard,"Ryan Nugent-Hopkins, Connor McDavid",PP,1-0 (EDM-BOS),https://nhl.com/video/edm-bos-bouchard-scores-goal-against-michael-dipietro-6410338927112
+2026020639,1,REG,08:05,BOS,Tanner Jeannot,"Connor Clifton, Ivan Ivan",EV,1-1 (EDM-BOS),https://nhl.com/video/edm-bos-jeannot-scores-goal-against-devon-levi-6410337476112
+2026020639,1,REG,08:59,EDM,Justin Brazeau,"Leon Draisaitl, Connor McDavid",PP,2-1 (EDM-BOS),https://nhl.com/video/edm-bos-brazeau-scores-ppg-against-michael-dipietro-6410337481112
+2026020639,3,REG,08:29,EDM,Colton Dach,"Evan Bouchard, Ryan Nugent-Hopkins",EV,3-1 (EDM-BOS),https://nhl.com/video/edm-bos-dach-scores-goal-against-michael-dipietro-6410341546112
+2026020639,3,REG,17:23,EDM,Vasily Podkolzin,"Ryan Shea, Connor Murphy",EN,4-1 (EDM-BOS),https://nhl.com/video/edm-bos-podkolzin-scores-goal-against-michael-dipietro-6410341277112
+2026020640,1,REG,00:08,VAN,Drew O'Connor,"Linus Karlsson, Ty Mueller",EV,0-1 (SEA-VAN),https://nhl.com/video/sea-van-o-connor-scores-goal-against-joey-daccord-6410341338112
+2026020640,1,REG,06:17,VAN,Brendan Gallagher,"Kirill Kudryavtsev, Chase Wouters",EV,0-2 (SEA-VAN),https://nhl.com/video/sea-van-gallagher-scores-goal-against-joey-daccord-6410339774112
+2026020640,2,REG,15:47,SEA,Matthew Wood,Jordan Eberle,EV,1-2 (SEA-VAN),https://nhl.com/video/sea-van-wood-scores-goal-against-leevi-merilainen-6410343164112
+2026020640,3,REG,17:02,VAN,Liam Ohgren,"Tom Willander, Marco Rossi",EV,1-3 (SEA-VAN),https://nhl.com/video/sea-van-ohgren-scores-goal-against-joey-daccord-6410343893112
+2026020641,1,REG,12:20,TOR,Jack Roslovic,"Auston Matthews, Kirill Marchenko",EV,1-0 (TOR-LAK),https://nhl.com/video/tor-lak-roslovic-scores-goal-against-anton-forsberg-6410341290112
+2026020641,1,REG,18:30,TOR,John Tavares,"Morgan Rielly, Gavin McKenna",EV,2-0 (TOR-LAK),https://nhl.com/video/tor-lak-tavares-scores-goal-against-anton-forsberg-6410341302112
+2026020641,2,REG,14:50,LAK,Alex Laferriere,Artemi Panarin,EV,2-1 (TOR-LAK),https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410342096112
+2026020641,3,REG,04:23,LAK,Alex Laferriere,Brian Dumoulin,EV,2-2 (TOR-LAK),https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410343613112
+2026020641,3,REG,14:11,LAK,Joel Armia,Brandt Clarke,EV,2-3 (TOR-LAK),https://nhl.com/video/tor-lak-armia-scores-goal-against-sergei-bobrovsky-6410344871112
