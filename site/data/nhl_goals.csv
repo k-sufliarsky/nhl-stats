@@ -4015,3 +4015,61 @@ game_id,period,period_type,time,team,scorer,assists,strength,score_after,clip_ur
 2026020641,2,REG,14:50,LAK,Alex Laferriere,Artemi Panarin,EV,2-1 (TOR-LAK),https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410342096112
 2026020641,3,REG,04:23,LAK,Alex Laferriere,Brian Dumoulin,EV,2-2 (TOR-LAK),https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410343613112
 2026020641,3,REG,14:11,LAK,Joel Armia,Brandt Clarke,EV,2-3 (TOR-LAK),https://nhl.com/video/tor-lak-armia-scores-goal-against-sergei-bobrovsky-6410344871112
+2026020642,1,REG,12:13,OTT,Claude Giroux,"Thomas Chabot, Artem Zub",EV,0-1 (PIT-OTT),https://nhl.com/video/pit-ott-giroux-scores-goal-against-arturs-silovs-6410359444112
+2026020642,1,REG,16:06,OTT,Drake Batherson,"Jake Sanderson, Shane Pinto",EV,0-2 (PIT-OTT),https://nhl.com/video/pit-ott-batherson-scores-goal-against-arturs-silovs-6410357986112
+2026020642,1,REG,18:16,OTT,Claude Giroux,"Drake Batherson, Tim Stützle",PP,0-3 (PIT-OTT),https://nhl.com/video/pit-ott-giroux-scores-ppg-against-arturs-silovs-6410360364112
+2026020642,2,REG,01:51,OTT,Shane Pinto,"Drake Batherson, Nikolas Matinpalo",EV,0-4 (PIT-OTT),https://nhl.com/video/pit-ott-pinto-scores-goal-against-arturs-silovs-6410361646112
+2026020642,2,REG,14:59,OTT,Fabian Zetterlund,"Shane Pinto, Jordan Spence",EV,0-5 (PIT-OTT),https://nhl.com/video/fabian-zetterlund-with-a-goal-vs-pittsburgh-penguins-6410361092112
+2026020642,3,REG,02:23,PIT,Spencer Stastney,"Rutger McGroarty, Ville Koivunen",EV,1-5 (PIT-OTT),https://nhl.com/video/pit-ott-stastney-scores-goal-against-linus-ullmark-6410361823112
+2026020642,3,REG,09:24,PIT,Sidney Crosby,"Bryan Rust, Evgeni Malkin",PP,2-5 (PIT-OTT),https://nhl.com/video/pit-ott-crosby-scores-ppg-against-linus-ullmark-6410363207112
+2026020642,3,REG,17:53,PIT,Elmer Soderblom,"Samuel Girard, Kaedan Korczak",PP,3-5 (PIT-OTT),https://nhl.com/video/pit-ott-soderblom-scores-goal-against-linus-ullmark-6410363821112
+2026020642,3,REG,19:01,OTT,Michael Amadio,"Jake Sanderson, Ridly Greig",EN,3-6 (PIT-OTT),https://nhl.com/video/michael-amadio-with-a-shorthanded-goal-vs-pittsburgh-penguins-6410364314112
+2026020643,1,REG,06:51,CAR,Jaccob Slavin,Logan Stankoven,EV,1-0 (CAR-DET),https://nhl.com/video/car-det-slavin-scores-goal-against-michal-postava-6410359237112
+2026020643,1,REG,12:05,CAR,Logan Stankoven,,EV,2-0 (CAR-DET),https://nhl.com/video/car-det-stankoven-scores-goal-against-michal-postava-6410360042112
+2026020643,1,REG,13:24,CAR,Jordan Martinook,"Eric Robinson, Alexander Nikishin",EV,3-0 (CAR-DET),https://nhl.com/video/car-det-martinook-scores-goal-against-michal-postava-6410360432112
+2026020643,1,REG,16:57,DET,Moritz Seider,"Lucas Raymond, Justin Faulk",PP,3-1 (CAR-DET),https://nhl.com/video/car-det-seider-scores-ppg-against-pyotr-kochetkov-6410361332112
+2026020643,2,REG,04:40,DET,Anton Johansson,Andrew Copp,SH,3-2 (CAR-DET),https://nhl.com/video/car-det-johansson-scores-shg-against-pyotr-kochetkov-6410360867112
+2026020643,3,REG,02:28,DET,Keegan Kolesar,"J.T. Compher, William Wallinder",EV,3-3 (CAR-DET),https://nhl.com/video/car-det-kolesar-scores-goal-against-pyotr-kochetkov-6410362126112
+2026020643,3,REG,10:03,CAR,William Carrier,"Jaccob Slavin, Jalen Chatfield",EV,4-3 (CAR-DET),https://nhl.com/video/car-det-carrier-scores-goal-against-michal-postava-6410363335112
+2026020643,3,REG,18:50,CAR,Sebastian Aho,"Jordan Martinook, Jalen Chatfield",EN,5-3 (CAR-DET),https://nhl.com/video/car-det-aho-scores-empty-net-goal-6410365611112
+2026020644,1,REG,15:58,TBL,Jake Guentzel,J.J. Moser,SH,0-1 (MTL-TBL),https://nhl.com/video/mtl-tbl-guentzel-scores-shg-against-jacob-fowler-6410359270112
+2026020644,1,REG,17:59,MTL,David Reinbacher,"Oliver Kapanen, Phillip Danault",EV,1-1 (MTL-TBL),https://nhl.com/video/mtl-tbl-reinbacher-scores-goal-against-andrei-vasilevskiy-6410360533112
+2026020644,2,REG,00:41,MTL,Lane Hutson,"Nick Suzuki, Cole Caufield",PP,2-1 (MTL-TBL),https://nhl.com/video/mtl-tbl-hutson-scores-ppg-against-andrei-vasilevskiy-6410360962112
+2026020644,2,REG,18:51,MTL,Josh Anderson,"Jake Evans, Arber Xhekaj",EV,3-1 (MTL-TBL),https://nhl.com/video/josh-anderson-with-a-goal-vs-tampa-bay-lightning-6410362013112
+2026020644,3,REG,02:26,MTL,Cole Caufield,"Lane Hutson, Noah Dobson",EV,4-1 (MTL-TBL),https://nhl.com/video/mtl-tbl-caufield-scores-goal-against-andrei-vasilevskiy-6410364273112
+2026020645,1,REG,00:26,WSH,Pierre-Luc Dubois,"Tom Wilson, Aliaksei Protas",EV,1-0 (WSH-CBJ),https://nhl.com/video/wsh-cbj-dubois-scores-goal-against-cam-talbot-6410358141112
+2026020645,1,REG,04:38,WSH,Cole Hutson,Alex Tuch,EV,2-0 (WSH-CBJ),https://nhl.com/video/wsh-cbj-hutson-scores-goal-against-cam-talbot-6410358844112
+2026020645,1,REG,10:13,CBJ,Charlie Coyle,"Sean Monahan, Conor Garland",EV,2-1 (WSH-CBJ),https://nhl.com/video/wsh-cbj-coyle-scores-goal-against-charlie-lindgren-6410357874112
+2026020645,1,REG,14:03,CBJ,Charlie Coyle,"Kent Johnson, Luca Del Bel Belluz",PP,2-2 (WSH-CBJ),https://nhl.com/video/wsh-cbj-coyle-scores-ppg-against-charlie-lindgren-6410358589112
+2026020645,2,REG,02:18,WSH,Alex Ovechkin,"Dylan Strome, Vincent Desharnais",EV,3-2 (WSH-CBJ),https://nhl.com/video/wsh-cbj-ovechkin-scores-goal-against-cam-talbot-6410360572112
+2026020645,2,REG,03:47,WSH,Aliaksei Protas,"Matt Roy, Pierre-Luc Dubois",EV,4-2 (WSH-CBJ),https://nhl.com/video/wsh-cbj-protas-scores-goal-against-cam-talbot-6410362440112
+2026020645,2,REG,06:41,WSH,Dylan Strome,Alex Ovechkin,EV,5-2 (WSH-CBJ),https://nhl.com/video/wsh-cbj-strome-scores-goal-against-cam-talbot-6410362251112
+2026020645,2,REG,12:45,CBJ,Cole Sillinger,"Conor Garland, Adam Fantilli",EV,5-3 (WSH-CBJ),https://nhl.com/video/wsh-cbj-sillinger-scores-goal-against-charlie-lindgren-6410360695112
+2026020645,2,REG,17:17,WSH,Aliaksei Protas,Vincent Desharnais,EV,6-3 (WSH-CBJ),https://nhl.com/video/wsh-cbj-protas-scores-goal-against-jet-greaves-6410361702112
+2026020645,3,REG,01:10,WSH,Alex Tuch,"Ryan Leonard, Ilya Protas",EV,7-3 (WSH-CBJ),https://nhl.com/video/wsh-cbj-tuch-scores-goal-against-jet-greaves-6410362691112
+2026020645,3,REG,09:20,WSH,Dylan Strome,"Tom Wilson, Matt Roy",EV,8-3 (WSH-CBJ),https://nhl.com/video/wsh-cbj-strome-scores-goal-against-jet-greaves-6410363807112
+2026020646,1,REG,01:06,VGK,Mitch Marner,"William Karlsson, Dylan Coghlan",EV,0-1 (STL-VGK),https://nhl.com/video/stl-vgk-marner-scores-goal-against-jordan-binnington-6410362044112
+2026020646,1,REG,11:49,STL,Connor McMichael,Brandon Carlo,EV,1-1 (STL-VGK),https://nhl.com/video/stl-vgk-mcmichael-scores-goal-against-carter-hart-6410360507112
+2026020646,1,REG,17:17,VGK,Braeden Bowman,"Jack Eichel, Ivan Barbashev",EV,1-2 (STL-VGK),https://nhl.com/video/stl-vgk-bowman-scores-goal-against-jordan-binnington-6410362784112
+2026020646,2,REG,04:09,STL,Philip Broberg,"Jimmy Snuggerud, Robert Thomas",PP,2-2 (STL-VGK),https://nhl.com/video/stl-vgk-broberg-scores-ppg-against-carter-hart-6410364069112
+2026020646,2,REG,12:39,STL,Dylan Holloway,Pavel Buchnevich,EV,3-2 (STL-VGK),https://nhl.com/video/stl-vgk-holloway-scores-goal-against-carter-hart-6410364606112
+2026020646,3,REG,16:52,STL,Aleksanteri Kaskimaki,"Dylan Holloway, Brandon Carlo",EV,4-2 (STL-VGK),https://nhl.com/video/stl-vgk-kaskimaki-scores-goal-against-carter-hart-6410365158112
+2026020647,2,REG,04:07,COL,Gabriel Landeskog,"Martin Necas, Nathan MacKinnon",PP,1-0 (COL-UTA),https://nhl.com/video/col-uta-landeskog-scores-ppg-against-karel-vejmelka-6410371335112
+2026020647,3,REG,14:55,UTA,MacKenzie Weegar,"Dylan Guenther, Logan Cooley",EV,1-1 (COL-UTA),https://nhl.com/video/col-uta-weegar-scores-goal-against-scott-wedgewood-6410371308112
+2026020647,3,REG,19:16,UTA,Vincent Trocheck,"MacKenzie Weegar, Mikhail Sergachev",EV,1-2 (COL-UTA),https://nhl.com/video/col-uta-trocheck-scores-goal-against-scott-wedgewood-6410372945112
+2026020648,1,REG,00:49,CGY,Yegor Sharangovich,"Matt Coronato, Mikael Backlund",EV,0-1 (WPG-CGY),https://nhl.com/video/yegor-sharangovich-with-a-goal-vs-winnipeg-jets-6410371944112
+2026020648,1,REG,02:55,CGY,Mikael Backlund,Yan Kuznetsov,EV,0-2 (WPG-CGY),https://nhl.com/video/wpg-cgy-backlund-scores-goal-against-stuart-skinner-6410371191112
+2026020648,2,REG,02:19,CGY,Martin Pospisil,,EV,0-3 (WPG-CGY),https://nhl.com/video/wpg-cgy-pospisil-scores-goal-against-stuart-skinner-6410373556112
+2026020648,3,REG,02:13,WPG,Morgan Barron,Cole Perfetti,EV,1-3 (WPG-CGY),https://nhl.com/video/wpg-cgy-barron-scores-goal-against-dustin-wolf-6410372117112
+2026020648,3,REG,11:52,CGY,Mikael Backlund,"Simon Nemec, Jake Middleton",EV,1-4 (WPG-CGY),https://nhl.com/video/wpg-cgy-backlund-scores-goal-against-stuart-skinner-6410373306112
+2026020648,3,REG,16:29,WPG,Mark Scheifele,"Kyle Connor, Neal Pionk",EV,2-4 (WPG-CGY),https://nhl.com/video/wpg-cgy-scheifele-scores-goal-against-dustin-wolf-6410373226112
+2026020648,3,REG,18:07,CGY,Yegor Sharangovich,Martin Pospisil,EN,2-5 (WPG-CGY),https://nhl.com/video/wpg-cgy-sharangovich-scores-empty-net-goal-6410372996112
+2026020649,1,REG,03:15,DAL,Wyatt Johnston,"Miro Heiskanen, Jamie Benn",EV,0-1 (NYR-DAL),https://nhl.com/video/nyr-dal-johnston-scores-goal-against-joonas-korpisalo-6410372381112
+2026020649,1,REG,06:43,NYR,Alexis Lafrenière,"Adam Fox, Gabe Perreault",PP,1-1 (NYR-DAL),https://nhl.com/video/nyr-dal-lafreniere-scores-ppg-against-casey-desmith-6410372679112
+2026020649,1,REG,09:15,NYR,Tye Kartye,"Scott Morrow, Mika Zibanejad",EV,2-1 (NYR-DAL),https://nhl.com/video/nyr-dal-kartye-scores-goal-against-casey-desmith-6410371622112
+2026020649,2,REG,02:18,NYR,Gabe Perreault,"Mika Zibanejad, J.T. Miller",PP,3-1 (NYR-DAL),https://nhl.com/video/nyr-dal-perreault-scores-ppg-against-casey-desmith-6410373682112
+2026020649,2,REG,06:04,DAL,Wyatt Johnston,"Jamie Benn, Tyler Seguin",PP,3-2 (NYR-DAL),https://nhl.com/video/nyr-dal-johnston-scores-ppg-against-joonas-korpisalo-6410374660112
+2026020649,2,REG,15:18,DAL,Roope Hintz,"Miro Heiskanen, Wyatt Johnston",PP,3-3 (NYR-DAL),https://nhl.com/video/roope-hintz-with-a-powerplay-goal-vs-new-york-rangers-6410373004112
+2026020649,2,REG,18:47,DAL,Thomas Harley,"David Perron, Justin Hryckowian",PP,3-4 (NYR-DAL),https://nhl.com/video/nyr-dal-harley-scores-ppg-against-joonas-korpisalo-6410374033112
+2026020649,3,REG,00:36,NYR,Tye Kartye,"Vladislav Gavrikov, J.T. Miller",EV,4-4 (NYR-DAL),https://nhl.com/video/nyr-dal-kartye-scores-goal-against-casey-desmith-6410374041112
+2026020649,3,REG,03:11,NYR,Alexis Lafrenière,Gabe Perreault,EV,5-4 (NYR-DAL),https://nhl.com/video/nyr-dal-lafreniere-scores-goal-against-casey-desmith-6410373645112
