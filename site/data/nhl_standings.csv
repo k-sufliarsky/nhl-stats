@@ -1,33 +1,33 @@
 team,name,conference,division,league_rank,conference_rank,division_rank,wildcard_rank,gp,w,l,otl,pts,pts_pct,rw,gf,ga,diff,home,road,l10,streak,as_of
-CAR,Carolina Hurricanes,Eastern,Metropolitan,1,1,1,0,40,31,6,3,65,0.812,27,169,88,81,15-2-2,16-4-1,8-2-0,W4,2026-12-31
-EDM,Edmonton Oilers,Western,Pacific,2,1,1,0,42,29,9,4,62,0.738,21,151,113,38,12-5-2,17-4-2,8-2-0,W1,2026-12-31
-MIN,Minnesota Wild,Western,Central,3,2,1,0,41,25,9,7,57,0.695,21,141,113,28,11-4-4,14-5-3,5-4-1,W1,2026-12-31
-OTT,Ottawa Senators,Eastern,Atlantic,4,2,1,0,41,25,11,5,55,0.671,22,134,111,23,14-4-4,11-7-1,6-2-2,W2,2026-12-31
-NJD,New Jersey Devils,Eastern,Metropolitan,5,3,2,0,41,27,14,0,54,0.659,21,156,120,36,16-6-0,11-8-0,4-6-0,L5,2026-12-31
-FLA,Florida Panthers,Eastern,Atlantic,6,4,2,0,40,24,11,5,53,0.662,19,135,115,20,13-5-0,11-6-5,7-1-2,W3,2026-12-31
-VGK,Vegas Golden Knights,Western,Pacific,7,3,2,0,42,21,10,11,53,0.631,18,142,128,14,11-5-5,10-5-6,2-3-5,L1,2026-12-31
-COL,Colorado Avalanche,Western,Central,8,4,2,0,39,23,11,5,51,0.654,19,148,111,37,13-2-4,10-9-1,4-4-2,L1,2026-12-31
-NSH,Nashville Predators,Western,Central,9,5,3,0,40,21,10,9,51,0.637,16,130,119,11,9-6-4,12-4-5,6-2-2,W1,2026-12-31
-MTL,Montréal Canadiens,Eastern,Atlantic,10,5,3,0,42,21,13,8,50,0.595,13,124,124,0,9-9-4,12-4-4,6-1-3,W1,2026-12-31
-UTA,Utah Mammoth,Western,Central,11,6,4,1,42,22,15,5,49,0.583,16,131,137,-6,12-3-3,10-12-2,6-2-2,W2,2026-12-31
-STL,St. Louis Blues,Western,Central,12,7,5,2,42,22,16,4,48,0.571,18,141,138,3,12-7-2,10-9-2,5-4-1,W1,2026-12-31
-DAL,Dallas Stars,Western,Central,13,8,6,3,39,22,14,3,47,0.603,16,121,110,11,13-8-0,9-6-3,4-5-1,L2,2026-12-31
-NYR,New York Rangers,Eastern,Metropolitan,14,6,3,0,41,22,16,3,47,0.573,21,120,129,-9,14-6-1,8-10-2,7-2-1,W4,2026-12-31
-WSH,Washington Capitals,Eastern,Metropolitan,15,7,4,1,38,23,15,0,46,0.605,21,143,123,20,11-9-0,12-6-0,8-2-0,W5,2026-12-31
-BUF,Buffalo Sabres,Eastern,Atlantic,16,8,4,2,40,20,14,6,46,0.575,14,131,132,-1,10-9-0,10-5-6,7-2-1,OT1,2026-12-31
-TBL,Tampa Bay Lightning,Eastern,Atlantic,17,9,5,3,41,20,15,6,46,0.561,17,123,130,-7,11-6-4,9-9-2,3-5-2,L1,2026-12-31
-NYI,New York Islanders,Eastern,Metropolitan,18,10,5,4,40,19,14,7,45,0.562,13,116,116,0,9-9-3,10-5-4,5-4-1,L1,2026-12-31
-WPG,Winnipeg Jets,Western,Central,19,9,7,4,42,20,17,5,45,0.536,15,126,135,-9,10-8-2,10-9-3,6-4-0,L2,2026-12-31
-SJS,San Jose Sharks,Western,Pacific,20,10,3,0,43,21,19,3,45,0.523,11,127,156,-29,11-7-1,10-12-2,8-2-0,L1,2026-12-31
-BOS,Boston Bruins,Eastern,Atlantic,21,11,6,5,40,21,18,1,43,0.537,16,133,126,7,13-11-0,8-7-1,3-7-0,L1,2026-12-31
-ANA,Anaheim Ducks,Western,Pacific,22,11,4,5,41,19,19,3,41,0.5,17,146,149,-3,10-8-2,9-11-1,5-4-1,L1,2026-12-31
-CBJ,Columbus Blue Jackets,Eastern,Metropolitan,23,12,6,6,40,19,19,2,40,0.5,9,115,138,-23,10-10-2,9-9-0,5-4-1,L1,2026-12-31
-LAK,Los Angeles Kings,Western,Pacific,24,12,5,6,38,18,17,3,39,0.513,13,120,121,-1,8-10-0,10-7-3,5-4-1,W4,2026-12-31
-SEA,Seattle Kraken,Western,Pacific,25,13,6,7,38,16,15,7,39,0.513,13,126,137,-11,10-8-2,6-7-5,2-3-5,L1,2026-12-31
-CGY,Calgary Flames,Western,Pacific,26,14,7,8,41,17,20,4,38,0.463,16,106,142,-36,10-8-1,7-12-3,5-3-2,W3,2026-12-31
-PHI,Philadelphia Flyers,Eastern,Metropolitan,27,13,7,7,41,15,19,7,37,0.451,13,110,129,-19,9-7-4,6-12-3,5-4-1,L2,2026-12-31
-DET,Detroit Red Wings,Eastern,Atlantic,28,14,7,8,41,15,21,5,35,0.427,13,115,130,-15,8-11-3,7-10-2,5-4-1,L2,2026-12-31
-PIT,Pittsburgh Penguins,Eastern,Metropolitan,29,15,8,9,40,15,22,3,33,0.412,7,124,148,-24,9-10-2,6-12-1,4-5-1,L4,2026-12-31
-TOR,Toronto Maple Leafs,Eastern,Atlantic,30,16,8,10,42,13,22,7,33,0.393,11,117,141,-24,6-14-2,7-8-5,2-6-2,L1,2026-12-31
-CHI,Chicago Blackhawks,Western,Central,31,15,8,9,38,14,22,2,30,0.395,11,95,144,-49,9-10-1,5-12-1,2-8-0,L1,2026-12-31
-VAN,Vancouver Canucks,Western,Pacific,32,16,8,10,42,9,31,2,20,0.238,6,108,171,-63,4-16-0,5-15-2,3-7-0,W1,2026-12-31
+CAR,Carolina Hurricanes,Eastern,Metropolitan,1,1,1,0,40,31,6,3,65,0.812,27,169,88,81,15-2-2,16-4-1,8-2-0,W4,2027-01-01
+EDM,Edmonton Oilers,Western,Pacific,2,1,1,0,42,29,9,4,62,0.738,21,151,113,38,12-5-2,17-4-2,8-2-0,W1,2027-01-01
+MIN,Minnesota Wild,Western,Central,3,2,1,0,42,26,9,7,59,0.702,22,146,115,31,11-4-4,15-5-3,5-4-1,W2,2027-01-01
+OTT,Ottawa Senators,Eastern,Atlantic,4,2,1,0,41,25,11,5,55,0.671,22,134,111,23,14-4-4,11-7-1,6-2-2,W2,2027-01-01
+FLA,Florida Panthers,Eastern,Atlantic,5,3,2,0,41,24,11,6,54,0.659,19,138,119,19,13-5-0,11-6-6,6-1-3,OT1,2027-01-01
+NJD,New Jersey Devils,Eastern,Metropolitan,6,4,2,0,42,27,15,0,54,0.643,21,157,123,34,16-6-0,11-9-0,3-7-0,L6,2027-01-01
+NSH,Nashville Predators,Western,Central,7,3,2,0,41,22,10,9,53,0.646,16,134,122,12,10-6-4,12-4-5,7-1-2,W2,2027-01-01
+VGK,Vegas Golden Knights,Western,Pacific,8,4,2,0,42,21,10,11,53,0.631,18,142,128,14,11-5-5,10-5-6,2-3-5,L1,2027-01-01
+COL,Colorado Avalanche,Western,Central,9,5,3,0,39,23,11,5,51,0.654,19,148,111,37,13-2-4,10-9-1,4-4-2,L1,2027-01-01
+MTL,Montréal Canadiens,Eastern,Atlantic,10,5,3,0,42,21,13,8,50,0.595,13,124,124,0,9-9-4,12-4-4,6-1-3,W1,2027-01-01
+UTA,Utah Mammoth,Western,Central,11,6,4,1,42,22,15,5,49,0.583,16,131,137,-6,12-3-3,10-12-2,6-2-2,W2,2027-01-01
+STL,St. Louis Blues,Western,Central,12,7,5,2,42,22,16,4,48,0.571,18,141,138,3,12-7-2,10-9-2,5-4-1,W1,2027-01-01
+DAL,Dallas Stars,Western,Central,13,8,6,3,39,22,14,3,47,0.603,16,121,110,11,13-8-0,9-6-3,4-5-1,L2,2027-01-01
+NYR,New York Rangers,Eastern,Metropolitan,14,6,3,0,41,22,16,3,47,0.573,21,120,129,-9,14-6-1,8-10-2,7-2-1,W4,2027-01-01
+WSH,Washington Capitals,Eastern,Metropolitan,15,7,4,1,38,23,15,0,46,0.605,21,143,123,20,11-9-0,12-6-0,8-2-0,W5,2027-01-01
+BUF,Buffalo Sabres,Eastern,Atlantic,16,8,4,2,40,20,14,6,46,0.575,14,131,132,-1,10-9-0,10-5-6,7-2-1,OT1,2027-01-01
+TBL,Tampa Bay Lightning,Eastern,Atlantic,17,9,5,3,41,20,15,6,46,0.561,17,123,130,-7,11-6-4,9-9-2,3-5-2,L1,2027-01-01
+NYI,New York Islanders,Eastern,Metropolitan,18,10,5,4,40,19,14,7,45,0.562,13,116,116,0,9-9-3,10-5-4,5-4-1,L1,2027-01-01
+WPG,Winnipeg Jets,Western,Central,19,9,7,4,42,20,17,5,45,0.536,15,126,135,-9,10-8-2,10-9-3,6-4-0,L2,2027-01-01
+SJS,San Jose Sharks,Western,Pacific,20,10,3,0,44,21,20,3,45,0.511,11,128,158,-30,11-8-1,10-12-2,7-3-0,L2,2027-01-01
+BOS,Boston Bruins,Eastern,Atlantic,21,11,6,5,41,21,19,1,43,0.524,16,135,129,6,13-11-0,8-8-1,3-7-0,L2,2027-01-01
+ANA,Anaheim Ducks,Western,Pacific,22,11,4,5,42,20,19,3,43,0.512,18,149,150,-1,11-8-2,9-11-1,6-3-1,W1,2027-01-01
+CBJ,Columbus Blue Jackets,Eastern,Metropolitan,23,12,6,6,40,19,19,2,40,0.5,9,115,138,-23,10-10-2,9-9-0,5-4-1,L1,2027-01-01
+LAK,Los Angeles Kings,Western,Pacific,24,12,5,6,38,18,17,3,39,0.513,13,120,121,-1,8-10-0,10-7-3,5-4-1,W4,2027-01-01
+SEA,Seattle Kraken,Western,Pacific,25,13,6,7,38,16,15,7,39,0.513,13,126,137,-11,10-8-2,6-7-5,2-3-5,L1,2027-01-01
+PHI,Philadelphia Flyers,Eastern,Metropolitan,26,13,7,7,42,16,19,7,39,0.464,14,112,130,-18,9-7-4,7-12-3,6-3-1,W1,2027-01-01
+CGY,Calgary Flames,Western,Pacific,27,14,7,8,41,17,20,4,38,0.463,16,106,142,-36,10-8-1,7-12-3,5-3-2,W3,2027-01-01
+DET,Detroit Red Wings,Eastern,Atlantic,28,14,7,8,41,15,21,5,35,0.427,13,115,130,-15,8-11-3,7-10-2,5-4-1,L2,2027-01-01
+PIT,Pittsburgh Penguins,Eastern,Metropolitan,29,15,8,9,41,15,23,3,33,0.402,7,126,153,-27,9-11-2,6-12-1,3-6-1,L5,2027-01-01
+TOR,Toronto Maple Leafs,Eastern,Atlantic,30,16,8,10,42,13,22,7,33,0.393,11,117,141,-24,6-14-2,7-8-5,2-6-2,L1,2027-01-01
+CHI,Chicago Blackhawks,Western,Central,31,15,8,9,39,15,22,2,32,0.41,12,98,146,-48,10-10-1,5-12-1,3-7-0,W1,2027-01-01
+VAN,Vancouver Canucks,Western,Pacific,32,16,8,10,42,9,31,2,20,0.238,6,108,171,-63,4-16-0,5-15-2,3-7-0,W1,2027-01-01
